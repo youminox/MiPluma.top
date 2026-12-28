@@ -1,0 +1,208 @@
+{
+  "id": 70,
+  "slug": "caligrafia-italica-cancilleresca-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "caligrafia-lettering",
+  "title": "Caligrafía Itálica Cancilleresca Paso a Paso con Plumín Plano de 1.5 mm",
+  "metaDescription": "Guía práctica sobre caligrafia italica cancilleresca plumin plano: explicación directa, tabla técnica, errores habituales y consejos de escritura fina.",
+  "primaryKeyword": "caligrafia italica cancilleresca plumin plano",
+  "secondaryKeywords": [
+    "caligrafia italica cancilleresca",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre caligrafia italica cancilleresca plumin plano",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Caligrafía histórica de plumín ancho (broad-edge)",
+    "fillingSystem": "Cartucho propietario o convertidor de émbolo con tinta fluida",
+    "nibOrRefill": "Plumín plano o itálico de 1.5 mm (corte recto sin bola de iridio)",
+    "idealPaper": "Papel satinado o verjurado de 90–120 g/m² con pauta a 5 anchos de plumín",
+    "compatibilityAlert": "Un plumín stub redondeado facilita el deslizamiento diario, pero ofrece menos contraste en los remates finos que un plumín itálico puro o de placas paralelas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dominar la caligrafía itálica cancilleresca con un plumín plano de 1.5 mm debes mantener el filo de la punta en un ángulo constante de 40° a 45° respecto a la línea base y trazar las letras con una inclinación hacia la derecha de entre 5° y 10°. La altura de las minúsculas (altura de x) equivale exactamente a cinco anchos de tu plumín, es decir, 7.5 mm con una punta de 1.5 mm.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos para practicar itálica cancilleresca según el ancho del plumín plano",
+    "headers": [
+      "Ancho de plumín",
+      "Altura de x (5 anchos)",
+      "Ascendentes / Descendentes",
+      "Ángulo de plumín",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "1.1 mm",
+        "5.5 mm",
+        "4.5–5.5 mm",
+        "40°–45°",
+        "Textos largos, cartas y diarios cotidianos"
+      ],
+      [
+        "1.5 mm",
+        "7.5 mm",
+        "6.0–7.5 mm",
+        "40°–45°",
+        "Aprendizaje de ductus cancilleresco y títulos"
+      ],
+      [
+        "1.9 mm",
+        "9.5 mm",
+        "7.5–9.5 mm",
+        "40°–45°",
+        "Práctica de precisión y láminas de exhibición"
+      ],
+      [
+        "2.4 mm (Parallel)",
+        "12.0 mm",
+        "9.5–12.0 mm",
+        "40°–45°",
+        "Análisis anatómico de cada trazo y cartelería"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lamy Joy AL 1.5 mm",
+      "badge": "Equilibrio ergonómico",
+      "bestFor": "Practicar sesiones largas de cancilleresca con agarre triangular guiado",
+      "category": "Pluma estilográfica de caligrafía con cuerpo cónico",
+      "fillingSystem": "Cartucho Lamy T10 o convertidor Z28",
+      "nibOrTip": "Plumín de acero inoxidable plano de 1.5 mm intercambiable",
+      "priceRange": "25–35 €",
+      "keySpecs": [
+        "Sección ergonómica que estabiliza la muñeca",
+        "Cuerpo alargado equilibrado tipo pincel",
+        "Plumines intercambiables de 1.1, 1.5 y 1.9 mm"
+      ],
+      "pros": [
+        "Mantiene constante el ángulo de 45° gracias a la boquilla facetada",
+        "Flujo controlado apto para papel de 90 g/m²"
+      ],
+      "cons": [
+        "El convertidor Z28 se vende por separado",
+        "Esquinas algo redondeadas con contraste más suave que un itálico puro"
+      ],
+      "analysis": "La Lamy Joy 1.5 mm facilita interiorizar la cancilleresca sin pelearse con el flujo. Su boquilla triangular sirve de guía táctil para que el plumín no gire durante los óvalos.",
+      "queryES": "Lamy Joy 1.5 mm pluma caligrafia",
+      "queryUS": "Lamy Joy 1.5mm calligraphy fountain pen"
+    },
+    {
+      "name": "Pilot Parallel Pen 1.5 mm (Capuchón Rojo)",
+      "badge": "Máxima nitidez de arista",
+      "bestFor": "Obtener trazos finos muy cortantes y contrastes arquitectónicos limpios",
+      "category": "Pluma caligráfica de dos placas metálicas paralelas",
+      "fillingSystem": "Cartuchos Pilot Parallel IC-P3 o conversión a cuentagotas",
+      "nibOrTip": "Punta de placas paralelas de 1.5 mm",
+      "priceRange": "12–16 €",
+      "keySpecs": [
+        "Doble placa metálica que distribuye tinta en todo el filo de 1.5 mm",
+        "Trazos finos apoyando una esquina de la placa",
+        "Incluye lámina limpiadora y pipeta"
+      ],
+      "pros": [
+        "Contraste grueso/fino superior a cualquier plumín stub",
+        "Arranque instantáneo sin cortes de flujo"
+      ],
+      "cons": [
+        "Flujo generoso que exige papel de al menos 100 g/m²",
+        "Cuerpo largo que no cabe en estuches cortos"
+      ],
+      "analysis": "La Pilot Parallel Pen de 1.5 mm (capuchón rojo) resulta excelente para estudiar la estructura cancilleresca. Sus bordes rectos obligan a respetar el ángulo de 45° y definen cada remate con gran nitidez.",
+      "queryES": "Pilot Parallel Pen 1.5 mm",
+      "queryUS": "Pilot Parallel Pen 1.5mm red cap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-cancilleresca-angulo",
+      "heading": "Qué define a la itálica cancilleresca y por qué manda el ángulo de 45°",
+      "level": 2,
+      "paragraphs": [
+        "La letra itálica cancilleresca (chancery cursive) surgió en la Italia del Renacimiento, consolidada por maestros como Ludovico degli Arrighi en su manual La Operina de 1522. A diferencia de la escritura gótica densa o de la letra redonda humanística, la cancilleresca nació para escribir con rapidez, legibilidad y ritmo elíptico utilizando una pluma de corte ancho.",
+        "El secreto de su elegancia reside en la geometría del plumín plano: la punta tiene un ancho de 1.5 mm y un grosor mínimo. Si sostienes el filo inclinado a 45° respecto al renglón y lo mantienes fijo sin girar los dedos, los trazos verticales descendentes salen anchos, mientras que las diagonales ascendentes hacia la derecha producen un trazo fino casi sin esfuerzo."
+      ],
+      "bullets": [
+        "Ángulo del plumín constante: coloca el filo paralelo a una línea diagonal imaginaria de 40°–45° y no lo gires en las curvas.",
+        "Inclinación axial de las letras: la cancilleresca cae ligeramente hacia la derecha, entre 5° y 10° respecto a la vertical.",
+        "Contraestructuras ovaladas: en lugar de círculos perfectos, el interior de letras como o, a, b, d, p y q tiene forma de almendra estrecha."
+      ]
+    },
+    {
+      "id": "pauta-proporciones-cinco-anchos",
+      "heading": "Cómo construir la pauta exacta para un plumín de 1.5 mm",
+      "level": 2,
+      "paragraphs": [
+        "Escribir sin pauta al principio provoca que las letras queden demasiado cuadradas o desproporcionadas. En caligrafía de plumín ancho, la unidad de medida nunca es el milímetro aislado, sino el propio ancho de tu plumín. Para la itálica cancilleresca clásica se emplea una proporción 5:5:5 o 4:5:4.",
+        "Para trazar tu escala de anchos antes de empezar, apoya el plumín de 1.5 mm a 0° (completamente horizontal) y dibuja cinco pequeños escalones alternos en el margen izquierdo del papel. Esa columna de cinco marcas define exactamente los 7.5 mm de tu altura de x."
+      ],
+      "callout": {
+        "label": "Regla práctica de pauta",
+        "text": "Dibuja líneas guía con portaminas 2H o imprime una plantilla con altura de x de 7.5 mm, ascendentes y descendentes de 6 a 7.5 mm, y líneas diagonales de referencia inclinadas 7° hacia la derecha para vigilar la pendiente."
+      }
+    },
+    {
+      "id": "ejercicios-trazos-basicos-familias",
+      "heading": "Paso a paso: los cuatro trazos base y las familias de letras",
+      "level": 2,
+      "paragraphs": [
+        "Antes de escribir palabras completas, dedica diez minutos a cuatro movimientos base del alfabeto minúsculo. La tinta debe fluir por mero contacto: presionar un plumín plano rígido daña los gavilanes.",
+        "Cuando tus trazos mantengan remates limpios, agrupa el abecedario por familias compartidas:"
+      ],
+      "bullets": [
+        "Ramificación directa (n, m, h, r, b, p): asta descendente firme con salida curva desde la mitad inferior.",
+        "Elíptico en contramarcha (a, d, g, q, o, c, e): diagonal fina inicial hacia la izquierda, arco ancho y cierre diagonal fino.",
+        "Astas rectas y bucles (i, l, t, f, k, u, y): remates triangulares desplazando el filo a 45° antes de bajar.",
+        "Diagonales (v, w, x, z, s): en v, w y x el primer trazo es ancho y el segundo fino; en la s manda la columna central."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-papel-tinta",
+      "heading": "Errores habituales al usar plumín plano y cómo corregir el papel y la tinta",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al iniciarse con un plumín plano de 1.5 mm es levantar una esquina de la punta al acelerar. Cuando solo apoya un vértice, la tinta se corta a mitad de letra y el metal rasca el papel.",
+        "Otro problema frecuente es el desangrado (feathering) en papel de fotocopiadora de 80 g/m². Un plumín plano deposita mucha más tinta que un punto fino, por lo que requiere papel satinado con buen encolado como Rhodia de 90 g/m² o Clairefontaine Triomphe."
+      ],
+      "bullets": [
+        "Si el trazo se corta en curvas, reduce la velocidad y verifica que toda la arista plana toca el papel.",
+        "Evita tintas pigmentadas espesas o con purpurina al principio; usa tintas dye fluidas como Waterman Serenity Blue.",
+        "Limpia el espacio entre placas o gavilanes si notas pelusa de papel atrapada en la punta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un plumín stub de 1.5 mm y un plumín itálico puro?",
+      "answer": "El plumín stub tiene las esquinas suavizadas y redondeadas para escribir rápido sin engancharse en el papel, lo que suaviza las aristas finas. El plumín itálico puro (crisp italic) tiene esquinas rectas y afiladas que producen remates geométricos mucho más marcados, aunque exige mayor control del ángulo y papel liso."
+    },
+    {
+      "question": "¿Sirve un plumín de 1.5 mm para escribir apuntes diarios en cuadernos normales?",
+      "answer": "Resulta demasiado ancho para la mayoría de cuadrículas estándar de 5 mm, ya que la altura de x ideal ronda los 7.5 mm. Para escritura diaria con toque itálico es preferible un plumín de 1.1 mm o un cursive italic fino, reservando el 1.5 mm para títulos, tarjetas, encabezados y práctica caligráfica."
+    },
+    {
+      "question": "¿Se puede aprender caligrafía itálica cancilleresca siendo zurdo?",
+      "answer": "Sí. Los zurdos pueden practicarla girando el papel unos 30° a 45° en sentido horario (si escriben por debajo de la línea, underwrite) para alinear el filo del plumín a 45° respecto al renglón sin arrastrar la mano sobre la tinta fresca, o usando plumines oblicuos específicos para zurdos si escriben en gancho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sets-plumas-caligrafia",
+    "mejores-rotuladores-lettering-brush-pen",
+    "pilot-parallel-pen",
+    "lamy-joy-caligrafia",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

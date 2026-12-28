@@ -1,0 +1,205 @@
+{
+  "id": 222,
+  "slug": "como-empezar-a-usar-pluma-estilografica-nueva",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-iniciacion",
+  "title": "Primera Puesta en Marcha: Cómo Preparar y Cargar una Pluma Nueva",
+  "metaDescription": "Guía práctica sobre como poner tinta pluma estilografica nueva: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "como poner tinta pluma estilografica nueva",
+  "secondaryKeywords": [
+    "como poner tinta",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como poner tinta pluma estilografica nueva",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Iniciación y puesta en marcha de estilográficas",
+    "fillingSystem": "Cartucho, convertidor de émbolo, émbolo integrado y vacío",
+    "nibOrRefill": "Plumines de acero inoxidable u oro en cualquier grosor",
+    "idealPaper": "Papel de 80–100 g/m² para evitar ramificación excesiva en la primera prueba",
+    "compatibilityAlert": "Nunca cargues tinta china, tinta acrílica ni tinta de plumilla de inmersión en una estilográfica: sus resinas y pigmentos obstruyen el alimentador de forma permanente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para estrenar una pluma estilográfica nueva con éxito, retira cualquier anillo de cartón protector entre el barril y la sección, enjuaga opcionalmente el plumín y el alimentador con agua tibia si notas restos de fabricación, seca con papel suave y carga la tinta mediante cartucho (presionando hasta oír el clic) o convertidor/émbolo sumergiendo todo el plumín en el tintero. Deja reposar la pluma punta abajo uno o dos minutos para cebar el alimentador y escribe a unos 45 grados sin presionar.",
+  "comparisonTable": {
+    "caption": "Sistemas de carga habituales al estrenar una pluma estilográfica nueva",
+    "headers": [
+      "Sistema de carga",
+      "Cómo se prepara",
+      "Tiempo hasta primer trazo",
+      "Ventaja principal al empezar"
+    ],
+    "rows": [
+      [
+        "Cartucho de tinta",
+        "Insertar recto hasta perforar la bola",
+        "1–2 minutos (o apretón suave)",
+        "Limpieza total sin mancharse"
+      ],
+      [
+        "Convertidor de émbolo",
+        "Acoplar en sección y succionar del tintero",
+        "Inmediato (alimentador ya cebado)",
+        "Acceso a cientos de tintas en botella"
+      ],
+      [
+        "Émbolo integrado",
+        "Girar culote, sumergir plumín y subir émbolo",
+        "Inmediato tras purgar 2 gotas",
+        "Gran autonomía de tinta"
+      ],
+      [
+        "Cuentagotas (Eyedropper)",
+        "Grasa de silicona en rosca y llenar barril",
+        "2–3 minutos",
+        "Capacidad máxima sin piezas móviles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lamy Safari (con cartucho T10 y opción a convertidor Z28)",
+      "badge": "Referencia de iniciación",
+      "bestFor": "Aprender el agarre correcto de 45 grados y estrenar pluma sin complicaciones",
+      "category": "Estilográfica de iniciación en ABS",
+      "fillingSystem": "Cartucho Lamy T10 o convertidor Lamy Z28",
+      "nibOrTip": "Plumín de acero intercambiable (EF, F, M, B)",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Sección triangular ergonómica que guía los dedos",
+        "Ventana lateral para comprobar el nivel del cartucho",
+        "Anillo de cartón de fábrica en modelos nuevos que debe retirarse"
+      ],
+      "pros": [
+        "Incluye un cartucho Lamy T10 azul listo para perforar al enroscar",
+        "Plumín muy resistente que perdona algo de presión inicial",
+        "Fácil de limpiar y desmontar si decides cambiar de color"
+      ],
+      "cons": [
+        "Usa cartuchos propietarios Lamy (no admite estándar internacional)",
+        "El convertidor Z28 suele venderse por separado"
+      ],
+      "analysis": "La Lamy Safari es el ejemplo clásico de puesta en marcha rápida: de fábrica trae un pequeño anillo de cartón rojo o negro que impide que el cartucho incluido se perfore durante el transporte. Basta con desenroscar el barril, retirar ese anillo y volver a enroscar firme para que la pluma quede perforada y lista.",
+      "queryES": "lamy safari pluma estilografica",
+      "queryUS": "Lamy Safari fountain pen"
+    },
+    {
+      "name": "Platinum Preppy 03 Fine",
+      "badge": "Sellado infalible",
+      "bestFor": "Quienes usan la pluma de forma esporádica y no quieren que la tinta se seque",
+      "category": "Estilográfica económica de policarbonato",
+      "fillingSystem": "Cartucho Platinum o convertidor Platinum",
+      "nibOrTip": "Plumín de acero 03 (Fino japonés)",
+      "priceRange": "5–9 €",
+      "keySpecs": [
+        "Mecanismo Slip & Seal con muelle interno en el capuchón",
+        "Cuerpo transparente para ver cómo baja la tinta por el alimentador",
+        "Incluye un cartucho de gran capacidad con bola mezcladora"
+      ],
+      "pros": [
+        "Permite observar visualmente cuándo el alimentador queda saturado",
+        "No se seca aunque pases meses sin abrir el capuchón",
+        "Precio mínimo para practicar limpiezas y cargas desde cero"
+      ],
+      "cons": [
+        "Cuerpo de plástico ligero sensible a golpes fuertes",
+        "Cartuchos propietarios de la marca Platinum"
+      ],
+      "analysis": "Para entender cómo funciona la capilaridad en una pluma nueva, pocas opciones son tan didácticas como la Platinum Preppy. Su sección translúcida deja ver exactamente cómo la tinta avanza por las aletas del alimentador tras insertar el cartucho.",
+      "queryES": "platinum preppy 03 pluma estilografica",
+      "queryUS": "Platinum Preppy 03 fine fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-previa-antes-entintar",
+      "heading": "Limpieza previa opcional: por qué lavar una pluma nueva",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una estilográfica llegue precintada, sus piezas internas pueden conservar restos de aceites de mecanizado o tinta azul de prueba de fábrica (habitual en Lamy o Pelikan). Esos residuos pueden hacer que la tinta fluya a trompicones en las primeras páginas.",
+        "Un lavado previo lleva dos minutos: llena un vaso con agua tibia (nunca caliente) y una gota mínima de lavavajillas neutro. Haz pasar el agua por la sección con una pera de goma o convertidor, aclara bien y deja secar sobre papel absorbente diez minutos."
+      ],
+      "bullets": [
+        "En plumas de cartucho sin convertidor, basta con sumergir la sección en el vaso y soplar suavemente o usar una pera de oído.",
+        "Si ves salir un rastro azul claro del alimentador en una Lamy o Kaweco nueva, es totalmente normal: procede de las pruebas de fábrica."
+      ]
+    },
+    {
+      "id": "como-cargar-tinta-segun-sistema",
+      "heading": "Cómo cargar tinta según el sistema de tu pluma",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas cartuchos desechables, sujeta la sección en vertical con el plumín hacia abajo e inserta el extremo estrecho del cartucho en la boquilla interna aplicando presión firme y recta hasta sentir un clic claro (o percibir que la pequeña bola selladora cede hacia dentro). No gires el cartucho con fuerza para no dañar el vástago perforador del alimentador.",
+        "Si cargas desde tintero mediante convertidor o émbolo integrado, sumerge el plumín completo hasta cubrir el borde frontal de la sección de agarre (el agujero respirador del plumín debe quedar bajo la tinta). Acciona el émbolo lentamente hacia abajo y luego hacia arriba, espera tres segundos antes de sacarlo del frasco para que no entre aire y limpia el exceso de tinta de la boquilla con un pañuelo suave."
+      ],
+      "callout": {
+        "label": "Truco para llenar sin burbujas",
+        "text": "Al cargar un convertidor o émbolo desde tintero, realiza dos ciclos completos sumergido: el primero purga el aire atrapado en el alimentador y el segundo llena el depósito casi al cien por cien."
+      }
+    },
+    {
+      "id": "purgado-y-primeros-trazos",
+      "heading": "Purgado del alimentador y primeros trazos correctos",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia crítica entre cargar con cartucho y cargar con tintero es el tiempo de espera. Cuando sumerges la pluma en un tintero, el alimentador ya queda saturado y escribe al instante. En cambio, al pinchar un cartucho nuevo, el alimentador está completamente seco y la tinta tarda entre uno y tres minutos en descender por gravedad y capilaridad.",
+        "Para acelerar el proceso con un cartucho recién pinchado, apoya la pluma verticalmente con el capuchón puesto durante un par de minutos, o presiona muy suavemente los laterales del cartucho una sola vez hasta ver brillar tinta bajo los gavilanes. Al escribir, mantén el plumín mirando hacia arriba, con un ángulo aproximado de 45 grados respecto al papel y sin apretar."
+      ],
+      "bullets": [
+        "No sacudas la pluma hacia abajo para hacer bajar la tinta: salpicarás el escritorio y el interior del capuchón.",
+        "La estilográfica debe deslizarse por su propio peso; si notas que debes presionar como con un bolígrafo, revisa que el alimentador no siga seco."
+      ]
+    },
+    {
+      "id": "errores-principiante-obstruyen-pluma",
+      "heading": "Errores de principiante que obstruyen o dañan una pluma nueva",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave es cargar tinta de caligrafía, tinta china o tinta acrílica pensando que sirve para estilográficas. Contienen goma laca o resinas que se solidifican en los microcanales del alimentador e inutilizan la pluma. Usa solo tintas formuladas para estilográfica.",
+        "Otro hábito perjudicial es dejar la pluma destapada varios minutos sobre la mesa. La tinta basada en agua se evapora en la punta expuesta y forma una costra temporal. Apoya siempre el capuchón en cada pausa."
+      ],
+      "bullets": [
+        "No mezcles tintas de diferentes marcas directamente dentro del convertidor sin lavar antes.",
+        "No dejes cartuchos pinchados sin usar durante seis meses seguidos; la tinta se evapora y se espesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no sale tinta justo después de poner un cartucho nuevo?",
+      "answer": "Porque el alimentador interno está seco y la tinta necesita entre uno y tres minutos para recorrer los canales capilares hasta el iridio. Coloca la pluma en vertical con la punta hacia abajo durante dos minutos o aprieta suavemente el cartucho una vez."
+    },
+    {
+      "question": "¿Es obligatorio lavar una pluma nueva antes de usarla por primera vez?",
+      "answer": "No es obligatorio en todas las marcas, pero sí muy recomendable. Un enjuague rápido con agua tibia elimina restos de aceite de fabricación y evita fallos de flujo en el primer cartucho."
+    },
+    {
+      "question": "¿Puedo usar cualquier cartucho en cualquier pluma estilográfica?",
+      "answer": "No. Muchas marcas europeas usan el estándar internacional, pero fabricantes como Lamy, Pilot, Platinum, Sailor y Parker utilizan boquillas propietarias que solo aceptan sus propios cartuchos o convertidores."
+    },
+    {
+      "question": "¿Qué hago si el plumín rasca en los primeros trazos?",
+      "answer": "Primero comprueba que no estás rotando la muñeca ni presionando en exceso. Si el rascado continúa en una dirección concreta (por ejemplo de izquierda a derecha), limpia bien el corte del plumín y revisa con lupa si los gavilanes están ligeramente desalineados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

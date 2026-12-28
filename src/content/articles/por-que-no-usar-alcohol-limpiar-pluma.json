@@ -1,0 +1,193 @@
+{
+  "id": 57,
+  "slug": "por-que-no-usar-alcohol-limpiar-pluma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Por Qué NUNCA Debes Usar Alcohol, Acetona ni Agua Caliente en una Pluma",
+  "metaDescription": "Guía práctica sobre se puede limpiar pluma estilografica con alcohol: explicación directa, tabla técnica, errores habituales y consejos de escritura.",
+  "primaryKeyword": "se puede limpiar pluma estilografica con alcohol",
+  "secondaryKeywords": [
+    "se puede limpiar",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre se puede limpiar pluma estilografica con alcohol",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Seguridad química y conservación",
+    "fillingSystem": "Resinas acrílicas, policarbonato, celuloide y ebonita",
+    "nibOrRefill": "Protección de alimentadores, juntas y acabados",
+    "idealPaper": "Paño de microfibra limpio y agua destilada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1127,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, nunca debes limpiar una pluma estilográfica con alcohol (etanol o isopropílico), acetona ni agua hirviendo. El alcohol provoca microfisuras internas (crazing) en resinas acrílicas y policarbonatos como los de TWSBI o Pilot, disuelve lacas y sacos de látex; la acetona funde literalmente el plástico ABS y el celuloide en segundos; y el agua caliente deforma las aletas del alimentador y destruye el ajuste del plumín.",
+  "comparisonTable": {
+    "caption": "Reacción de los materiales de una pluma frente a limpiadores domésticos prohibidos",
+    "headers": [
+      "Agente limpiador",
+      "Material afectado",
+      "Daño físico o químico",
+      "Alternativa segura"
+    ],
+    "rows": [
+      [
+        "Alcohol etílico / isopropílico",
+        "Acrílico, policarbonato, celuloide, lacas",
+        "Agrietamiento por estrés (crazing), opacidad y rotura",
+        "Agua destilada o limpiador específico sin alcohol"
+      ],
+      [
+        "Acetona / Quitaesmalte",
+        "ABS (Lamy Safari), resina, celuloide",
+        "Fusión inmediata y deformación irreversible",
+        "Limpiador específico (pen flush) sin disolventes"
+      ],
+      [
+        "Agua caliente (> 45 °C)",
+        "Alimentadores plásticos, ebonita, pegamentos",
+        "Alabeo de aletas, decoloración y pérdida de sellado",
+        "Agua templada por debajo de 35 °C"
+      ],
+      [
+        "Lejía / Amoníaco puro",
+        "Aluminio, latón, chapados de oro/rodio",
+        "Corrosión galvánica y pérdida del baño metálico",
+        "Jabón neutro muy diluido + aclarado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Diamine Pen Flush Limpiador para Estilográficas",
+      "badge": "Fórmula sin alcohol",
+      "bestFor": "Sustituir remedios caseros peligrosos al limpiar plumas de resina o acrílico",
+      "category": "Solución de mantenimiento segura",
+      "fillingSystem": "Compatible con acrílicos, ABS, émbolos y convertidores",
+      "nibOrTip": "Apto para plumines de acero, oro y titanio",
+      "priceRange": "11–16 €",
+      "keySpecs": [
+        "Formulado libre de etanol, isopropanol y acetona",
+        "Respeta juntas tóricas de goma y depósitos transparentes",
+        "Neutraliza restos de tintas ácidas o muy saturadas"
+      ],
+      "pros": [
+        "Elimina el riesgo de grietas en cuerpos transparentes (demonstrators)",
+        "Limpia con rapidez sin atacar lacas ni grabados",
+        "Listo para usar directamente o diluido según suciedad"
+      ],
+      "cons": [
+        "No debe mezclarse con otros productos químicos en el mismo recipiente",
+        "Siempre exige un aclarado final con agua limpia"
+      ],
+      "analysis": "Quienes buscan limpiar rápido una pluma suelen caer en la tentación de usar alcohol de botiquín pensando que evapora antes. Un limpiador específico como el de Diamine ofrece la capacidad tensioactiva necesaria para desprender tinta seca manteniendo intacta la estructura molecular de los polímeros modernos.",
+      "queryES": "Diamine limpiador pluma estilografica pen flush",
+      "queryUS": "Diamine fountain pen flush cleaner"
+    },
+    {
+      "name": "Paño de microfibra y grasa de silicona pura",
+      "badge": "Kit básico de conservación",
+      "bestFor": "Pulir el cuerpo sin químicos y mantener estancas las roscas y émbolos",
+      "category": "Conservación exterior e interna",
+      "fillingSystem": "Para plumas de émbolo y eyedropper",
+      "nibOrTip": "Microfibra sin pelusa y silicona inerte",
+      "priceRange": "8–14 €",
+      "keySpecs": [
+        "Paño suave que retira huellas sin rayar resinas brillantes",
+        "Grasa de silicona 100 % pura sin derivados del petróleo",
+        "Lubrica juntas tóricas sin hinchar la goma"
+      ],
+      "pros": [
+        "Evita el uso de toallitas con alcohol para limpiar manchas externas",
+        "Prolonga la suavidad de émbolos y cierres roscados",
+        "Inerte químicamente frente a cualquier tinta"
+      ],
+      "cons": [
+        "La grasa de silicona debe aplicarse en cantidades mínimas",
+        "Un exceso de silicona en el alimentador puede bloquear el flujo de tinta"
+      ],
+      "analysis": "Para eliminar restos de tinta de los dedos o del exterior de una boquilla basta un paño de microfibra humedecido con agua. Si además mantienes las juntas lubricadas con silicona pura (nunca vaselina ni aceites minerales), evitarás filtraciones y roscas atascadas durante años.",
+      "queryES": "grasa silicona pura pluma estilografica microfibra",
+      "queryUS": "fountain pen pure silicone grease"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alcohol-y-agrietamiento-resinas",
+      "heading": "Qué le hace el alcohol a las resinas y cuerpos transparentes",
+      "paragraphs": [
+        "El alcohol etílico (de farmacia) y el alcohol isopropílico son enemigos directos de la mayoría de plásticos utilizados en estilográficas modernas. Materiales como el policarbonato, el PMMA (acrílico) o el poliestireno sufren un fenómeno denominado stress cracking o crazing al entrar en contacto con alcoholes.",
+        "Aunque a simple vista parezca que la pluma solo se ha secado rápido, el alcohol penetra en las microtensiones creadas durante el moldeo por inyección del barril o del capuchón. Horas o días después aparecen telarañas de microfisuras blancas, el plástico pierde transparencia y la rosca acaba partiendo al cerrarla."
+      ],
+      "bullets": [
+        "Las plumas transparentes (demonstrators) como TWSBI, Pilot Custom 823 o Pelikan M205 son especialmente vulnerables.",
+        "En plumas lacadas o con acabado mate (como Lamy 2000 o modelos urushi), el alcohol levanta el barniz protector.",
+        "En modelos vintage con saco de goma o ebonita, reseca y agrieta el caucho al instante."
+      ]
+    },
+    {
+      "id": "acetona-y-disolventes",
+      "heading": "Por qué la acetona y el quitaesmalte destruyen la pluma al instante",
+      "paragraphs": [
+        "La acetona es un disolvente orgánico mucho más agresivo que el alcohol. Si sumerges o frotas con acetona una Lamy Safari (fabricada en plástico ABS) o una pluma clásica de celuloide, el disolvente reblandece y funde la superficie en cuestión de segundos.",
+        "El resultado es irreversible: el plástico queda pegajoso, pierde su brillo, se borran los grabados y las aletas del alimentador se pegan entre sí cerrando el paso de la tinta. Tampoco deben usarse aguarrás, disolvente universal ni limpiacristales industriales."
+      ],
+      "callout": {
+        "label": "Cuidado con las toallitas desinfectantes",
+        "text": "Muchas personas limpian sus bolígrafos y plumas con toallitas hidroalcohólicas o gel desinfectante tras la pandemia. Ese gesto repetido vuelve quebradizas las boquillas y acaba rajando los capuchones por la zona del clip."
+      }
+    },
+    {
+      "id": "peligro-agua-caliente",
+      "heading": "El riesgo oculto del agua caliente o hirviendo",
+      "paragraphs": [
+        "Existe el mito de que hervir una pluma o pasarla bajo el chorro muy caliente del grifo disuelve mejor la tinta seca. Sin embargo, los alimentadores modernos están inyectados en termoplásticos precisos con canales de apenas décimas de milímetro.",
+        "Por encima de 50 °C, muchos plásticos se dilatan y pierden su forma original; al enfriarse, el alimentador ya no asienta hermético contra el plumín, provocando goteos constantes o cortes de flujo. En plumas antiguas de ebonita, el agua caliente oxida el azufre superficial y torna el negro brillante en un marrón apagado."
+      ]
+    },
+    {
+      "id": "protocolo-seguro-sin-quimicos",
+      "heading": "Qué usar en su lugar para limpiar sin riesgos",
+      "paragraphs": [
+        "La tinta estilográfica es de base acuosa, por lo que el 95 % de las limpiezas se resuelven únicamente con agua fría o ligeramente tibia (alrededor de 25–30 °C) y paciencia. Si necesitas desincrustar restos antiguos, el agua destilada con una gota mínima de jabón neutro de vajillas o un limpiador comercial formulado para estilográficas es totalmente seguro.",
+        "Si alguna vez has manchado el cuerpo de una pluma con tinta resistente, frota con un paño de microfibra humedecido en agua. Si la mancha persiste en una resina moderna blanca, consulta siempre al fabricante antes de aplicar cualquier producto distinto al agua."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede limpiar al menos el plumín metálico con alcohol?",
+      "answer": "Aunque el acero inoxidable y el oro no se disuelven en alcohol, el plumín está en contacto directo con el alimentador plástico y la boquilla. Al mojar el plumín, el alcohol sube por capilaridad hacia el interior plástico y provoca daños ocultos. No merece la pena el riesgo."
+    },
+    {
+      "question": "¿Qué hago si ya limpié mi pluma con alcohol por error?",
+      "answer": "Aclárala de inmediato con abundante agua limpia tibia para retirar cualquier residuo, sécala bien con papel absorbente y revísala con luz lateral. Si no han aparecido grietas ni opacidad, no vuelvas a repetirlo y lubrica las juntas si notas sequedad."
+    },
+    {
+      "question": "¿Puedo usar alcohol para limpiar el exterior de una pluma metálica?",
+      "answer": "No es recomendable, porque muchas plumas metálicas llevan recubrimientos de laca, pintura o barnices transparentes (como latón lacado o aluminio anodizado) que pueden perder brillo o decolorarse con el etanol."
+    },
+    {
+      "question": "¿El agua oxigenada o el vinagre son seguros para limpiar plumas?",
+      "answer": "No. El agua oxigenada oxida componentes metálicos y el vinagre es un ácido que puede atacar chapados, muelles internos y piezas de latón o acero de baja calidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

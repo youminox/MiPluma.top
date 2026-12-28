@@ -1,0 +1,204 @@
+{
+  "id": 72,
+  "slug": "compatibilidad-cartuchos-convertidores-pilot",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Guía de Compatibilidad Pilot: IC-50, CON-40, CON-70N y Alerta MR Europeo",
+  "metaDescription": "Guía práctica sobre compatibilidad cartuchos convertidores pilot con 40 con 70: explicación directa, tabla técnica, errores habituales y consejos de.",
+  "primaryKeyword": "compatibilidad cartuchos convertidores pilot con 40 con 70",
+  "secondaryKeywords": [
+    "compatibilidad cartuchos convertidores",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre compatibilidad cartuchos convertidores pilot con 40 con 70",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Sistemas de alimentación propietarios y estándar internacional",
+    "fillingSystem": "Cartucho propietario Pilot IC-50/IC-100 y convertidores CON-40 / CON-70N",
+    "nibOrRefill": "Boquilla ancha propietaria Pilot (~5.5 mm) vs boquilla internacional (~2.4 mm)",
+    "idealPaper": "No aplica (compatibilidad mecánica de depósitos de tinta)",
+    "compatibilityAlert": "ALERTA PILOT MR EUROPEO: La Pilot MR vendida en Europa utiliza cartuchos y convertidores Estándar Internacionales cortos, NO los cartuchos Pilot IC-50 ni los convertidores CON-40 o CON-70N."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1170,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Casi todas las plumas estilográficas Pilot (Kaküno, Prera, Explorer, Custom 74, Falcon y Capless/Vanishing Point) utilizan el sistema propietario ancho de la marca: cartuchos Pilot IC-50/IC-100 y el convertidor CON-40. El convertidor CON-70N de gran capacidad (1.1 ml) solo cabe en cuerpos largos y anchos como Custom 74, Kaküno y Explorer. La gran excepción es la Pilot MR vendida en Europa, que usa exclusivamente cartuchos Estándar Internacionales cortos.",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad oficial entre modelos Pilot, cartuchos y convertidores",
+    "headers": [
+      "Modelo de pluma Pilot",
+      "Cartucho compatible",
+      "Convertidor CON-40 (0.4 ml)",
+      "Convertidor CON-70N (1.1 ml)",
+      "Nota técnica"
+    ],
+    "rows": [
+      [
+        "Pilot Kaküno / Explorer / Lightive",
+        "Pilot IC-50 / IC-100",
+        "Sí",
+        "Sí",
+        "El CON-70N encaja sin roces en el barril"
+      ],
+      [
+        "Pilot Custom 74 / 91 / 912 / 742 / 743",
+        "Pilot IC-50 / IC-100",
+        "Sí",
+        "Sí",
+        "Recomendado CON-70N para plumines M/B/Music"
+      ],
+      [
+        "Pilot Prera / Capless / Vanishing Point",
+        "Pilot IC-50 / IC-100",
+        "Sí",
+        "No (demasiado largo)",
+        "En Capless usar el capuchón metálico sobre cartucho"
+      ],
+      [
+        "Pilot Metropolitan (USA / Japón)",
+        "Pilot IC-50 / IC-100",
+        "Sí",
+        "No (no cabe en diámetro)",
+        "Suele incluir convertidor de presión CON-B"
+      ],
+      [
+        "Pilot MR (Versión Europea MR1/MR2/MR3)",
+        "Estándar Internacional corto",
+        "No compatible",
+        "No compatible",
+        "Admite Pelikan 4001, Kaweco y convertidor internacional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Convertidor Pilot CON-40",
+      "badge": "Compatibilidad universal Pilot",
+      "bestFor": "Cualquier Pilot japonesa o americana, incluyendo Prera, Capless y Metropolitan USA",
+      "category": "Convertidor de émbolo a rosca con agitadores metálicos",
+      "fillingSystem": "Pistón helicoidal con 4 microesferas de acero",
+      "nibOrTip": "Boquilla ancha propietaria Pilot",
+      "priceRange": "7–11 €",
+      "keySpecs": [
+        "Longitud compacta compatible con Vanishing Point y E95s",
+        "Cuatro bolas internas agitadoras",
+        "Capacidad útil aproximada de 0.4 a 0.5 ml"
+      ],
+      "pros": [
+        "Encaja en toda la gama propietaria de Pilot sin excepción",
+        "Las bolas evitan que la tinta quede atrapada al fondo"
+      ],
+      "cons": [
+        "Capacidad escasa para plumines anchos o escritura intensa",
+        "Suele dejar burbuja de aire si no se purga al cargar"
+      ],
+      "analysis": "El CON-40 sustituyó a los antiguos CON-20 y CON-50 como convertidor universal Pilot. Su punto débil es el volumen reducido (~0.4 ml). Si tu pluma admite el CON-70N (como Kaküno o Custom 74), este último duplica con creces la autonomía.",
+      "queryES": "Pilot CON-40 convertidor",
+      "queryUS": "Pilot CON-40 fountain pen converter"
+    },
+    {
+      "name": "Convertidor Pilot CON-70N (Nueva Versión)",
+      "badge": "Máxima capacidad",
+      "bestFor": "Pilot Custom 74, Custom Heritage 912, Kaküno y Explorer",
+      "category": "Convertidor de carga por pulsador de vacío",
+      "fillingSystem": "Botón pulsador superior (bomba de vacío)",
+      "nibOrTip": "Boquilla ancha propietaria Pilot",
+      "priceRange": "11–16 €",
+      "keySpecs": [
+        "Capacidad real de 1.0 a 1.1 ml",
+        "Mecanismo renovado (N) más suave y fácil de limpiar",
+        "Cuerpo transparente para controlar el nivel"
+      ],
+      "pros": [
+        "Autonomía similar a un cartucho completo con tinta de tintero",
+        "Carga rápida mediante pulsador superior"
+      ],
+      "cons": [
+        "No cabe en Pilot Prera, Capless ni Metropolitan",
+        "Exige sumergir todo el plumín en el tintero para hacer vacío"
+      ],
+      "analysis": "El CON-70N actualiza el clásico CON-70 corrigiendo la dureza del pulsador. En una Pilot Kaküno, Explorer o Custom 74 es la mejor opción para evitar recargas frecuentes. Nunca lo fuerces en una Capless o Prera porque el cuerpo no cerrará.",
+      "queryES": "Pilot CON-70N convertidor",
+      "queryUS": "Pilot CON-70N fountain pen converter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-propietario-pilot-ic50",
+      "heading": "Así funciona el sistema propietario de Pilot (cartuchos IC-50 e IC-100)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de marcas europeas como Kaweco o Faber-Castell, Pilot diseñó su propio estándar de alimentación con una boca muy ancha (unos 5.5 mm de diámetro interior) y sin cuello estrecho. Esta apertura amplia facilita un flujo de tinta muy constante y permite que el cartucho cierre mediante un pequeño disco plástico interno que se desplaza al insertarlo en la pluma.",
+        "En las tiendas encontrarás los cartuchos Pilot bajo las referencias IC-50 (caja de 6 unidades) e IC-100 (caja de 12 unidades). Físicamente son idénticos: miden unos 57 mm de largo, almacenan alrededor de 0.9 ml de tinta y sirven tanto para las plumas escolares como para las series de oro de gama alta."
+      ],
+      "bullets": [
+        "Cartuchos IC-50 / IC-100: compatibles con Kaküno, Prera, Explorer, Lightive, Custom 74, Custom Heritage, Falcon y Capless.",
+        "Excepción Parallel Pen: los cartuchos IC-P3 de las Pilot Parallel comparten exactamente la misma boca que los IC-50, por lo que son intercambiables mecánicamente aunque su tinta sea más fluida.",
+        "Reutilización con jeringuilla: gracias a su boca ancha, el cartucho Pilot IC-50 es uno de los más fáciles de lavar y rellenar con tinta de tintero para lograr más capacidad que un CON-40."
+      ]
+    },
+    {
+      "id": "alerta-pilot-mr-europea-vs-metropolitan",
+      "heading": "Alerta crítica: la diferencia entre Pilot MR europea y Pilot Metropolitan",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la confusión que más devoluciones y compras erróneas provoca en España y Latinoamérica. Aunque por fuera son exactamente la misma pluma metálica con cuerpo de latón, Pilot comercializa dos variantes internas distintas según la región de distribución.",
+        "La Pilot MR vendida oficialmente en Europa (colecciones MR1 Classic, MR2 Animal y MR3 Retro Pop en caja europea) incorpora un alimentador modificado para aceptar exclusivamente cartuchos Estándar Internacionales cortos (como los Pelikan 4001, Waterman cortos o Kaweco). Si intentas meter un cartucho Pilot IC-50 o un convertidor CON-40 en una MR europea, simplemente no entrará."
+      ],
+      "callout": {
+        "label": "Cómo identificar tu modelo en 5 segundos",
+        "text": "Desenrosca el cuerpo y mira dentro de la boquilla: si ves un pin fino y estrecho rodeado por un pozo profundo, tu pluma es una Pilot MR Europea (usa estándar internacional). Si ves una espiga ancha con una muesca plana sin pozo estrecho, es una Metropolitan americana/japonesa (usa Pilot IC-50 y CON-40)."
+      }
+    },
+    {
+      "id": "elegir-entre-con40-con70n",
+      "heading": "CON-40 vs CON-70N: cómo exprimir la capacidad de carga sin burbujas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu pluma acepta el CON-70N, la decisión es sencilla: ofrece más del doble de tinta (1.1 ml frente a 0.4 ml) y se llena pulsando el botón metálico superior 4 o 5 veces rápidas mientras el plumín permanece sumergido en el tintero. Las burbujas suben automáticamente por el tubo central.",
+        "Si tu modelo solo admite el CON-40 (como la Prera, la Capless/Vanishing Point o la Metropolitan USA), existe un truco infalible para llenarlo al 95 %: carga primero el convertidor girando el émbolo, saca el plumín del tintero, apunta la punta hacia arriba, gira el émbolo para expulsar el aire acumulado, vuelve a sumergir y absorbe el resto de tinta. Como alternativa aún más práctica, rellena un cartucho IC-50 limpio con jeringuilla de punta roma."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-capless-convertidores",
+      "heading": "Cuidados especiales en la Pilot Capless y errores que dañan el alimentador",
+      "level": 2,
+      "paragraphs": [
+        "En las plumas retráctiles Pilot Capless (Vanishing Point y Decimo), el mecanismo empuja directamente sobre la parte trasera del cartucho o convertidor. Si usas cartuchos IC-50, es obligatorio colocar encima la funda metálica plateada incluida en la caja.",
+        "Sin esa funda protectora, el muelle interno puede aplastar el plástico del cartucho. Al instalar el convertidor CON-40 debes retirar esa funda, ya que su cuerpo tiene la rigidez y longitud exactas para el mecanismo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un convertidor estándar internacional en una Pilot MR europea?",
+      "answer": "Sí, pero ten cuidado con la longitud y el diámetro de la cola. Los convertidores internacionales estándar tipo Schmidt K5 o Faber-Castell suelen entrar sin problema, aunque algunos modelos con base muy ancha (como ciertos Waterman antiguos) pueden rozar en el estrechamiento final del barril."
+    },
+    {
+      "question": "¿Por qué el convertidor CON-40 lleva cuatro bolitas metálicas sueltas?",
+      "answer": "Son agitadores diseñados para romper la tensión superficial de la tinta. En depósitos estrechos, la tinta puede quedar pegada al fondo sin bajar hacia el alimentador; las bolas se mueven al escribir y garantizan un flujo continuo hasta la última gota."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Pilot CON-70 antiguo y el nuevo CON-70N?",
+      "answer": "El CON-70N sustituyó al CON-70 original manteniendo exactamente las mismas dimensiones y compatibilidad, pero con un mecanismo de pulsador rediseñado que ofrece menos resistencia al presionar y facilita la expulsión de restos de tinta al limpiarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

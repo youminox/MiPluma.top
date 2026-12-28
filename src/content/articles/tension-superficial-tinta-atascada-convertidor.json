@@ -1,0 +1,198 @@
+{
+  "id": 198,
+  "slug": "tension-superficial-tinta-atascada-convertidor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Por Qué se Queda la Tinta Pegada Arriba en el Convertidor y Cómo Solucionarlo",
+  "metaDescription": "Guía práctica sobre tinta pegada arriba convertidor pluma solucion: explicación directa, tabla técnica, errores habituales y consejos de escritura fina.",
+  "primaryKeyword": "tinta pegada arriba convertidor pluma solucion",
+  "secondaryKeywords": [
+    "tinta pegada arriba",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre tinta pegada arriba convertidor pluma solucion",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Física de fluidos y mantenimiento de convertidores",
+    "fillingSystem": "Aplica a convertidores de pistón y cartuchos estrechos (especialmente diámetro < 5 mm)",
+    "nibOrRefill": "Interacción entre tensión superficial de la tinta y pared hidrofóbica del plástico",
+    "idealPaper": "No depende del papel; el corte de flujo ocurre antes de llegar al alimentador",
+    "compatibilityAlert": "Nunca agites la pluma bruscamente hacia abajo con el capuchón quitado para bajar la tinta: salpicarás tinta por todo el escritorio y puedes dañar el alimentador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1108,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando la tinta se queda pegada en la parte superior del convertidor o del cartucho sin bajar hacia el alimentador, el culpable es la tensión superficial combinada con un tubo estrecho de plástico hidrofóbico y posibles restos de aceite de fabricación. Para solucionarlo al instante, da un golpe seco suave al cuerpo con el plumín hacia abajo o gira el pistón medio milímetro; para evitarlo de raíz, limpia el convertidor con agua y una gota de jabón lavavajillas o añade una microesfera agitadora.",
+  "comparisonTable": {
+    "caption": "Causas frecuentes de tinta atascada arriba en el convertidor y solución recomendada",
+    "headers": [
+      "Síntoma observado",
+      "Causa física principal",
+      "Solución rápida en el momento",
+      "Prevención definitiva"
+    ],
+    "rows": [
+      [
+        "La tinta no baja aunque el depósito esté a la mitad",
+        "Tensión superficial en tubo estrecho y plástico hidrofóbico",
+        "Golpecito suave vertical con capuchón puesto",
+        "Lavado interno con agua y microgota de lavavajillas"
+      ],
+      [
+        "Se forman gotas aisladas adheridas a las paredes",
+        "Restos de aceite desmoldante de fábrica",
+        "Avanzar el pistón hasta tocar la burbuja de aire",
+        "Desengrasar el convertidor y enjuagar muy bien"
+      ],
+      [
+        "Ocurre solo con tintas muy densas o con shimmer",
+        "Alta viscosidad y menor humectación del líquido",
+        "Mover ligeramente la pluma en horizontal antes de escribir",
+        "Usar convertidor con bola/resorte agitador (ej. Pilot CON-40)"
+      ],
+      [
+        "Fallo intermitente tras varios meses de uso",
+        "Residuos secos o grasa de silicona desplazada",
+        "Purgar 1-2 gotas con el émbolo sobre un pañuelo",
+        "Limpieza completa y reaplicación mínima de silicona solo en la junta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Convertidor Pilot CON-40",
+      "badge": "Con agitadores integrados",
+      "bestFor": "Romper la tensión superficial de forma automática en plumas Pilot compatibles",
+      "category": "Convertidor propietario con bolas de acero",
+      "fillingSystem": "Pistón roscado con cuatro microesferas metálicas internas",
+      "nibOrTip": "Compatible con Pilot Metropolitan, Kakuno, Custom 74 y Prera",
+      "priceRange": "8–12 €",
+      "keySpecs": [
+        "Cuatro pequeñas bolas de acero inoxidable en el interior del depósito",
+        "Jaula retenedora que impide que las bolas tapen la entrada del alimentador",
+        "Cuerpo transparente para vigilar el nivel de tinta"
+      ],
+      "pros": [
+        "Rompe la tensión superficial con el movimiento normal de la mano",
+        "Evita que la tinta quede colgada en la parte trasera",
+        "Construcción robusta y ajuste firme en plumas Pilot"
+      ],
+      "cons": [
+        "Capacidad reducida (aprox. 0,4 ml útiles)",
+        "Las bolas producen un ligero tintineo si agitas la pluma"
+      ],
+      "analysis": "El Pilot CON-40 ejemplifica la solución mecánica directa contra la tinta atascada arriba: al incorporar cuatro bolitas metálicas sueltas dentro de la cámara, cualquier inclinación rompe la película de líquido adherida al plástico y devuelve la tinta al alimentador sin intervención del usuario.",
+      "queryES": "convertidor pilot con 40",
+      "queryUS": "Pilot CON-40 fountain pen converter"
+    },
+    {
+      "name": "Convertidor Universal Schmidt K5",
+      "badge": "Estándar desmontable",
+      "bestFor": "Sustituir convertidores genéricos de baja calidad y limpiar a fondo el interior",
+      "category": "Convertidor estándar internacional de gama alta",
+      "fillingSystem": "Pistón roscado con collarín metálico desmontable",
+      "nibOrTip": "Boca universal de 2,4 mm compatible con Faber-Castell, Kaweco, Jinhao y Pelikan",
+      "priceRange": "6–10 €",
+      "keySpecs": [
+        "Aro metálico superior desenroscable para limpieza integral",
+        "Pistón suave con junta estanca de precisión",
+        "Capacidad estándar cercana a 0,8 ml"
+      ],
+      "pros": [
+        "Permite desengrasar el tubo interior por completo si aparece tensión superficial",
+        "No pierde estanqueidad con el uso prolongado",
+        "Compatible con la gran mayoría de plumas europeas"
+      ],
+      "cons": [
+        "No incluye bola ni resorte agitador de fábrica",
+        "Conviene comprobar que el collarín no quede demasiado ancho en barriles muy finos"
+      ],
+      "analysis": "Muchos problemas de tinta colgada aparecen en convertidores genéricos baratos cuyo plástico interior retiene restos de fabricación o cuyo pistón deja película de grasa por las paredes. Cambiar a un Schmidt K5 —y desengrasarlo antes del primer uso— elimina casi por completo el fenómeno.",
+      "queryES": "convertidor schmidt k5 universal",
+      "queryUS": "Schmidt K5 fountain pen converter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-tinta-colgada-convertidor",
+      "heading": "La física detrás del atasco: tensión superficial y plástico hidrofóbico",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la tinta queda suspendida arriba del convertidor y el alimentador se seca, no hay una obstrucción sólida sino un equilibrio físico. El agua tiene una tensión superficial elevada y sus moléculas forman una película elástica.",
+        "En tubos estrechos de 4 o 5 mm de plástico hidrofóbico, la adhesión y cohesión del menisco superan el peso de la tinta, atrapando aire debajo e impidiendo que baje por gravedad."
+      ]
+    },
+    {
+      "id": "soluciones-rapidas-momento",
+      "heading": "Cómo bajar la tinta al instante sin manchar el escritorio",
+      "level": 2,
+      "paragraphs": [
+        "Si la pluma se corta y ves la tinta pegada arriba, tienes dos maniobras seguras:",
+        "Primera: con el capuchón bien cerrado y el plumín hacia abajo, da dos o tres golpecitos suaves con el dedo sobre el cuerpo para romper el menisco sin salpicar.",
+        "Segunda: gira despacio la perilla del convertidor hacia abajo hasta empujar el aire y hacer que la tinta toque la entrada del alimentador."
+      ],
+      "callout": {
+        "label": "Evita sacudir la pluma destapada",
+        "text": "Sacudir la pluma al aire como si fuera un termómetro antiguo casi siempre acaba proyectando gotas de tinta desde el alimentador sobre el papel, la ropa o la pared."
+      }
+    },
+    {
+      "id": "solucion-definitiva-desengrase-y-agitadores",
+      "heading": "Solución definitiva: desengrase con jabón y agitadores internos",
+      "level": 2,
+      "paragraphs": [
+        "Si el fallo se repite en cada carga, suele haber restos de aceite de fabricación o grasa de silicona en la pared interna. Aspira y expulsa agua tibia con una gota mínima de lavavajillas neutro y aclara muy bien después para no alterar el flujo.",
+        "Otra solución eficaz es usar convertidores con bola de acero o microresorte (como Pilot CON-40 o modelos de Sailor/Platinum), cuyo peso móvil rompe el menisco al escribir."
+      ],
+      "bullets": [
+        "Desmonta el convertidor si es tipo Schmidt K5 para limpiar el tubo con un bastoncillo húmedo.",
+        "Si aplicas grasa de silicona para suavizar el pistón, usa una cantidad casi invisible solo en la junta de goma, nunca en las paredes transparentes.",
+        "Si rellenas cartuchos reciclados, puedes reutilizar la pequeña bola de acero que traen algunos cartuchos Platinum o de cristal."
+      ]
+    },
+    {
+      "id": "cuando-es-culpa-de-la-tinta",
+      "heading": "Cómo influye el tipo de tinta en este fenómeno",
+      "level": 2,
+      "paragraphs": [
+        "Las tintas llamadas 'secas' (como Pelikan 4001 o Lamy básica) tienen mayor tensión superficial y se quedan pegadas arriba con más facilidad que las tintas muy lubricadas (Pilot Iroshizuku, Waterman o Diamine estándar). Cambiar a una tinta más húmeda suele resolver el problema sin tocar el convertidor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que se quede tinta pegada arriba en un convertidor nuevo?",
+      "answer": "Sí, es muy frecuente en convertidores recién estrenados debido a los restos microscópicos de lubricante de moldeo en el plástico. Un lavado inicial con agua templada y una gota mínima de lavavajillas neutro suele eliminar el problema por completo."
+    },
+    {
+      "question": "¿Puedo añadir una gota de jabón directamente en el convertidor lleno de tinta?",
+      "answer": "No es recomendable añadir jabón dentro de un convertidor ya cargado porque resulta casi imposible dosificar una cantidad tan pequeña: el exceso volverá la tinta incontrolable, provocará sangrado en el papel y hará que gotee por el plumín. Es mucho mejor lavar el convertidor vacío y aclararlo."
+    },
+    {
+      "question": "¿Por qué no ocurre esto tan a menudo en plumas de émbolo integrado?",
+      "answer": "Las plumas de émbolo integrado (como TWSBI Eco o Pelikan Souverän) tienen un diámetro interno bastante más ancho (entre 7 y 9 mm frente a los 4 mm de un convertidor). A mayor diámetro, menor es la fuerza capilar que sostiene la tinta arriba frente al peso del líquido."
+    },
+    {
+      "question": "¿Sirve girar el convertidor cada vez que deja de escribir?",
+      "answer": "Sirve como solución puntual para salir del paso, pero no conviene convertirlo en rutina constante porque puedes forzar una sobrealimentación y provocar un borrón en el papel. Si pasa a diario, limpia el convertidor o cambia a un modelo con agitador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

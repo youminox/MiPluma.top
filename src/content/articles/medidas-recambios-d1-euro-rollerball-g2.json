@@ -1,0 +1,203 @@
+{
+  "id": 230,
+  "slug": "medidas-recambios-d1-euro-rollerball-g2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Guía de Medidas de Recambios: D1 Multipen, Euro-Style 888, Parker G2 y Cross",
+  "metaDescription": "Guía práctica sobre medidas recambios boligrafo d1 euro style g2: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "medidas recambios boligrafo d1 euro style g2",
+  "secondaryKeywords": [
+    "medidas recambios boligrafo",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre medidas recambios boligrafo d1 euro style g2",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Estándares de recambios para bolígrafo y rollerball",
+    "fillingSystem": "Cartuchos presurizados, de tinta híbrida, gel y tinta líquida sellada",
+    "nibOrRefill": "Formatos D1 (67 mm), Parker G2 (98 mm), Euro-Style 888 (110,6 mm) y Cross (116 mm)",
+    "idealPaper": "Papel de 80 a 100 g/m² para gel y rollerball; cualquier soporte en tinta base aceite",
+    "compatibilityAlert": "Un recambio Pilot G2 (111 mm) no es un Parker G2 (98 mm). Comparte nombre comercial, pero mide 13 mm más y tiene distinto diámetro de cuello."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1099,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cuatro estándares más habituales de recambios se distinguen por su longitud total y el diámetro del tubo: el formato D1 multipen mide 67 mm × 2,3 mm; el Parker G2 (ISO 12757-2) mide 98 mm × 5,8 mm con corona trasera dentada; el Euro-Style 888 para rollerball y gel ronda los 110,6 mm × 6,3 mm con tapón trasero plano; y el Cross estándar mide 116 mm × 3,5 mm con rosca trasera integrada.",
+  "comparisonTable": {
+    "caption": "Dimensiones exactas y compatibilidad de los cuatro grandes estándares de recambios",
+    "headers": [
+      "Estándar",
+      "Longitud total",
+      "Diámetro del cuerpo",
+      "Rasgo mecánico clave",
+      "Uso habitual"
+    ],
+    "rows": [
+      [
+        "D1 (Multipen)",
+        "67,0 mm",
+        "2,3 mm",
+        "Tubo metálico recto sin alas ni rosca",
+        "Bolígrafos multifunción y modelos compactos de bolsillo"
+      ],
+      [
+        "Parker G2 (ISO 12757-2)",
+        "98,0 mm",
+        "5,8 mm",
+        "Corona trasera dentada y escalón para muelle",
+        "Parker Jotter, Rotring 600, Pelikan K400/K800 y EDC"
+      ],
+      [
+        "Euro-Style 888 / Gel",
+        "110,6 mm",
+        "6,3 mm",
+        "Tapón trasero plano y cono frontal largo",
+        "Rollerballs con capuchón y bolígrafos de gel retráctiles"
+      ],
+      [
+        "Cross Estándar (8513)",
+        "116,0 mm",
+        "3,5 mm",
+        "Pieza trasera roscada para mecanismo de giro",
+        "Cross Century Classic, Century II y Townsend"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Schmidt EasyFlow 9000 (Estándar Parker G2)",
+      "badge": "Referencia en Parker G2",
+      "bestFor": "Bolígrafos compatibles con Parker G2 que buscan suavidad y baja presión",
+      "category": "Recambio de tinta híbrida",
+      "fillingSystem": "Estándar Parker G2 (98 mm × 5,8 mm)",
+      "nibOrTip": "Punta media (M) con bola de carburo de tungsteno",
+      "priceRange": "12–18 € (pack múltiple)",
+      "keySpecs": [
+        "98 mm exactos bajo norma ISO 12757-2",
+        "Tinta híbrida de secado rápido",
+        "Compatible con Parker, Rotring 600 y bolígrafos EDC"
+      ],
+      "pros": [
+        "Arranque inmediato sin saltos",
+        "Flujo consistente desde el primer trazo",
+        "Fácil de conseguir en packs en Amazon"
+      ],
+      "cons": [
+        "Trazo M algo grueso para letra muy pequeña",
+        "Menor duración que la pasta tradicional"
+      ],
+      "analysis": "El Schmidt EasyFlow 9000 transforma cualquier bolígrafo Parker G2. Respeta la cota de 98 mm y sustituye la pasta densa por una emulsión híbrida que desliza sin fatiga.",
+      "queryES": "schmidt easyflow 9000 recambio parker g2",
+      "queryUS": "Schmidt EasyFlow 9000 Parker G2 refill"
+    },
+    {
+      "name": "Lamy M21 / Jetstream SXR-200 (Estándar D1)",
+      "badge": "Mejor recambio D1",
+      "bestFor": "Bolígrafos multifunción, Kaweco Sport bolígrafo y Lamy 2000 4-colores",
+      "category": "Recambio multipen D1",
+      "fillingSystem": "Formato D1 (67 mm × 2,3 mm)",
+      "nibOrTip": "Punta fina de 0,5 mm o 0,7 mm",
+      "priceRange": "8–15 € (pack múltiple)",
+      "keySpecs": [
+        "Tubo metálico de 2,3 mm de grosor",
+        "Longitud estándar de 67 mm",
+        "Disponible en tinta clásica (Lamy M21) o híbrida (Uni SXR-200)"
+      ],
+      "pros": [
+        "Encaje directo en la mayoría de multipen 3-en-1",
+        "El Jetstream SXR-200 ofrece gran nitidez en 0,5 mm",
+        "Fácil de llevar como repuesto en el estuche"
+      ],
+      "cons": [
+        "Depósito pequeño (~0,15 ml) de menor autonomía",
+        "Algunos modelos requieren ajustar suavemente la pinza trasera"
+      ],
+      "analysis": "En formato D1, el recambio define el resultado. Mientras el Lamy M21 ofrece una tinta clásica estable, el Uni Jetstream SXR-200 en 0,5 mm aporta tinta híbrida de secado instantáneo en los mismos 67 mm.",
+      "queryES": "recambio boligrafo d1 67mm jetstream lamy m21",
+      "queryUS": "D1 pen refill Uni Jetstream SXR-200"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-las-medidas",
+      "heading": "Por qué un milímetro arruina la compatibilidad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las estilográficas europeas con cartucho internacional corto de 38 mm, los bolígrafos y rollerballs exigen tolerancias mecánicas estrictas. El muelle frontal debe apoyar en el escalón exacto del tubo y el extremo trasero debe acoplarse al mecanismo sin holgura.",
+        "Una variación de 0,5 mm en el cuello impide que la punta salga por la boquilla. Si el cuerpo mide 2 mm más de lo previsto, el pulsador quedará bloqueado o la punta permanecerá expuesta."
+      ],
+      "callout": {
+        "label": "Regla de taller",
+        "text": "Mide siempre tres cotas con un pie de rey o regla milimetrada antes de pedir repuestos: longitud total de punta a tapón, diámetro máximo del depósito y distancia desde la punta hasta el escalón donde apoya el muelle."
+      }
+    },
+    {
+      "id": "d1-y-parker-g2-al-detalle",
+      "heading": "D1 Multipen y Parker G2: los reyes del bolígrafo diario",
+      "level": 2,
+      "paragraphs": [
+        "El formato D1 nació para bolígrafos multifunción y modelos compactos. Mide 67 mm de largo por 2,3 mm de diámetro, con tubo metálico liso sujeto a presión en una pinza interna. Su única pega es su baja capacidad de tinta.",
+        "El estándar Parker G2 (ISO 12757-2) es el más versátil: mide 98 mm × 5,8 mm y se identifica por su corona trasera dentada. Acepta tintas de aceite, híbridas y gel, y encaja desde un Parker Jotter hasta bolígrafos EDC de titanio."
+      ],
+      "bullets": [
+        "D1 (67 mm × 2,3 mm): ideal para Lamy 2000 4-colores, Rotring Trio, Kaweco Sport bolígrafo y Ohto Minimo.",
+        "Parker G2 (98 mm × 5,8 mm): compatible con Parker, Rotring 600, Pelikan K-series, Faber-Castell y la mayoría de bolígrafos EDC.",
+        "Truco de ajuste: algunos recambios Parker G2 de marcas alternativas tienen el cuello 0,2 mm más ancho; conviene verificar si tu puntera es muy estrecha."
+      ]
+    },
+    {
+      "id": "euro-style-888-y-pilot-g2",
+      "heading": "Euro-Style 888 frente al falso amigo Pilot G2",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar recambios es confundir Parker G2 con Pilot G2. Aunque comparten nombre, el Pilot G2 mide unos 111 mm × 6,2 mm, prácticamente igual que el formato Euro-Style 888 (como el Schmidt 888 de 110,6 mm).",
+        "El Euro-Style 888 domina los rollerballs con capuchón (Waterman, Faber-Castell, Diplomat). Lleva un tapón trasero plano y sobran 13 mm si intentas meterlo en un bolígrafo Parker G2."
+      ]
+    },
+    {
+      "id": "estandar-cross-y-errores-comunes",
+      "heading": "El estándar Cross con rosca y cómo medir sin equivocarse",
+      "level": 2,
+      "paragraphs": [
+        "Cross mantiene un sistema propio: su recambio estándar (8513) mide 116 mm × 3,5 mm y remata en un cabezal roscado que se atornilla al mecanismo de giro de modelos como el Century Classic o el Townsend.",
+        "Si dudas ante un bolígrafo sin marca, mide el cartucho agotado desde la punta hasta el tapón: tubo fino abierto es D1; corona dentada a 98 mm es Parker G2; cilindro ancho liso sobre 110 mm es Euro-Style 888; tubo estrecho de 116 mm con rosca es Cross."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo recortar un recambio Pilot G2 para usarlo en un bolígrafo Parker G2?",
+      "answer": "En bolígrafos de mecanismo sencillo con tapa o cerrojo largo a veces es posible recortar unos milímetros del tubo plástico trasero (siempre que no haya tinta en esa zona), pero en mecanismos de clic estándar de Parker no funciona bien porque falta la corona dentada trasera y el diámetro del cuello frontal (2,5 mm frente a 2,3 mm) suele atascarse en la boquilla."
+    },
+    {
+      "question": "¿Cuánto dura aproximadamente un recambio D1 frente a un Parker G2?",
+      "answer": "Un recambio D1 estándar ofrece entre 150 y 300 metros de escritura continua debido a su tubo de 2,3 mm. Un recambio Parker G2 de tinta base aceite supera con facilidad los 1.200 a 2.000 metros, aunque las versiones híbridas o de gel consumen tinta más rápido y rinden alrededor de 600 a 900 metros."
+    },
+    {
+      "question": "¿Los recambios Euro-Style 888 necesitan capuchón obligatorio?",
+      "answer": "Sí en la mayoría de rollerballs de tinta líquida o acuosa (como el Schmidt 888), ya que la punta se seca si queda expuesta al aire durante horas. Sin embargo, los recambios Euro-Style de gel (como el Pilot G2 o el Pentel EnerGel) incorporan una fórmula tixotrópica que resiste sin capuchón en bolígrafos retráctiles."
+    },
+    {
+      "question": "¿Existen adaptadores para usar recambios D1 en bolígrafos más largos?",
+      "answer": "No es recomendable usar adaptadores caseros porque pierdes mucha capacidad de tinta, pero sí existen adaptadores impresos en 3D o mecanizados para convertir un recambio D1 en formato Lamy M22 o en cartuchos descatalogados de bolígrafos vintage."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": 266,
+  "slug": "como-probar-cuaderno-nuevo-tinta-pluma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuadernos-papel-estilografica",
+  "title": "Cómo Hacer un Test de Tinta y Traspaso en la Última Página de un Cuaderno Nuevo",
+  "metaDescription": "Guía práctica sobre como hacer test de tinta en cuaderno nuevo: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "como hacer test de tinta en cuaderno nuevo",
+  "secondaryKeywords": [
+    "como hacer test",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como hacer test de tinta en cuaderno nuevo",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Diagnóstico de papel y tintas para estilográfica",
+    "fillingSystem": "Válido para pruebas con plumines cargados e hisopos de algodón",
+    "nibOrRefill": "Prueba al menos un punto F/EF, un M/B húmedo y un trazo ancho",
+    "idealPaper": "Hojas de 80 a 120 g/m² con buen encolado superficial (sizing)",
+    "compatibilityAlert": "Haz la prueba en la penúltima o última hoja antes de estrenar el índice y coloca un papel secante debajo por si traspasa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 998,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un test de tinta en un cuaderno nuevo, reserva la última página y traza muestras con tus plumas habituales (fino, medio y ancho), además de una pasada saturada con bastoncillo de algodón y una línea de secado cronometrada a 10, 20 y 30 segundos. Así comprobarás en cinco minutos si el papel sufre ramificación (feathering), eco por transparencia (ghosting) o traspaso real (bleed-through) antes de empezar.",
+  "comparisonTable": {
+    "caption": "Qué evalúa cada prueba del test de tinta y qué indica el resultado",
+    "headers": [
+      "Prueba",
+      "Qué mide",
+      "Resultado óptimo",
+      "Señal de alerta"
+    ],
+    "rows": [
+      [
+        "Escritura normal (EF/F/M)",
+        "Encolado y nitidez del trazo",
+        "Bordes definidos sin pelillos",
+        "Letras borrosas (feathering)"
+      ],
+      [
+        "Trazo saturado (B/Hisopo)",
+        "Límite antes del traspaso",
+        "Sin puntos en el reverso",
+        "Manchas atrás (bleed-through)"
+      ],
+      [
+        "Reverso a luz normal",
+        "Opacidad real del papel",
+        "Sombra tenue al escribir detrás",
+        "Texto anterior muy visible (ghosting)"
+      ],
+      [
+        "Barrido a 10/20/30 s",
+        "Velocidad de secado",
+        "Seco en menos de 15–20 s",
+        "Húmedo tras 35 s (usa secante)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rhodia Webnotebook A5",
+      "badge": "Referencia satinada",
+      "bestFor": "Comparar tintas exigentes sobre papel Clairefontaine de 90 g/m²",
+      "category": "Cuaderno de tapa dura",
+      "fillingSystem": "Apto para tintas húmedas, shimmer y sheen",
+      "nibOrTip": "Ideal para puntos M, B, Stub 1.1 y flexibles",
+      "priceRange": "18–24 €",
+      "keySpecs": [
+        "Papel Clairefontaine marfil satinado de 90 g/m²",
+        "Encolado superficial denso anti-traspaso",
+        "Formato A5 cosido con goma elástica"
+      ],
+      "pros": [
+        "Nula ramificación incluso con tintas fluidas",
+        "Baja transparencia al escribir por ambas caras"
+      ],
+      "cons": [
+        "Secado superior a 25 segundos con puntos anchos",
+        "El tono marfil apaga azules muy pálidos"
+      ],
+      "analysis": "El Rhodia Webnotebook es un punto de control fiable al evaluar papel: su superficie satinada retiene la tinta arriba sin dejar que la fibra la absorba lateralmente.",
+      "queryES": "Rhodia Webnotebook A5 cuaderno",
+      "queryUS": "Rhodia Webnotebook A5"
+    },
+    {
+      "name": "Midori MD Notebook A5",
+      "badge": "Referencia con textura",
+      "bestFor": "Evaluar papel japonés equilibrado frente a papel europeo satinado",
+      "category": "Cuaderno cosido de apertura plana",
+      "fillingSystem": "Excelente con tintas estándar, ferrogálicas y pigmentadas",
+      "nibOrTip": "Sobresaliente de EF a B con buen sombreado",
+      "priceRange": "14–19 €",
+      "keySpecs": [
+        "Papel Midori MD Paper crema de ~80 g/m²",
+        "Apertura plana a 180 grados sin tapa rígida",
+        "Resalta el sombreado (shading) sin traspasar"
+      ],
+      "pros": [
+        "Secado más rápido sin ramificación",
+        "Tacto con ligera retroalimentación muy agradable"
+      ],
+      "cons": [
+        "Algo más de transparencia que un papel de 100 g/m²",
+        "Requiere funda si viaja suelto en mochila"
+      ],
+      "analysis": "Demuestra por qué el gramaje no lo es todo: pese a sus 80 g/m², su encolado resiste cargas húmedas sin traspasar y seca más rápido.",
+      "queryES": "Midori MD Notebook A5 cuaderno",
+      "queryUS": "Midori MD Notebook A5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-hacer-test-en-ultima-pagina",
+      "heading": "Por qué el gramaje de la etiqueta no garantiza que el papel resista la tinta",
+      "paragraphs": [
+        "Muchos compradores asumen que un cuaderno de 100 o 120 g/m² soportará cualquier estilográfica. En realidad, la resistencia a la tinta líquida depende del encolado (sizing) y del tratamiento de la fibra mucho más que del peso. Existen papeles japoneses de 68 g/m² que resisten plumines anchos sin traspasar y blocs de 120 g/m² para dibujo en seco que absorben la tinta como una esponja.",
+        "Dedicar la última hoja a un test sistemático evita arruinar las primeras páginas de un diario. En cinco minutos sabes qué combinación de plumín y tinta funciona en ese lote concreto, algo clave porque incluso una misma marca cambia de proveedor papelero entre tiradas."
+      ]
+    },
+    {
+      "id": "paso-a-paso-test-tinta-completo",
+      "heading": "Protocolo paso a paso para montar tu página de prueba en 5 minutos",
+      "paragraphs": [
+        "Coloca una cartulina o folio suelto bajo la última página del cuaderno para proteger la guarda trasera. Divide la hoja en cuatro bloques pequeños y anota el nombre de la pluma, el grosor del plumín y la tinta empleada para tener una referencia visual permanente.",
+        "Incluye tanto tu configuración más fina como la más húmeda que pienses usar. No hace falta llenar toda la página; bastan muestras cortas que pongan a prueba la fibra en distintas direcciones y volúmenes."
+      ],
+      "bullets": [
+        "Bloque 1 (Escritura normal): escribe dos líneas rápidas con puntos EF, F y M para detectar si las letras se abren.",
+        "Bloque 2 (Saturación): pasa un plumín B, Stub o un bastoncillo con tinta formando un rectángulo pequeño.",
+        "Bloque 3 (Secado): traza cuatro líneas paralelas y pasa el dedo limpio a los 10, 20, 30 y 45 segundos.",
+        "Bloque 4 (Reverso): gira la hoja y escribe detrás del bloque saturado para evaluar si molesta el eco."
+      ]
+    },
+    {
+      "id": "interpretar-feathering-ghosting-bleed",
+      "heading": "Cómo interpretar el resultado: ramificación, eco y traspaso real",
+      "paragraphs": [
+        "Al revisar la hoja bajo luz normal distingue tres fenómenos. La ramificación (feathering) aparece en la cara frontal cuando la tinta se extiende por fibras poco encoladas dibujando pelillos alrededor del trazo.",
+        "El eco (ghosting) es ver la sombra del texto desde el reverso por la delgadez del papel, sin que la tinta haya cruzado. El traspaso (bleed-through) son puntos oscuros que atraviesan al otro lado. Con eco leve puedes escribir a doble cara; si hay traspaso en punto M, limita ese cuaderno a EF/F o tintas secas."
+      ],
+      "callout": {
+        "label": "Truco con tintas secas",
+        "text": "Si un cuaderno traspasa ligeramente con tintas fluidas, prueba una fórmula más seca (como Pelikan 4001 o Lamy estándar) antes de descartarlo."
+      }
+    },
+    {
+      "id": "errores-frecuentes-y-papel-secante",
+      "heading": "Errores habituales al probar cuadernos y qué hacer si tarda en secar",
+      "paragraphs": [
+        "Un fallo común es probar solo con un plumín extrafino y dar por bueno el papel para todo uso, o juzgar el traspaso mirando la hoja a contraluz contra una ventana: la prueba válida se hace con el papel apoyado sobre la mesa.",
+        "Si el papel supera la prueba sin traspaso pero tarda más de 25 segundos en secar, guarda dentro una hoja de papel secante cortada al tamaño de la página para usarla como marcapáginas y evitar transferencias al cerrar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué traspasa un punto en concreto si el resto de la línea está limpio?",
+      "answer": "Ocurre al detener el plumín al final de un trazo o en cruces de letras donde se acumula tinta extra. Si solo hay un micropunto aislado, el papel aguantará bien la escritura normal en F y M."
+    },
+    {
+      "question": "¿La grasa de las manos afecta al test de tinta?",
+      "answer": "Sí. Los aceites de la palma repelen la tinta base agua y causan saltos de flujo en papeles satinados. Apoya una hoja protectora bajo la mano si notas fallos en la zona inferior."
+    },
+    {
+      "question": "¿Conviene hacer el test en cuadernos de marcas conocidas?",
+      "answer": "Sí, porque las marcas cambian ocasionalmente de molino papelero o gramaje real entre ediciones."
+    },
+    {
+      "question": "¿Qué hago si solo tengo una pluma cargada para probar el cuaderno?",
+      "answer": "Haz la prueba normal con esa pluma y repasa dos veces una misma línea o toca suavemente la punta de un bastoncillo con una gota mínima para simular saturación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuadernos-papel-pluma-estilografica",
+    "rhodia-webnotebook-a5",
+    "midori-md-notebook-a5",
+    "encolado-papel-sizing-vs-gramaje",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

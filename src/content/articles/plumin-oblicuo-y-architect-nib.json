@@ -1,0 +1,198 @@
+{
+  "id": 96,
+  "slug": "plumin-oblicuo-y-architect-nib",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Plumín Oblicuo (OM/OB) y Architect Nib: Para Qué Rotación de Mano Sirven",
+  "metaDescription": "Guía práctica sobre plumin oblicuo architect nib: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en MiPluma.top.",
+  "primaryKeyword": "plumin oblicuo architect nib",
+  "secondaryKeywords": [
+    "plumin oblicuo architect",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre plumin oblicuo architect nib",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Geometría avanzada de plumines especiales",
+    "fillingSystem": "Cualquier sistema (cartucho, convertidor o émbolo)",
+    "nibOrRefill": "Oblicuos (OM, OB, OBB) y tallado Architect (hebreo/árabe)",
+    "idealPaper": "90–120 g/m² satinado (Rhodia, Clairefontaine, Midori MD)",
+    "compatibilityAlert": "Un plumín oblicuo no genera variación caligráfica por sí solo en todas las manos: si escribes sin rotar la muñeca, el iridio biselado perderá contacto en un lado y fallará el trazo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El plumín oblicuo (OM, OB, OBB) tiene la punta cortada en ángulo (generalmente 15° a 30° hacia la izquierda) para compensar a quienes giran el barril de la pluma al escribir, logrando que ambos gavilanes apoyen planos. En cambio, el Architect nib posee un tallado estrecho y alargado en forma de quilla que produce trazos verticales finos y trazos horizontales anchos, ideal para escritura en mayúsculas, dibujo técnico o caligrafía angular.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre plumín oblicuo, Architect y Stub/Itálico",
+    "headers": [
+      "Tipo de plumín",
+      "Geometría del iridio",
+      "Trazo vertical vs. horizontal",
+      "Rotación de mano requerida",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Oblicuo (OM / OB / OBB)",
+        "Punta biselada 15°–30° (normalmente izquierda)",
+        "Variable según el ángulo del corte y si es stub",
+        "Alta (barril girado hacia dentro o fuera)",
+        "Corregir postura rotada con suavidad"
+      ],
+      [
+        "Architect (Hebreo / Árabe)",
+        "Base estrecha vista desde arriba, larga de perfil",
+        "Vertical fino / Horizontal ancho",
+        "Neutra (sensible al ángulo de inclinación)",
+        "Mayúsculas arquitectónicas, bocetos y notas"
+      ],
+      [
+        "Stub / Itálico (1.1 / 1.5)",
+        "Punta ancha y plana en horizontal",
+        "Vertical ancho / Horizontal fino",
+        "Neutra (ambos gavilanes paralelos al papel)",
+        "Caligrafía occidental y letra cursiva expresiva"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pelikan Souverän M800",
+      "badge": "Base clásica de alta gama",
+      "bestFor": "Escritores que buscan un plumín de oro 18k amplio para tallados especiales",
+      "category": "Pluma estilográfica de émbolo",
+      "fillingSystem": "Émbolo diferencial integrado de latón",
+      "nibOrTip": "Oro bicolor de 18 quilates intercambiable (roscado)",
+      "priceRange": "420–550 €",
+      "keySpecs": [
+        "Unidad de plumín roscada fácilmente desmontable para limpieza o ajuste",
+        "Flujo generoso que alimenta sin cortes tallados anchos como OB o Architect",
+        "Cuerpo equilibrado con mecanismo de émbolo de latón",
+        "Disponible tradicionalmente en puntos EF, F, M y B (excelente base para nibmeister)"
+      ],
+      "pros": [
+        "Alimentador de alto caudal perfecto para tallados Architect exigentes",
+        "Generosa pastilla de iridio en puntos B y BB para personalizar la geometría",
+        "Construcción robusta pensada para durar décadas"
+      ],
+      "cons": [
+        "Precio elevado y peso notable si prefieres plumas ultraligeras",
+        "Los puntos oblicuos de fábrica son hoy más difíciles de encontrar que los estándar"
+      ],
+      "analysis": "La Pelikan Souverän M800 es una de las plataformas predilectas de los maestros ajustadores de plumines (nibmeisters) cuando un aficionado encarga un tallado Architect o un oblicuo a medida. Su abundante pastilla de iridio en los puntos B permite rebajar los laterales sin comprometer la suavidad, mientras que su alimentador asegura tinta constante en los trazos horizontales anchos.",
+      "queryES": "Pelikan Souveran M800 pluma estilografica",
+      "queryUS": "Pelikan Souveran M800 fountain pen"
+    },
+    {
+      "name": "Lamy 2000",
+      "badge": "Sensible a la rotación",
+      "bestFor": "Comprender cómo afecta el punto dulce y la rotación axial al flujo",
+      "category": "Pluma estilográfica de diseño icónico",
+      "fillingSystem": "Émbolo integrado sin costuras",
+      "nibOrTip": "Oro de 14k bañado en platino (disponible en EF, F, M, B y versiones OM/OB)",
+      "priceRange": "175–230 €",
+      "keySpecs": [
+        "Cuerpo de Makrolon cepillado con acero inoxidable",
+        "Plumín semicarenado con punto dulce (sweet spot) bien definido",
+        "Lamy fabrica variantes oblicuas OM y OB bajo pedido o en distribuidores especializados",
+        "Ventana discreta para comprobar el nivel de tinta"
+      ],
+      "pros": [
+        "Excelente ergonomía para sesiones largas sin escalones en la boquilla",
+        "Una de las pocas plumas actuales con opción oficial OM y OB en catálogo",
+        "Flujo muy fiable cuando se respeta el ángulo de apoyo"
+      ],
+      "cons": [
+        "Su punto dulce estrecho penaliza si giras la pluma sin llevar un oblicuo",
+        "El plumín semicarenado oculta parcialmente la punta al dibujar"
+      ],
+      "analysis": "La Lamy 2000 ilustra a la perfección por qué existen los plumines oblicuos. Su talla de iridio semicarenada premia un apoyo alineado, y justamente por ello Lamy sigue ofreciendo versiones OM (Oblicuo Medio) y OB (Oblicuo Grueso) pensadas para quienes rotan ligeramente la muñeca hacia dentro.",
+      "queryES": "Lamy 2000 pluma estilografica",
+      "queryUS": "Lamy 2000 fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-plumin-oblicuo",
+      "heading": "Qué es un plumín oblicuo (OM, OB, OBB) y cómo compensa la rotación",
+      "level": 2,
+      "paragraphs": [
+        "Un plumín oblicuo resuelve un problema ergonómico concreto: la rotación axial. Quienes giran el barril hacia la izquierda o derecha al escribir dejan un gavilán en el aire con un plumín redondo normal, provocando cortes y arañazos.",
+        "Para compensarlo, el oblicuo tiene la punta biselada en diagonal (15°–30° hacia la izquierda en los modelos estándar): OM (Medio), OB (Grueso) u OBB (Doble Grueso). Al rotar la mano en ese ángulo, ambos gavilanes apoyan planos sobre el papel."
+      ],
+      "bullets": [
+        "Oblicuo izquierdo (L/Left-foot): el borde izquierdo es más largo; pensado para diestros que giran la pluma en sentido antihorario.",
+        "Oblicuo derecho (R/Right-foot): menos común, pensado para quienes giran el barril en sentido horario.",
+        "En los oblicuos modernos de fábrica (como Lamy o Pelikan), el iridio suele ser redondeado para primar la suavidad; en los vintage alemanes solían tener corte plano tipo itálico para añadir variación de grosor."
+      ]
+    },
+    {
+      "id": "como-funciona-architect-nib",
+      "heading": "Cómo funciona el tallado Architect (hebreo/árabe) y su geometría",
+      "level": 2,
+      "paragraphs": [
+        "El plumín Architect —conocido también como Hebrew grind o Arabic grind— hace exactamente lo contrario que un plumín Stub o Itálico clásico. Si miras un Architect desde arriba, verás que sus laterales están estrechados como la quilla de un barco; si lo miras de perfil, la superficie de contacto del iridio es larga y plana.",
+        "Esta geometría produce trazos verticales muy finos y trazos horizontales notablemente anchos. Recibe el nombre de «Architect» porque imita a la perfección la caligrafía limpia y angular en letras mayúsculas que utilizaban los arquitectos y delineantes en sus planos antes del diseño asistido por ordenador."
+      ],
+      "callout": {
+        "label": "Sensibilidad al ángulo de inclinación",
+        "text": "Un Architect nib exige mantener constante el ángulo vertical entre la pluma y el papel (normalmente 45°–55°). Si levantas mucho la mano, apoyará una zona más estrecha y perderás el contraste en el trazo horizontal."
+      }
+    },
+    {
+      "id": "diagnostico-rotacion-mano",
+      "heading": "Diagnóstico rápido: cómo saber qué rotación de mano tienes",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un plumín oblicuo o encargar un tallado Architect a un nibmeister, conviene observar tu postura natural durante dos minutos de escritura rápida, sin intentar corregirla conscientemente.",
+        "Escribe un párrafo normal con tu pluma habitual y detente en seco sin soltarla. Mira el grabado del plumín desde arriba: si apunta directamente hacia tu rostro de forma simétrica, tienes rotación neutra y un Architect funcionará sin problemas. Si la cara superior del plumín mira hacia tu hombro izquierdo (un giro de 15° a 25°), eres candidato natural para un oblicuo izquierdo (OM u OB)."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-plumines-especiales",
+      "heading": "Errores frecuentes al elegir o escribir con plumines especiales",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido es comprar un plumín oblicuo esperando el mismo efecto caligráfico automático de un Stub 1.1. Con un agarre neutro terminarás fatigando la muñeca.",
+        "En el Architect, el fallo habitual es pedirlo sobre una base demasiado fina (como un F). Para notar el contraste entre vertical fino y horizontal ancho, conviene partir de un M o B europeo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un plumín oblicuo sirve para zurdos?",
+      "answer": "Depende de cómo coloque la mano el escritor zurdo. Muchos zurdos que escriben por debajo de la línea (underwriters) mantienen el plumín recto o girado hacia la derecha, por lo que un oblicuo estándar (cortado a la izquierda) les resultará incómodo salvo que sea un oblicuo derecho a medida."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un plumín Stub y un Architect?",
+      "answer": "Son opuestos: el Stub genera trazos verticales anchos y horizontales finos (ideal para cursiva tradicional), mientras que el Architect genera trazos verticales finos y horizontales anchos (ideal para letra de imprenta en mayúsculas y bocetos)."
+    },
+    {
+      "question": "¿Se puede convertir cualquier pluma en un Architect nib?",
+      "answer": "Técnicamente sí, siempre que el plumín original tenga suficiente material de iridio en la punta (preferiblemente un punto M, B o BB) para que un ajustador profesional pueda tallar la quilla sin llegar al metal base."
+    },
+    {
+      "question": "¿Por qué ya casi no se venden plumines oblicuos de serie?",
+      "answer": "Porque exigen un ángulo de rotación específico del usuario. Las marcas actuales priorizan puntas redondas tolerantes (F, M, B) para reducir devoluciones, dejando los cortes OM, OB u OBB a series concretas como Lamy 2000 o a talleres artesanales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

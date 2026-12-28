@@ -1,0 +1,216 @@
+{
+  "id": 286,
+  "slug": "glosario-plumas-estilograficas-espanol-ingles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-iniciacion",
+  "title": "Glosario de Plumas Estilográficas: De Feed y Tines a Sheen y Burping",
+  "metaDescription": "Guía práctica sobre glosario plumas estilograficas terminos: explicación directa, tabla técnica, errores habituales y consejos de escritura fina.",
+  "primaryKeyword": "glosario plumas estilograficas terminos",
+  "secondaryKeywords": [
+    "glosario plumas estilograficas",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre glosario plumas estilograficas terminos",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Terminología técnica bilingüe (español / inglés)",
+    "fillingSystem": "Cubre sistemas de cartucho, convertidor, émbolo, vacío y cuentagotas",
+    "nibOrRefill": "Anatomía del plumín, alimentador y propiedades de tintas y papeles",
+    "idealPaper": "Papel satinado de 80–120 g/m² para observar efectos de shading y sheen",
+    "compatibilityAlert": "Muchos términos técnicos de ajuste y compra (como baby's bottom o stub) carecen de traducción única en tiendas y se buscan por su nombre inglés."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vocabulario técnico de las plumas estilográficas combina términos clásicos en español (plumín, alimentador, gavilanes) con anglicismos universales usados en foros, tiendas y reseñas (feed, tines, feedback, baby's bottom, shading o burping). Dominar esta equivalencia bilingüe permite diagnosticar fallos de flujo con precisión, elegir el papel correcto y comparar modelos internacionales sin confusiones.",
+  "comparisonTable": {
+    "caption": "Tabla rápida de equivalencias clave entre inglés y español",
+    "headers": [
+      "Término en inglés",
+      "Equivalente en español",
+      "Qué describe exactamente"
+    ],
+    "rows": [
+      [
+        "Nib / Tines",
+        "Plumín / Gavilanes",
+        "Punta metálica y las dos mitades separadas por la hendidura central"
+      ],
+      [
+        "Feed",
+        "Alimentador",
+        "Pieza acanalada bajo el plumín que regula el paso de tinta y aire"
+      ],
+      [
+        "Grip section",
+        "Sección de agarre",
+        "Zona donde apoyan los dedos entre el plumín y el cuerpo"
+      ],
+      [
+        "Feedback",
+        "Respuesta táctil",
+        "Sensación controlada de fricción entre la punta y la textura del papel"
+      ],
+      [
+        "Baby's bottom",
+        "Culo de bebé",
+        "Sobrepulido interno entre gavilanes que provoca fallos de arranque"
+      ],
+      [
+        "Shading / Sheen",
+        "Sombreado / Brillo",
+        "Degradado tonal de la tinta y reflejo metálico al secarse"
+      ],
+      [
+        "Feathering / Bleedthrough",
+        "Ramificación / Traspaso",
+        "Tinta que se abre en fibras porosas o atraviesa el reverso de la hoja"
+      ],
+      [
+        "Burping",
+        "Borboteo",
+        "Expulsión de gotas de tinta por expansión del aire caliente en el depósito"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot Kakuno",
+      "badge": "Ideal para aprender anatomía",
+      "bestFor": "Observar el funcionamiento del alimentador, los gavilanes y el convertidor en tiempo real",
+      "category": "Estilográfica transparente de iniciación",
+      "fillingSystem": "Cartucho o convertidor propietario Pilot (CON-40 / CON-70)",
+      "nibOrTip": "Acero inoxidable japonés (EF, F, M)",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Cuerpo y boquilla transparentes en la versión Clear",
+        "Plumín de acero muy consistente con carita sonriente grabada",
+        "Sección hexagonal suave que orienta los dedos sin aristas molestas",
+        "Desmontaje sencillo por fricción para limpiar el alimentador"
+      ],
+      "pros": [
+        "Permite ver el flujo de tinta y el aire ascendiendo por el alimentador",
+        "Control de calidad japonés casi exento de problemas de baby's bottom",
+        "Admite el convertidor CON-70 de gran capacidad"
+      ],
+      "cons": [
+        "No incluye clip en el capuchón",
+        "Utiliza cartuchos propietarios Pilot incompatibles con el estándar europeo"
+      ],
+      "analysis": "La Pilot Kakuno transparente es la herramienta más práctica para entender este glosario: permite ver cómo la tinta llena las aletas del alimentador y cómo sube el aire mientras escribes, con plumines finos exentos de fallos de arranque.",
+      "queryES": "Pilot Kakuno transparente pluma estilografica",
+      "queryUS": "Pilot Kakuno clear fountain pen"
+    },
+    {
+      "name": "Rhodia Bloc N.º 16 (80 g/m²)",
+      "badge": "Papel de referencia",
+      "bestFor": "Comprobar shading, sheen y evitar feathering al probar plumas y tintas",
+      "category": "Papelería técnica para estilográfica",
+      "fillingSystem": "No aplica (papel Clairefontaine satinado)",
+      "nibOrTip": "80 hojas microperforadas de 80 g/m² (punteado, rayado o liso)",
+      "priceRange": "6–10 €",
+      "keySpecs": [
+        "Papel Clairefontaine vitelino libre de ácido con recubrimiento satinado",
+        "Elimina prácticamente la ramificación (feathering) y el traspaso",
+        "Tamaño A5 (14,8 × 21 cm) cómodo para pruebas de trazo",
+        "Cubierta blanda abatible hacia atrás para escribir sin obstáculos"
+      ],
+      "pros": [
+        "Estándar universal para comparar el grosor real de distintos plumines",
+        "Permite apreciar el sombreado de las tintas sin que el papel absorba de golpe",
+        "Precio contenido y fácil disponibilidad"
+      ],
+      "cons": [
+        "El secado de tintas muy húmedas tarda unos segundos más que en papel poroso",
+        "No muestra tanto brillo metálico (sheen) extremo como el papel Tomoe River"
+      ],
+      "analysis": "Antes de culpar a un plumín de mal flujo, conviene probarlo sobre un papel predecible. El Rhodia N.º 16 de 80 g/m² impide que la tinta se desparrame por las fibras y deja ver claramente el grosor real del trazo.",
+      "queryES": "Rhodia bloc 16 papel 80g",
+      "queryUS": "Rhodia No 16 notepad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-del-plumin-y-alimentador",
+      "heading": "Anatomía externa e interna: del nib y los tines al feed",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las piezas de una estilográfica tienen nombre en español, pero las fichas técnicas recurren al inglés. El plumín (nib) se divide en dos gavilanes (tines) separados por una hendidura (slit) que va del orificio de respiración (breather hole) hasta la bola de iridio (tipping).",
+        "Debajo descansa el alimentador (feed), una pieza acanalada cuyas aletas (fins) regulan la tinta que baja por capilaridad y el aire que entra al depósito."
+      ],
+      "bullets": [
+        "Barrel: cuerpo principal de la pluma donde se aloja el depósito.",
+        "Finial: remate superior del capuchón o del culote, a menudo decorado con el logotipo.",
+        "Converter: convertidor recargable con émbolo o sistema de presión que sustituye al cartucho."
+      ]
+    },
+    {
+      "id": "fallos-de-escritura-y-diagnostico",
+      "heading": "Fallos de flujo y diagnóstico: skipping, hard starts y baby's bottom",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pluma falla al iniciar la primera letra hablamos de hard start; si se corta a mitad de línea, de skipping. Suelen deberse a restos de aceite de fábrica o a un problema geométrico.",
+        "El más común es el baby's bottom: un sobrepulido interno entre los gavilanes que deja la tinta suspendida. En plumines flexibles también aparece el railroading (efecto vía de tren), cuando al abrir mucho los gavilanes quedan dos líneas paralelas sin relleno."
+      ],
+      "callout": {
+        "label": "Regla de diagnóstico",
+        "text": "Si una pluma falla solo en trazos descendentes suaves pero escribe bien al presionar un poco más, suele tratarse de baby's bottom. Si rasca al moverla hacia un lado y no hacia el otro, los gavilanes están desalineados."
+      }
+    },
+    {
+      "id": "fenomenos-de-tinta-y-papel",
+      "heading": "Comportamiento de la tinta en el papel: shading, sheen, feathering y ghosting",
+      "level": 2,
+      "paragraphs": [
+        "El shading (sombreado) es la variación tonal dentro de una letra, y el sheen (brillo) aparece cuando el tinte concentrado cristaliza sobre papel poco absorbente reflejando otro color.",
+        "En el lado negativo, el feathering ocurre cuando las fibras absorben tinta lateralmente con bordes peludos; el ghosting es la transparencia en el reverso y el bleedthrough sucede cuando la tinta traspasa la hoja."
+      ],
+      "bullets": [
+        "Shading: buscado por aficionados; se potencia con plumines M, B o Stub.",
+        "Shimmer: tintas con micro-partículas brillantes en suspensión que requieren agitar el tintero.",
+        "Wet vs. Dry flow: tinta o pluma húmeda (flujo abundante) frente a seca (trazo contenido y secado rápido)."
+      ]
+    },
+    {
+      "id": "burping-y-sistemas-de-carga",
+      "heading": "Sistemas de carga y fenómenos de presión: eyedropper y burping",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del cartucho y el convertidor, existen plumas de émbolo integrado (piston filler), de vacío (vacuum filler) y cuentagotas (eyedropper), en las que todo el cuerpo hueco se llena directamente con tinta mediante una junta tórica (O-ring) y grasa de silicona en la rosca.",
+        "Precisamente en las plumas cuentagotas —y en cualquier depósito muy grande casi vacío— puede ocurrir el burping (borboteo). El calor de la mano calienta el aire atrapado dentro del cuerpo, ese aire se expande y empuja una gota gruesa de tinta a través del alimentador hasta manchar el papel. Mantener el depósito por encima de la mitad o calentar la pluma unos segundos con la punta hacia arriba previene este fenómeno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre feedback y que un plumín rasque?",
+      "answer": "El feedback es una vibración uniforme y controlada en cualquier dirección, similar a un lápiz afilado, muy típica de Sailor o Platinum. Un plumín que rasca engancha fibras del papel o se siente áspero en una dirección concreta por desalineación de los gavilanes."
+    },
+    {
+      "question": "¿Qué significa exactamente el punto dulce o sweet spot de un plumín?",
+      "answer": "Es el ángulo exacto de inclinación y rotación respecto al papel en el que las dos puntas del plumín apoyan de forma uniforme y entregan tinta con máxima suavidad."
+    },
+    {
+      "question": "¿Por qué las tintas con sheen o shimmer exigen más limpieza?",
+      "answer": "Las tintas con sheen están muy saturadas de colorante y pueden secarse en el alimentador si no usas la pluma en días; las shimmer contienen partículas sólidas de mica que pueden obstruir canales finos si no se enjuagan con frecuencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

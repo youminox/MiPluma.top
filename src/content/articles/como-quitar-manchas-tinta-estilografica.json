@@ -1,0 +1,203 @@
+{
+  "id": 188,
+  "slug": "como-quitar-manchas-tinta-estilografica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Cómo Eliminar Manchas de Tinta Estilográfica de Manos, Ropa y Madera",
+  "metaDescription": "Guía práctica sobre como quitar manchas tinta estilografica manos ropa: explicación directa, tabla técnica, errores habituales y consejos de escritura.",
+  "primaryKeyword": "como quitar manchas tinta estilografica manos ropa",
+  "secondaryKeywords": [
+    "como quitar manchas",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como quitar manchas tinta estilografica manos ropa",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento y limpieza de tintas estilográficas",
+    "fillingSystem": "Aplica a derrames de tinteros, convertidores, émbolos y cartuchos",
+    "nibOrRefill": "Diferencia crítica entre tintas de colorante (dye-based) y tintas pigmentadas o ferrogálicas",
+    "idealPaper": "Usa papel absorbente o paños de microfibra limpios para secar sin frotar",
+    "compatibilityAlert": "Nunca apliques agua caliente ni metas una prenda manchada en la secadora antes de eliminar por completo la tinta: el calor fija el colorante de forma permanente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1149,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar manchas de tinta estilográfica, actúa siempre en frío y sin frotar. En las manos basta con lavar con agua tibia, jabón neutro y un exfoliante suave (como piedra pómez o azúcar con aceite) o alcohol isopropílico en zonas rebeldes. En ropa de algodón, aclara con agua fría desde el reverso del tejido y aplica lavavajillas líquido o quitamanchas enzimático/específico para tinta antes de lavar. En madera barnizada, seca al instante y limpia con microfibra apenas humedecida evitando disolventes como acetona o alcohol.",
+  "comparisonTable": {
+    "caption": "Protocolo de limpieza según superficie y tipo de tinta estilográfica",
+    "headers": [
+      "Superficie",
+      "Primer paso inmediato",
+      "Producto recomendado",
+      "Qué evitar siempre"
+    ],
+    "rows": [
+      [
+        "Manos y cutículas",
+        "Lavar con agua y jabón de manos",
+        "Piedra pómez suave, aceite + azúcar o alcohol 70°",
+        "Lejía doméstica o estropajos metálicos"
+      ],
+      [
+        "Ropa de algodón / lino",
+        "Aclarar con agua fría por el reverso",
+        "Lavavajillas líquido, Amodex o Dr. Beckmann Tinta",
+        "Agua caliente y secadora antes de salir la mancha"
+      ],
+      [
+        "Tejidos delicados (lana/seda)",
+        "Secar por contacto con papel absorbente",
+        "Quitamanchas neutro específico o tintorería",
+        "Lejía, amoniaco puro o frotado vigoroso"
+      ],
+      [
+        "Madera barnizada / lacada",
+        "Empapar el exceso sin arrastrar la gota",
+        "Paño húmedo con jabón neutro muy diluido",
+        "Alcohol, acetona o quitaesmaltes (dañan el barniz)"
+      ],
+      [
+        "Madera natural sin barniz",
+        "Absorber al instante con celulosa seca",
+        "Lijado ultrafino si penetró en el poro",
+        "Empapar la madera con exceso de agua o lejía"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amodex Ink & Stain Remover",
+      "badge": "Estándar profesional para tinta",
+      "bestFor": "Eliminar tintas estilográficas muy saturadas, pigmentadas o secas en ropa, piel y tapicerías",
+      "category": "Quitamanchas especializado sin disolventes agresivos",
+      "fillingSystem": "Aplicación directa en crema sobre la mancha seca",
+      "nibOrTip": "Fórmula no tóxica apta para tejidos lavables y manos",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Formulado para tintas de pluma, bolígrafo y tóner",
+        "Crema que encapsula el colorante sin decolorar",
+        "Apto para tejidos lavables y piel"
+      ],
+      "pros": [
+        "Efectivo incluso en manchas secas de varios días",
+        "No daña el tinte original de la prenda",
+        "Un frasco dura años en el escritorio"
+      ],
+      "cons": [
+        "Requiere actuar 10–30 minutos antes de aclarar",
+        "Más caro que un quitamanchas genérico"
+      ],
+      "analysis": "Amodex es el producto de referencia entre restauradores de estilográficas. Su base jabonosa sin disolventes agresivos despega el colorante de la fibra sin fijar la mancha ni quemar colores.",
+      "queryES": "amodex quitamanchas tinta",
+      "queryUS": "Amodex ink and stain remover"
+    },
+    {
+      "name": "Dr. Beckmann Quitamanchas Mágico Tinta y Bolígrafos",
+      "badge": "Opción accesible en España",
+      "bestFor": "Accidentes cotidianos en camisas, pantalones y batas escolares con tintas estándar",
+      "category": "Quitamanchas específico de supermercado",
+      "fillingSystem": "Botella dosificadora de 50 ml",
+      "nibOrTip": "Apto para tejidos lavables blancos y de color",
+      "priceRange": "4–7 €",
+      "keySpecs": [
+        "Tensioactivos específicos para pigmentos de escritura",
+        "Botella compacta de 50 ml para el kit de limpieza",
+        "Compatible con lavado en frío"
+      ],
+      "pros": [
+        "Económico y fácil de encontrar en Amazon España",
+        "Rápido en tintas escolares y colorantes estándar",
+        "No exige frotar con fuerza"
+      ],
+      "cons": [
+        "Menos eficaz en tintas pigmentadas resistentes",
+        "No apto para cuero ni madera barnizada"
+      ],
+      "analysis": "Opción económica para tener a mano frente a descuidos al rellenar un convertidor. Supera al jabón convencional en tintas base agua lavando después en frío.",
+      "queryES": "dr beckmann quitamanchas tinta boligrafos",
+      "queryUS": "Dr Beckmann Stain Devils ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-tinta-colorante-vs-pigmentada",
+      "heading": "Química de la tinta: por qué las tintas de colorante y las pigmentadas se limpian distinto",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tintas de pluma estilográfica responden igual ante el agua y el jabón. Alrededor del 90 % de las tintas comerciales (como Waterman, Pelikan 4001, Pilot Iroshizuku o Diamine) están formuladas con colorantes disueltos en agua (dye-based). Estas tintas tiñen por absorción, pero siguen siendo solubles incluso después de secarse, por lo que ceden bien con agua fría y tensioactivos.",
+        "El reto aparece con las tintas pigmentadas (como Platinum Carbon Black o Sailor Kiwaguro) y las ferrogálicas tradicionales. Las primeras contienen micropartículas sólidas que se adhieren mecánicamente a la fibra de celulosa o al tejido; las segundas reaccionan químicamente formando óxidos insolubles. En ambos casos, si no actúas antes de que sequen por completo, necesitarás un limpiador específico como Amodex o soluciones ácidas suaves en el caso de las ferrogálicas."
+      ]
+    },
+    {
+      "id": "quitar-tinta-manos-y-unas",
+      "heading": "Cómo quitar tinta de las manos y debajo de las uñas sin irritar la piel",
+      "level": 2,
+      "paragraphs": [
+        "Mancharse los dedos al purgar un émbolo o cambiar un cartucho es parte habitual de la afición. Por suerte, la epidermis se renueva constantemente y la tinta suele desaparecer por sí sola tras un par de duchas o lavados de cabello (el champú y el agua templada arrastran muy bien el tinte). Si tienes una reunión inmediata y necesitas las manos limpias al instante, combina acción mecánica suave con jabón.",
+        "Lava primero con agua tibia y lavavajillas líquido. Si persiste el cerco azul o rojo en las cutículas, frota suavemente con una mezcla de aceite de oliva y azúcar (o una piedra pómez fina bajo el chorro de agua). Para manchas muy oscuras en las yemas, humedece un algodón con alcohol isopropílico o gel hidroalcohólico, limpia la zona y aplica crema hidratante justo después para compensar la sequedad."
+      ],
+      "bullets": [
+        "En tintas ferrogálicas rebeldes sobre la piel, unas gotas de zumo de limón o vinagre blanco ayudan a romper el complejo de hierro.",
+        "Evita frotar con lejía o disolventes industriales: irritan la piel y no son necesarios."
+      ]
+    },
+    {
+      "id": "protocolo-rescate-ropa",
+      "heading": "Protocolo de rescate en ropa de algodón, lana y tejidos sintéticos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cae tinta sobre una camisa, no frotes con una servilleta: solo extenderás el pigmento. Coloca papel absorbente debajo y presiona por encima para retirar el exceso líquido.",
+        "Aclara después con agua fría desde el reverso del tejido hacia el frente. Aplica lavavajillas líquido o quitamanchas específico, deja actuar 15 minutos y lava en frío sin usar secadora hasta que salga por completo."
+      ],
+      "callout": {
+        "label": "Regla de oro en tejidos",
+        "text": "Si usas lejía con cloro sobre una mancha de tinta ferrogálica, la reacción química puede dejar un cerco marrón de óxido prácticamente imposible de quitar. Utiliza siempre oxígeno activo o quitamanchas enzimáticos sin cloro."
+      }
+    },
+    {
+      "id": "manchas-madera-cuero-y-escritorio",
+      "heading": "Manchas en madera barnizada, cuero y escritorio: qué disolventes evitar",
+      "level": 2,
+      "paragraphs": [
+        "Un tintero volcado sobre madera exige distinguir el acabado. Si está barnizada con poliuretano o laca, absorbe al instante y limpia con microfibra apenas húmeda y jabón neutro. Jamás uses alcohol, acetona ni amoniaco porque disuelven el barniz dejando cercos blanquecinos.",
+        "Sobre madera natural o cuero sin tratar, actúa por absorción vertical sin frotar. En madera porosa seca solo funciona un lijado suave siguiendo la veta; para prevenir sustos, usa siempre un salvamanteles impermeable al recargar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El alcohol quita las manchas de tinta estilográfica de la ropa?",
+      "answer": "Ayuda en manchas recientes de colorante sobre algodón blanco, colocando siempre un paño absorbente debajo para que el alcohol arrastre el tinte hacia el trapo. Sin embargo, en tejidos delicados o tintes oscuros puede decolorar la prenda; es más seguro usar Amodex o lavavajillas líquido."
+    },
+    {
+      "question": "¿Por qué no debo usar agua caliente para limpiar tinta?",
+      "answer": "El calor abre las fibras y fija los colorantes y aditivos de la tinta en el tejido, convirtiendo una mancha lavable en permanente. Usa siempre agua fría o del tiempo hasta que el cerco desaparezca."
+    },
+    {
+      "question": "¿Cómo quito la tinta seca de hace semanas en una camisa?",
+      "answer": "Humedece la mancha seca con Amodex o glicerina líquida y déjala actuar al menos 30 minutos para rehidratar el colorante. Luego lava en frío con detergente enzimático sin pasar por la secadora hasta verificar el resultado."
+    },
+    {
+      "question": "¿Las tintas lavables escolares salen con agua sola?",
+      "answer": "Casi siempre sí, especialmente el azul real (Royal Blue) clásico de marcas europeas, que está formulado para disolverse con agua fría y jabón suave en el primer lavado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": 242,
+  "slug": "boligrafo-multifuncion-recambio-d1-ventajas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Bolígrafos Multifunción (2+1 y 4 Colores): Ventajas y Límites del Formato D1",
+  "metaDescription": "Guía técnica sobre el bolígrafo multifunción y el recambio D1: medidas reales, ventajas frente a llevar varios bolígrafos, autonomía limitada y mejores minas.",
+  "primaryKeyword": "boligrafo multifuncion recambio d1",
+  "secondaryKeywords": [
+    "boligrafo multifuncion recambio",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre boligrafo multifuncion recambio d1",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Bolígrafos multifunción 2+1, 3+1 y 4 colores",
+    "fillingSystem": "Minas estándar D1 (67 mm x 2,3 mm) + portaminas de 0,5 mm",
+    "nibOrRefill": "Punta de 0,5 mm a 1,0 mm en tinta aceite, híbrida o gel",
+    "idealPaper": "Agendas, cuadernos de campo y papel de oficina de 70–100 g/m²",
+    "compatibilityAlert": "El formato D1 estándar mide 67 mm de largo y 2,3 mm de diámetro; algunos modelos japoneses (Pilot, Uni multipen) usan tubos plásticos más largos o anchos no intercambiables con D1 metálicos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1124,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bolígrafo multifunción con recambios D1 permite reunir en un solo cuerpo metálico dos o tres colores de tinta más un portaminas de 0,5 mm, ahorrando espacio en agendas y bolsillos. Su principal límite es la autonomía: con apenas 67 mm de largo y 2,3 mm de diámetro, un cartucho D1 contiene alrededor de una cuarta parte de la tinta de un recambio Parker G2, por lo que exige reemplazos frecuentes si escribes muchas páginas al día.",
+  "comparisonTable": {
+    "caption": "Comparativa dimensional y de autonomía entre recambio D1 y formatos convencionales",
+    "headers": [
+      "Formato de recambio",
+      "Longitud y diámetro",
+      "Volumen relativo de tinta",
+      "Uso habitual"
+    ],
+    "rows": [
+      [
+        "Estándar D1 (metálico)",
+        "67,0 mm x 2,3 mm",
+        "1x (referencia compacta)",
+        "Multifunción 2+1 / 4 en 1 y bolígrafos mini"
+      ],
+      [
+        "Parker G2 (ISO 12757-2)",
+        "98,0 mm x 5,8 mm",
+        "~4x a 5x",
+        "Bolígrafos ejecutivos y EDC de un solo color"
+      ],
+      [
+        "Multipen plástico japonés",
+        "87–98 mm x 3,0 mm",
+        "~1,8x",
+        "Uni Jetstream 4&1 o Pilot Acroball multi"
+      ],
+      [
+        "Fisher Space Pen PR4",
+        "89,0 mm x 5,6 mm",
+        "~3,5x",
+        "Escritura presurizada (infeasible en multifunción)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lamy 2000 Multifunción (4 colores)",
+      "badge": "Referencia ejecutiva D1",
+      "bestFor": "Quienes buscan un cuatro colores discreto y duradero con selector por gravedad",
+      "category": "Bolígrafo multifunción de alta gama",
+      "fillingSystem": "4 recambios estándar D1 (Lamy M21 o compatibles)",
+      "nibOrTip": "Selector interno por orientación visual",
+      "priceRange": "55–75 €",
+      "keySpecs": [
+        "Cuerpo de Makrolon cepillado y clip de acero inoxidable",
+        "Mecanismo de selección por gravedad sin pestañas exteriores",
+        "Compatible con cualquier recambio D1 universal de 67 mm"
+      ],
+      "pros": [
+        "Estética minimalista indistinguible de un bolígrafo ejecutivo clásico",
+        "Admite minas híbridas Uni Jetstream SXR-200 para multiplicar la suavidad",
+        "Construcción muy sólida sin holguras sonoras"
+      ],
+      "cons": [
+        "No incluye portaminas integrado (es 4 colores puros)",
+        "Al principio requiere acostumbrarse a mirar el punto de color antes de pulsar"
+      ],
+      "analysis": "El Lamy 2000 de 4 colores demuestra que un multifunción no tiene por qué parecer un bolígrafo escolar de plástico grueso. Al aceptar el estándar D1 universal, permite sustituir las tintas de serie por recambios híbridos japoneses de secado instantáneo.",
+      "queryES": "lamy 2000 boligrafo 4 colores",
+      "queryUS": "Lamy 2000 4 color ballpoint pen"
+    },
+    {
+      "name": "rOtring 600 3-in-1",
+      "badge": "Mejor 2+1 técnico",
+      "bestFor": "Arquitectos, ingenieros y usuarios de libreta que alternan tinta negra, roja y grafito",
+      "category": "Multifunción 2+1 metálico",
+      "fillingSystem": "2 recambios D1 + portaminas de 0,5 mm",
+      "nibOrTip": "Selector giratorio moleteado en latón",
+      "priceRange": "45–60 €",
+      "keySpecs": [
+        "Cuerpo hexagonal de latón macizo con agarre moleteado",
+        "Selector rotativo superior sin pestañas deslizantes",
+        "Borrador oculto bajo el capuchón superior"
+      ],
+      "pros": [
+        "Equilibrio firme y cero rodamiento sobre la mesa",
+        "Combina dos tintas y portaminas 0,5 mm en un grosor contenido",
+        "Compatibilidad total con recambios D1 de 2,3 mm"
+      ],
+      "cons": [
+        "Peso algo superior (~32 g) frente a modelos de aluminio",
+        "El diámetro de la zona de agarre es ligeramente mayor que en el rOtring 600 simple"
+      ],
+      "analysis": "El rOtring 600 3-in-1 traslada el ADN técnico de la serie de dibujo a una herramienta diaria completa. Su selector rotativo evita las incómodas pestañas laterales de plástico, manteniendo el agarre limpio tanto para anotar con tinta como para bocetar con grafito.",
+      "queryES": "rotring 600 3 en 1 boligrafo",
+      "queryUS": "rOtring 600 3 in 1 multipen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-estandar-d1-y-medidas",
+      "heading": "Qué es exactamente el formato D1 y por qué lo usan los multifunción",
+      "level": 2,
+      "paragraphs": [
+        "El recambio D1 es un cartucho cilíndrico metálico estandarizado de 67 milímetros de longitud y 2,3 milímetros de diámetro exterior. Ese grosor tan estrecho es la clave que hace posible alojar tres o cuatro mecanismos independientes dentro de un barril que siga siendo cómodo para la mano.",
+        "Gracias a que es un estándar industrial abierto, puedes montar recambios de marcas distintas en un mismo bolígrafo: por ejemplo, combinar tinta híbrida negra de baja viscosidad, tinta azul permanente, tinta roja de corrección o incluso un puntero capacitivo D1 en uno de los canales."
+      ]
+    },
+    {
+      "id": "ventajas-reales-de-un-2-mas-1-o-4-colores",
+      "heading": "Ventajas reales frente a llevar varios bolígrafos sueltos",
+      "level": 2,
+      "paragraphs": [
+        "En agendas de papel, reuniones de seguimiento, corrección de documentos o toma de apuntes con código de colores, el bolígrafo multifunción elimina el tiempo muerto de destapar y cambiar de instrumento. Un modelo 2+1 (negro, rojo y portaminas de 0,5 mm) cubre prácticamente el 95 % de las tareas técnicas y de oficina.",
+        "Además, en modelos metálicos bien mecanizados como el rOtring 600 3-in-1 o el Lamy 2000 4-colores, el selector interno ofrece una respuesta mecánica precisa y evita llevar tres piezas rozándose en el bolsillo de la camisa o en una funda de cuero."
+      ],
+      "bullets": [
+        "Código visual inmediato: jerarquiza notas, fechas y revisiones sobre la marcha.",
+        "Portabilidad: un único clip en la libreta sustituye a un estuche completo.",
+        "Personalización: puedes instalar un recambio naranja o fluorescente en lugar del rojo clásico."
+      ]
+    },
+    {
+      "id": "limites-de-autonomia-y-tipos-de-tinta-d1",
+      "heading": "El límite principal del formato D1: capacidad y tipos de tinta",
+      "level": 2,
+      "paragraphs": [
+        "La física impone un peaje claro al tubo de 2,3 mm: dentro cabe poca tinta. Si usas un D1 con tinta de gel líquida, la fluidez es magnífica pero el cartucho puede agotarse tras apenas 150 o 200 metros de escritura continua. La tinta tradicional de pasta en base aceite dura bastante más, aunque exige mayor presión sobre el papel.",
+        "El punto de equilibrio actual está en los recambios D1 de tinta híbrida (emulsión de aceite de baja viscosidad), como los Uni Jetstream SXR-200 o los Pilot Acroball BRFS-10F. Ofrecen la suavidad de un rollerball con un consumo mucho más contenido que el gel."
+      ],
+      "callout": {
+        "label": "Ojo con los recambios de plástico japoneses",
+        "text": "Si compras un multifunción económico tipo Uni Jetstream 4&1 o Pilot FriXion Ball 4, sus recambios suelen ser tubos plásticos de 87 a 98 mm y 3,0 mm de grosor. No son compatibles con el estándar metálico D1 de 67 mm."
+      }
+    },
+    {
+      "id": "consejos-para-evitar-holguras-al-cambiar-minas",
+      "heading": "Cómo evitar holguras al mezclar marcas de recambios D1",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el estándar D1 marca 2,3 mm de diámetro, existen variaciones mínimas de centésimas de milímetro entre fabricantes europeos y japoneses. Si al instalar un recambio nuevo notas que entra demasiado flojo y se cae al escribir, o que cuesta encajarlo en el soporte interno, no fuerces la pieza.",
+        "Cuando quede ligeramente suelto, basta con presionar con suavidad el extremo trasero del tubo metálico vacío o dar una mínima vuelta de cinta fina alrededor de la zona de inserción trasera. Si entra demasiado prieto, comprueba que no estás intentando insertar un recambio japonés de 2,4 o 3,0 mm en un portaminas europeo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura aproximadamente un recambio D1?",
+      "answer": "Depende de la química de la tinta y del diámetro de la bola. Un D1 de tinta híbrida de 0,7 mm suele rendir entre 250 y 400 metros de escritura, aproximadamente una cuarta parte de lo que dura un recambio Parker G2."
+    },
+    {
+      "question": "¿Puedo poner recambios Uni Jetstream en un bolígrafo Lamy o rOtring multifunción?",
+      "answer": "Sí, siempre que compres el modelo específico Uni Jetstream SXR-200 (en versiones 0,5 mm o 0,7 mm), que respeta exactamente las dimensiones metálicas del estándar D1 de 67 mm."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un multifunción 2+1 y un 3+1?",
+      "answer": "El 2+1 integra dos colores de tinta (habitualmente negro y rojo o azul) más un portaminas de 0,5 mm. El 3+1 añade un tercer color de tinta, a costa de un cuerpo ligeramente más ancho."
+    },
+    {
+      "question": "¿Existen recambios D1 presurizados para escribir boca arriba?",
+      "answer": "Sí, Zebra fabrica el recambio corto F-Refill o algunas variantes compactas, y Schmidt ofrece el MegaLine 620M en formato similar al D1 para escritura en condiciones difíciles, aunque su autonomía sigue siendo reducida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

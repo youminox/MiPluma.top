@@ -1,0 +1,228 @@
+{
+  "id": 37,
+  "slug": "diferencia-boligrafo-rollerball-gel-estilografica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Bolígrafo vs Rollerball vs Gel vs Estilográfica: Tinta, Fricción y Uso",
+  "metaDescription": "Guía práctica sobre diferencia entre boligrafo rollerball y gel: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "diferencia entre boligrafo rollerball y gel",
+  "secondaryKeywords": [
+    "diferencia entre boligrafo",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre diferencia entre boligrafo rollerball y gel",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Guía técnica de instrumentos de escritura",
+    "fillingSystem": "Presurizado/Viscoso (boli), Gel, Líquido capilar (roller y pluma)",
+    "nibOrRefill": "Bola 0,5–1,0 mm vs Plumín capilar",
+    "idealPaper": "70–80 g/m² para bolígrafo; 90–100 g/m² para rollerball y estilográfica"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1055,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia real entre bolígrafo, rollerball, gel y pluma estilográfica está en la viscosidad de la tinta y en la presión necesaria para escribir. El bolígrafo usa tinta densa de base aceite que seca al instante y funciona en cualquier papel, pero exige apretar. El rollerball y la estilográfica usan tinta líquida de base agua que fluye sin esfuerzo, aunque requieren mejor papel; el gel ofrece un punto medio muy intenso y suave.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los cuatro grandes sistemas de escritura",
+    "headers": [
+      "Sistema",
+      "Base de la tinta",
+      "Presión necesaria",
+      "Secado",
+      "Exigencia de papel"
+    ],
+    "rows": [
+      [
+        "Bolígrafo clásico",
+        "Pasta viscosa de aceite",
+        "Media / Alta",
+        "Inmediato",
+        "Muy baja (cualquier papel)"
+      ],
+      [
+        "Bolígrafo de gel",
+        "Gel acuoso pigmentado",
+        "Baja",
+        "Medio (2–4 s)",
+        "Baja / Media"
+      ],
+      [
+        "Rollerball",
+        "Tinta líquida al agua",
+        "Muy baja",
+        "Lento (4–7 s)",
+        "Media / Alta (80–90 g/m²)"
+      ],
+      [
+        "Pluma estilográfica",
+        "Tinta líquida al agua",
+        "Nula (capilaridad)",
+        "Lento (5–10 s)",
+        "Alta (90–100 g/m² satinado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot G2 07",
+      "badge": "Referencia en gel",
+      "bestFor": "Apuntes diarios con trazo oscuro y sin fatiga",
+      "category": "Bolígrafo de gel retráctil",
+      "fillingSystem": "Recambio Pilot G2 (BLS-G2)",
+      "nibOrTip": "Bola de 0,7 mm (trazo de 0,39 mm)",
+      "priceRange": "12–16 € (pack)",
+      "keySpecs": [
+        "Tinta de gel pigmentada resistente al agua",
+        "Agarre de goma ergonómico integrado",
+        "Mecanismo retráctil sin capuchón"
+      ],
+      "pros": [
+        "Negro mucho más saturado que un bolígrafo de aceite",
+        "Fluye con poca presión en la mano",
+        "Recambios económicos disponibles en todos los grosores"
+      ],
+      "cons": [
+        "Tarda unos segundos en secar sobre papel muy satinado",
+        "Menor autonomía por página que un bolígrafo de aceite"
+      ],
+      "analysis": "El Pilot G2 es el ejemplo más claro de por qué la tinta de gel conquistó oficinas y universidades. Combina la comodidad de un mecanismo retráctil con una fluidez cercana a la del rollerball, evitando los borrones excesivos en papel normal. Si escribes muchas horas seguidas, notarás al instante que reduces la tensión en el dedo índice respecto a un bolígrafo tradicional.",
+      "queryES": "Pilot G2 07 boligrafo gel",
+      "queryUS": "Pilot G2 07 gel pen"
+    },
+    {
+      "name": "Parker IM Rollerball",
+      "badge": "Flujo líquido",
+      "bestFor": "Firmas y sensación de pluma sin mantenimiento",
+      "category": "Rollerball ejecutivo con capuchón",
+      "fillingSystem": "Recambio Parker Rollerball",
+      "nibOrTip": "Bola cerámica/metálica 0,5 o 0,7 mm",
+      "priceRange": "25–38 €",
+      "keySpecs": [
+        "Tinta líquida al agua de trazo continuo",
+        "Capuchón hermético indispensable para evitar secado",
+        "Cuerpo metálico equilibrado de latón"
+      ],
+      "pros": [
+        "Deslizamiento casi sin fricción sobre el papel",
+        "Trazo expresivo parecido al de una estilográfica",
+        "Sin necesidad de limpiar alimentadores ni usar tinteros"
+      ],
+      "cons": [
+        "Puede traspasar en folios finos de 70 g/m²",
+        "Si olvidas poner el capuchón, la punta se seca rápido"
+      ],
+      "analysis": "Un rollerball como el Parker IM te da la suavidad de la tinta líquida usando una punta de bola resistente. Al requerir capuchón para que el agua de la tinta no se evapore, ofrece una experiencia muy cercana a la pluma estilográfica, pero con la ventaja de poder firmar documentos autocopiativos o cambiar el recambio en cinco segundos.",
+      "queryES": "Parker IM rollerball",
+      "queryUS": "Parker IM rollerball pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-y-viscosidad",
+      "heading": "Cómo cambia la escritura según la tinta y la punta",
+      "paragraphs": [
+        "Aunque por fuera un bolígrafo y un rollerball parezcan idénticos, por dentro trabajan con físicas opuestas. El bolígrafo clásico utiliza una pasta aceitosa muy espesa para evitar fugas por gravedad; para que esa pasta se transfiera al papel, la bola necesita fricción y una ligera presión de tu mano.",
+        "El rollerball y la pluma estilográfica emplean tinta líquida al agua. Como es mucho más fluida, sale por acción capilar apenas rozas la hoja. El bolígrafo de gel se sitúa justo en medio: su tinta es tixotrópica, es decir, es sólida en reposo dentro del tubo pero se vuelve líquida al girar la bola."
+      ],
+      "bullets": [
+        "Bolígrafo de aceite: máxima durabilidad por cartucho y cero traspaso en papel barato.",
+        "Gel: colores intensos y opacos que destacan incluso sobre papel reciclado.",
+        "Rollerball: trazo rápido y uniforme con mínima fricción, siempre con capuchón.",
+        "Estilográfica: cero presión vertical y posibilidad de usar miles de tintas de tintero."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-elegir",
+      "heading": "Errores comunes al pasar de un sistema a otro",
+      "paragraphs": [
+        "El fallo más frecuente ocurre al regalar o comprar un rollerball esperando que funcione como un bolígrafo en papel fino de recibos o cuadernos económicos. Al ser tinta líquida, las fibras del papel barato absorben el exceso, ensanchando el trazo (ramificación) y manchando la página posterior.",
+        "Otro error habitual es apretar demasiado al estrenar una pluma estilográfica. Si vienes de años usando bolígrafos de aceite, aplicarás fuerza hacia abajo por costumbre; en una pluma esto abre en exceso los gavilanes del plumín y puede llegar a deformarlos."
+      ],
+      "callout": {
+        "label": "Regla para zurdos",
+        "text": "Si escribes con la mano izquierda y arrastras la palma sobre el renglón, prioriza tintas híbridas de baja viscosidad (como Uni Jetstream) o bolígrafos de aceite frente al gel o rollerball lentos en secar."
+      }
+    },
+    {
+      "id": "tabla-usos-recomendados",
+      "heading": "Qué instrumento elegir según tu actividad diaria",
+      "paragraphs": [
+        "No existe un sistema objetivamente superior para todas las situaciones. Muchos usuarios combinan un bolígrafo metálico fiable en el bolsillo para formularios y una estilográfica o rollerball en el escritorio para pensar y redactar sin cansancio."
+      ],
+      "table": {
+        "caption": "Elección recomendada por escenario de uso",
+        "headers": [
+          "Escenario",
+          "Mejor opción",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Oposiciones y apuntes largos",
+            "Gel 0,5/0,7 mm o Estilográfica F",
+            "Reduce drásticamente la fatiga muscular de la mano"
+          ],
+          [
+            "Albaranes y papel autocopiativo",
+            "Bolígrafo de aceite",
+            "Soporta la presión necesaria para calcar copias"
+          ],
+          [
+            "Firmas y correspondencia",
+            "Estilográfica M o Rollerball",
+            "Aporta carácter, saturación y fluidez inmediata"
+          ],
+          [
+            "Uso ocasional en bolsillo",
+            "Bolígrafo retráctil",
+            "No se seca aunque pase meses sin usarse"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consejos-escritura-fina",
+      "heading": "Consejos para mejorar tu caligrafía al cambiar de sistema",
+      "paragraphs": [
+        "Cuando pases del bolígrafo tradicional al gel, rollerball o estilográfica, dedica cinco minutos a relajar el agarre. Al no necesitar fuerza para que baje la tinta, puedes sujetar el instrumento más cerca de la zona media y deslizar todo el antebrazo en lugar de forzar solo los dedos.",
+        "Si optas por una estilográfica o un rollerball, acompaña el cambio con un cuaderno de al menos 90 g/m². Notarás que el trazo queda mucho más nítido y que el color de la tinta mantiene toda su profundidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál dura más: un bolígrafo de aceite, un gel o un rollerball?",
+      "answer": "El bolígrafo de aceite dura entre tres y cinco veces más por recambio que un gel o un rollerball porque deposita mucha menos tinta por centímetro escrito."
+    },
+    {
+      "question": "¿Por qué todos los rollerballs de tinta líquida llevan capuchón?",
+      "answer": "Porque su tinta tiene una base de agua muy volátil. Sin un capuchón que selle la punta herméticamente, el agua se evaporaría en cuestión de horas."
+    },
+    {
+      "question": "¿Qué es la tinta híbrida de bolígrafo?",
+      "answer": "Es una tinta de base aceite con viscosidad reducida (como Parker QuinkFlow o Uni Jetstream) que combina el secado rápido del bolígrafo clásico con una suavidad cercana a la del gel."
+    },
+    {
+      "question": "¿Puedo poner un recambio de rollerball dentro de un bolígrafo?",
+      "answer": "Por lo general no. Aunque existen excepciones en marcas que comparten carcasa (como Lamy o algunos modelos Parker), las puntas y longitudes de los recambios suelen ser distintas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

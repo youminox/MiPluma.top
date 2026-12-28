@@ -1,0 +1,352 @@
+{
+  "id": 285,
+  "slug": "plumas-sailor",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Mejores Plumas Sailor: Guía de Plumines 14k/21k y Modelos Clave",
+  "metaDescription": "Guía de mejores plumas sailor 1911 pro gear: comparamos Sailor Compass 1911 y Sailor Tuzu y las gamas actuales en Amazon con tabla técnica.",
+  "primaryKeyword": "mejores plumas sailor 1911 pro gear",
+  "secondaryKeywords": [
+    "sailor compass 1911",
+    "sailor tuzu",
+    "sailor 1911 standard",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Guía comercial de catálogo y gamas de la marca Sailor Compass 1911",
+  "amazonBrandsModels": [
+    "Sailor Compass 1911",
+    "Sailor Tuzu",
+    "Sailor 1911 Standard",
+    "Sailor Pro Gear",
+    "Sailor Fude De Mannen"
+  ],
+  "penSpecBadge": {
+    "category": "Estilográficas japonesas de precisión (acero, 14k y 21k)",
+    "fillingSystem": "Cartucho o convertidor propietario Sailor (incluido en gamas medias/altas según edición)",
+    "nibOrRefill": "Grosor japonés fino (EF, F, MF, M, B, Zoom, Music y Fude)",
+    "idealPaper": "Papel satinado de 80 a 100 g/m² para apreciar el feedback característico sin rasgar fibras",
+    "compatibilityAlert": "Sailor utiliza cartuchos y convertidores propios incompatibles con el estándar internacional. Además, sus plumines escriben un punto más fino que los europeos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1431,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las plumas Sailor destacan por fabricar sus propios plumines en Hiroshima con un tacto controlado similar al de un lápiz de grafito afilado. Si buscas iniciarte con bajo presupuesto, la Sailor Compass 1911 o la ergonómica Sailor Tuzu ofrecen plumines de acero fiables; si quieres el salto a oro macizo, la Sailor 1911 Standard (14k) es el punto de entrada clásico y la Sailor Pro Gear (21k) representa el estándar superior de la marca.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los cinco modelos clave de Sailor en Amazon",
+    "headers": [
+      "Modelo",
+      "Material del plumín",
+      "Formato de cuerpo",
+      "Sistema de carga",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Sailor Compass 1911",
+        "Acero inoxidable (MF)",
+        "Torpedo translúcido",
+        "Cartucho / Convertidor Sailor",
+        "30–42 €"
+      ],
+      [
+        "Sailor Tuzu",
+        "Acero inoxidable (F, M, B)",
+        "Agarre giratorio ajustable",
+        "Cartucho / Convertidor Sailor",
+        "35–48 €"
+      ],
+      [
+        "Sailor 1911 Standard",
+        "Oro macizo de 14k",
+        "Torpedo clásico PMMA",
+        "Cartucho / Convertidor Sailor",
+        "150–210 €"
+      ],
+      [
+        "Sailor Pro Gear",
+        "Oro macizo de 21k bicolor",
+        "Extremos planos (flat-top)",
+        "Cartucho / Convertidor Sailor",
+        "250–340 €"
+      ],
+      [
+        "Sailor Fude De Mannen",
+        "Acero doblado (40° o 55°)",
+        "Cuerpo largo ahusado",
+        "Cartucho / Convertidor Sailor",
+        "15–22 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sailor Compass 1911",
+      "badge": "Mejor puerta de entrada",
+      "bestFor": "Quienes quieren probar la geometría 1911 y el trazo fino japonés sin invertir en oro",
+      "category": "Estilográfica de iniciación (Profit Jr.)",
+      "fillingSystem": "Cartucho o convertidor propietario Sailor",
+      "nibOrTip": "Acero inoxidable MF (Medium-Fine)",
+      "priceRange": "30–42 €",
+      "keySpecs": [
+        "Cuerpo demostrador en resina PMMA",
+        "Plumín acero MF (equivalente EF/F europeo)",
+        "Incluye convertidor Sailor en la mayoría de lotes",
+        "Peso ligero de 12 g sin capuchón"
+      ],
+      "pros": [
+        "Nivel de tinta visible a simple vista",
+        "Trazo limpio para papel estándar",
+        "Control de calidad japonés constante"
+      ],
+      "cons": [
+        "Solo disponible habitualmente en grosor MF",
+        "Resina sensible a arañazos si va suelta"
+      ],
+      "analysis": "La Sailor Compass 1911 (Profit Jr. en Japón) adapta la silueta de cigarro clásica a un formato transparente para uso diario. Su plumín de acero Medium-Fine ofrece un trazo nítido de 0,35 mm con un ligero roce táctil controlado. Al incluir convertidor de serie en la mayoría de lotes, permite usar tinteros desde el primer día.",
+      "queryES": "Sailor Compass 1911 pluma estilografica",
+      "queryUS": "Sailor Compass 1911 fountain pen"
+    },
+    {
+      "name": "Sailor Tuzu",
+      "badge": "Más ergonómica",
+      "bestFor": "Escritores que rotan la pluma al escribir o buscan ajuste postural",
+      "category": "Estilográfica ergonómica de uso diario",
+      "fillingSystem": "Cartucho o convertidor propietario Sailor",
+      "nibOrTip": "Acero inoxidable (F, M, B)",
+      "priceRange": "35–48 €",
+      "keySpecs": [
+        "Agarre giratorio en pasos de 10 grados",
+        "Cuerpo de resina con clip ancho",
+        "Grosores F, M y B con flujo generoso",
+        "Capuchón a presión rápido"
+      ],
+      "pros": [
+        "Se adapta a cualquier ángulo de muñeca",
+        "Plumín de acero más suave que la Compass",
+        "Incluye convertidor Sailor"
+      ],
+      "cons": [
+        "Estética moderna alejada de la serie 1911",
+        "Cuerpo algo más grueso"
+      ],
+      "analysis": "La Sailor Tuzu resuelve una limitación habitual de las boquillas ergonómicas: permite girar la sección de agarre en pasos de 10 grados respecto al plumín para alinear las caras planas exactamente con tus dedos. Su plumín de acero se siente algo más húmedo que el de la Compass, ideal para largas sesiones de estudio.",
+      "queryES": "Sailor Tuzu pluma estilografica",
+      "queryUS": "Sailor Tuzu fountain pen"
+    },
+    {
+      "name": "Sailor 1911 Standard",
+      "badge": "Clásico en oro 14k",
+      "bestFor": "Escritura diaria de precisión y salto a plumín de oro japonés",
+      "category": "Estilográfica de gama media-alta",
+      "fillingSystem": "Cartucho o convertidor propietario Sailor",
+      "nibOrTip": "Oro macizo de 14k (EF, F, MF, M, B, Zoom, Music)",
+      "priceRange": "150–210 €",
+      "keySpecs": [
+        "Cuerpo torpedo en resina PMMA",
+        "Plumín de oro 14k hecho en Hiroshima",
+        "135 mm cerrada y 17 g de peso",
+        "Capuchón roscado con doble anillo"
+      ],
+      "pros": [
+        "Amplia oferta de grosores (Zoom, Music)",
+        "Excelente equilibrio en mano",
+        "Precisión constante para letra pequeña"
+      ],
+      "cons": [
+        "Tamaño compacto para manos grandes",
+        "Convertidor no siempre incluido"
+      ],
+      "analysis": "La Sailor 1911 Standard es la puerta real al universo de plumines de oro de la marca. Su plumín de 14k es rígido y preciso, pensado para ofrecer control sobre el papel. Quienes tienen letra pequeña suelen elegir el grosor MF, mientras que el punto M equivale a un F europeo.",
+      "queryES": "Sailor 1911 Standard pluma 14k",
+      "queryUS": "Sailor 1911S fountain pen 14k"
+    },
+    {
+      "name": "Sailor Pro Gear",
+      "badge": "Referencia superior 21k",
+      "bestFor": "Coleccionistas y usuarios exigentes que buscan el icónico plumín de 21k",
+      "category": "Estilográfica de lujo",
+      "fillingSystem": "Cartucho o convertidor propietario Sailor",
+      "nibOrTip": "Oro macizo de 21k bicolor (EF, F, MF, M, B, Zoom, Music)",
+      "priceRange": "250–340 €",
+      "keySpecs": [
+        "Diseño flat-top con ancla en la corona",
+        "Plumín grande de oro 21k bicolor",
+        "Sección de agarre más ancha",
+        "Peso de 21,6 g con rosca suave"
+      ],
+      "pros": [
+        "El oro 21k aporta un tacto amortiguado",
+        "Sección ancha muy cómoda",
+        "Acabado bicolor de gran presencia"
+      ],
+      "cons": [
+        "Capacidad limitada del convertidor (~0,5 ml)",
+        "Precio elevado frente a plumas de émbolo"
+      ],
+      "analysis": "La Sailor Pro Gear sustituye los extremos redondeados de la 1911 por un corte plano con el ancla en la corona. Su plumín de oro de 21k aporta una mínima amortiguación al apoyar la punta, manteniendo el feedback característico de Sailor pero con un flujo más jugoso.",
+      "queryES": "Sailor Pro Gear 21k pluma estilografica",
+      "queryUS": "Sailor Pro Gear 21k fountain pen"
+    },
+    {
+      "name": "Sailor Fude De Mannen",
+      "badge": "Mejor para dibujo y caligrafía",
+      "bestFor": "Ilustradores, urban sketchers y trazos expresivos tipo pincel",
+      "category": "Estilográfica artística especializada",
+      "fillingSystem": "Cartucho o convertidor propietario Sailor",
+      "nibOrTip": "Acero doblado Fude (ángulo de 55° o 40°)",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Punta doblada para variar el trazo",
+        "Versiones de 55° (verde) y 40° (azul)",
+        "Cuerpo largo tipo pincel",
+        "Apta para tintas pigmentadas"
+      ],
+      "pros": [
+        "Trazo desde extrafino hasta 2 mm",
+        "Coste muy bajo para ilustración",
+        "Flujo constante en sombreados"
+      ],
+      "cons": [
+        "Demasiado larga para estuches estándar",
+        "Requiere práctica para controlar el ángulo"
+      ],
+      "analysis": "La Sailor Fude De Mannen replica la variación de trazo de un pincel de caligrafía. En vertical traza líneas finas para detalles; inclinada hacia el papel deposita un trazo ancho para sombras. La versión de 55° (verde) va mejor para escritura erguida y la de 40° (azul) para ángulos bajos.",
+      "queryES": "Sailor Fude De Mannen 55",
+      "queryUS": "Sailor Fude De Mannen fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-feedback-de-sailor",
+      "heading": "Qué hace único al plumín Sailor y qué significa su feedback",
+      "level": 2,
+      "paragraphs": [
+        "Quien prueba una Sailor por primera vez nota una sensación táctil distinta a la de marcas europeas como Pelikan o Faber-Castell. El iridio de Sailor transmite una microtextura constante similar a escribir con un lápiz de grafito 2B bien afilado.",
+        "Ese feedback no es un defecto ni significa que rasque: la punta está tallada para ofrecer control milimétrico en trazos pequeños y evitar que resbale sobre papeles satinados."
+      ],
+      "bullets": [
+        "Control direccional superior en escritura rápida.",
+        "Menor deslizamiento incontrolado en papel satinado.",
+        "Firmeza en 14k y ligera amortiguación en 21k."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Un rasgado áspero en una sola dirección no es el feedback normal de Sailor, sino gavilanes desalineados."
+      }
+    },
+    {
+      "id": "diferencias-1911-y-pro-gear",
+      "heading": "Diferencias entre las series 1911 y Pro Gear",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo principal de Sailor se divide en dos familias paralelas: la línea 1911 tiene forma clásica de cigarro, mientras que la gama Pro Gear presenta extremos planos coronados con el ancla.",
+        "Una 1911 Standard y una Pro Gear Slim montan plumines de 14k idénticos. Por encima se sitúan la 1911 Large y la Pro Gear regular, equipadas con el plumín grande de oro de 21k y una sección de agarre más ancha."
+      ],
+      "bullets": [
+        "1911 Standard / Pro Gear Slim: plumín 14k compacto.",
+        "1911 Large / Pro Gear: plumín 21k más ancho.",
+        "King of Pen (KOP): formato gigante de gama alta."
+      ]
+    },
+    {
+      "id": "grosores-japoneses-y-plumines-especiales",
+      "heading": "Equivalencia de grosores japoneses y plumines especiales",
+      "level": 2,
+      "paragraphs": [
+        "Un plumín Sailor escribe aproximadamente un punto más fino que su equivalente europeo: un M japonés equivale casi a un F de Lamy o Pelikan.",
+        "Además de los puntos habituales (EF, F, MF, M y B), Sailor ofrece el Zoom (Z), que varía de ancho según la inclinación, y el Music (MS), un stub fluido ideal para firmas y títulos."
+      ],
+      "table": {
+        "caption": "Guía rápida de elección de grosor en plumines Sailor",
+        "headers": [
+          "Grosor Sailor",
+          "Equivalencia europea aprox.",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "EF / F",
+            "Más fino que EF / EF",
+            "Márgenes diminutos, cuadrícula de 3–4 mm, contabilidad"
+          ],
+          [
+            "MF (Medium-Fine)",
+            "EF amplio / F estrecho",
+            "Uso diario versátil en cuadernos de 5 mm y papel estándar"
+          ],
+          [
+            "M",
+            "F europeo",
+            "Escritura fluida cotidiana, buena muestra de sombreado en tintas"
+          ],
+          [
+            "B",
+            "M europeo",
+            "Firmas, cartas y disfrute de tintas con brillo (sheen)"
+          ],
+          [
+            "Zoom / Music",
+            "Variable / Stub 1,0 mm",
+            "Dibujo expresivo, variación de trazo y caligrafía"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sistema-de-carga-y-mantenimiento",
+      "heading": "Sistema de carga propietario y mantenimiento básico",
+      "level": 2,
+      "paragraphs": [
+        "Salvo las ediciones Realo con émbolo, casi todas las Sailor usan cartucho o convertidor propietario de la marca. Los cartuchos estándar internacionales no encajan por tener un cuello más estrecho.",
+        "El convertidor Sailor almacena unos 0,5 ml, una capacidad modesta pero muy fácil de enjuagar con agua templada entre cambios de tinta."
+      ],
+      "bullets": [
+        "Usa siempre cartuchos o convertidor Sailor original.",
+        "Limpia cada 3–4 semanas si empleas tintas pigmentadas.",
+        "No fuerces la rosca de resina PMMA tras recargar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primera Sailor según presupuesto y estilo de escritura",
+    "paragraphs": [
+      "Si buscas iniciarte por menos de 50 €, elige la Sailor Compass 1911 si prefieres el formato torpedo transparente en punto MF, o la Sailor Tuzu si valoras girar el agarre a tu postura.",
+      "Para dar el salto al oro macizo, la Sailor 1911 Standard (14k) en punto MF o M ofrece la experiencia clásica de Hiroshima en tamaño compacto; si prefieres líneas rectas, agarre ancho y el tacto amortiguado del oro de 21k, la Sailor Pro Gear es la referencia definitiva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los cartuchos universales sirven en las plumas Sailor?",
+      "answer": "No. Sailor usa un formato propietario más ancho; solo admite cartuchos o convertidor oficial Sailor."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Sailor 1911 Standard y la Pro Gear?",
+      "answer": "La 1911 Standard tiene forma de torpedo y plumín de 14k. La Pro Gear tiene extremos planos, agarre más ancho y plumín de 21k."
+    },
+    {
+      "question": "¿Es cierto que los plumines Sailor rascan el papel?",
+      "answer": "No rascan: ofrecen un feedback controlado similar a un lápiz afilado. Para máxima suavidad, elige un punto M o B en 21k."
+    },
+    {
+      "question": "¿La Sailor Compass 1911 incluye convertidor?",
+      "answer": "En la mayoría de paquetes de Amazon España y USA incluye convertidor Sailor, aunque conviene verificar la ficha del vendedor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

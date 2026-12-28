@@ -1,0 +1,198 @@
+{
+  "id": 284,
+  "slug": "como-pulir-aranazos-resina-estilografica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Cómo Pulir Microarañazos en Plumas de Resina Acrílica y Evitar Grietas",
+  "metaDescription": "Guía práctica sobre como pulir aranazos pluma resina acrilica: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "como pulir aranazos pluma resina acrilica",
+  "secondaryKeywords": [
+    "como pulir aranazos",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como pulir aranazos pluma resina acrilica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Restauración y cuidado estético de estilográficas",
+    "fillingSystem": "Aplicable a barriles y capuchones de resina acrílica (PMMA), celuloide y ebonita pulida",
+    "nibOrRefill": "No usar pastas abrasivas sobre grabados dorados, placas de rodio ni metales cepillados",
+    "idealPaper": "No aplica (mantenimiento exterior de cuerpo y capuchón)",
+    "compatibilityAlert": "Jamás apliques alcohol, acetona ni pulimentos con amoníaco sobre resina acrílica o policarbonato transparente: provocan velado instantáneo (crazing) y grietas estructurales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1180,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar microarañazos superficiales en una estilográfica de resina acrílica sin dañar el material, basta con limpiar la pieza con agua tibia y jabón neutro, proteger los anillos metálicos con cinta de carrocero y aplicar una pasta pulidora específica para acrílico (como Polywatch) con un paño de microfibra suave realizando movimientos circulares ligeros durante 2 minutos. Si los arañazos son más profundos, debes nivelarlos progresivamente con almohadillas Micro-Mesh húmedas de grano 6000 a 12000 antes del pulido final.",
+  "comparisonTable": {
+    "caption": "Guía de abrasivos y productos según la profundidad del daño en resina",
+    "headers": [
+      "Nivel de desgaste",
+      "Método recomendado",
+      "Riesgo si se aplica mal",
+      "Compatibilidad con chapados"
+    ],
+    "rows": [
+      [
+        "Brillo apagado / marcas de dedos",
+        "Paño de microfibra limpio + cera microcristalina (Renaissance Wax)",
+        "Muy bajo",
+        "Segura sobre oro y platino"
+      ],
+      [
+        "Microarañazos circulares (swirls)",
+        "Pasta Polywatch o Novus #2 con algodón/microfibra",
+        "Bajo si se enmascaran anillos",
+        "Enmascarar chapados finos para no desgastarlos"
+      ],
+      [
+        "Arañazos perceptibles con la uña",
+        "Lijado húmedo Micro-Mesh progresivo (6000 -> 8000 -> 12000) + Polywatch",
+        "Medio (puede borrar grabados o redondear aristas)",
+        "Prohibido lijar metales chapados o logos"
+      ],
+      [
+        "Resina transparente con velado interno",
+        "Pulido exterior suave; evitar disolventes",
+        "Alto si se usa alcohol",
+        "No aplicable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Polywatch Plastic Polish (Tubo 5 g)",
+      "badge": "Estándar para resina acrílica",
+      "bestFor": "Devolver el brillo espejo a resinas negras tipo Montblanc, Sailor o Pelikan con microarañazos",
+      "category": "Pasta pulidora microabrasiva para PMMA",
+      "fillingSystem": "Aplicación manual con paño de microfibra o disco de algodón",
+      "nibOrTip": "Grano microscópico que se descompone al pulir sin dejar surcos",
+      "priceRange": "7–12 €",
+      "keySpecs": [
+        "Formulada originalmente para cristales acrílicos (hesalite) de relojería",
+        "Disuelve ligeramente la capa microscópica superior del PMMA para rellenar y nivelar el surco",
+        "Sin disolventes agresivos para resina acrílica sólida"
+      ],
+      "pros": [
+        "Resultados visibles en menos de dos minutos a mano",
+        "Un solo tubo dura decenas de restauraciones",
+        "Muy difícil pasarse de abrasión si se trabaja a mano"
+      ],
+      "cons": [
+        "No elimina muescas profundas provocadas por caídas sobre hormigón",
+        "No debe aplicarse sobre acabados mate (como el Makrolon de la Lamy 2000)"
+      ],
+      "analysis": "Polywatch es el recurso más seguro para eliminar la telaraña de microarañazos causada por fundas o escritorios. A diferencia del pulimento de coche, trabaja suavemente sobre el polimetilmetacrilato devolviendo el negro profundo original.",
+      "queryES": "polywatch pulimento acrilico",
+      "queryUS": "Polywatch plastic polish acrylic"
+    },
+    {
+      "name": "Micro-Mesh Soft Touch Pads (Juego 1500 a 12000)",
+      "badge": "Para arañazos profundos",
+      "bestFor": "Nivelar marcas perceptibles al tacto antes del abrillantado final en resinas lisas",
+      "category": "Almohadillas abrasivas acolchadas de grano ultrafino",
+      "fillingSystem": "Uso en húmedo con agua limpia",
+      "nibOrTip": "Esponja flexible que se adapta a la curvatura cilíndrica del barril",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Granos progresivos desde 1500 hasta 12000",
+        "Base acolchada que evita crear planos rectos sobre el cilindro",
+        "Reutilizables tras enjuagar bajo el grifo"
+      ],
+      "pros": [
+        "Permite reparar arañazos serios imposibles de quitar solo con pasta",
+        "El grano 12000 deja ya un acabado semibrillante listo para pasta final",
+        "También sirve para suavizar plumines de acero demasiado rasposos (con lupa)"
+      ],
+      "cons": [
+        "Exige paciencia y trabajar siempre en húmedo para no generar calor",
+        "Borra con facilidad los grabados superficiales del capuchón si se lija encima"
+      ],
+      "analysis": "Cuando una pluma presenta un surco claro al tacto, la pasta pulidora no basta. El set Micro-Mesh rebaja de forma controlada el entorno del arañazo desde grano 6000 en húmedo hasta 12000 antes del remate con Polywatch.",
+      "queryES": "micro mesh almohadillas pulido grano 12000",
+      "queryUS": "Micro-Mesh soft touch sanding pads"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-el-material-antes-de-pulir",
+      "level": 2,
+      "heading": "Paso previo obligatorio: identifica el material de tu pluma antes de tocarla",
+      "paragraphs": [
+        "No todas las plumas negras o brillantes están hechas de resina acrílica maciza. Un error de diagnóstico puede arruinar el acabado de fábrica en segundos. Las plumas de resina acrílica (PMMA), como las Montblanc Meisterstück, Sailor 1911 o Pelikan Souverän, tienen el mismo color en todo su espesor y admiten pulido sin problema.",
+        "En cambio, muchas plumas metálicas económicas llevan una fina capa de laca pintada o barniz sobre latón: si lijas o pules con fuerza, atravesarás la laca y dejarás el metal dorado a la vista. Tampoco debes pulir acabados satinados o cepillados como el Makrolon de la Lamy 2000 o las Kaweco mate, ya que convertirías una zona en un parche brillante desigual."
+      ],
+      "bullets": [
+        "Resina acrílica sólida (PMMA): segura para Polywatch y Micro-Mesh fino.",
+        "Metal lacado (ej. Parker Sonnet lacada): usar solo cera protectora suave, nunca lijas.",
+        "Celuloide antiguo o ebonita: evitar agua caliente y calor por fricción; usar solo pulimentos secos muy suaves."
+      ]
+    },
+    {
+      "id": "protocolo-seguro-de-pulido-manual",
+      "level": 2,
+      "heading": "Protocolo paso a paso para pulir microarañazos a mano sin riesgo",
+      "paragraphs": [
+        "Antes de aplicar ningún producto, lava el cuerpo y el capuchón desmontados con agua tibia y una gota de jabón neutro para eliminar cualquier mota de polvo o arena que pudiera rayar aún más la superficie al frotar. Seca por completo con una bayeta de microfibra limpia.",
+        "Cubre los anillos dorados, el clip y cualquier grabado en relieve con cinta de pintor (cinta de carrocero de baja adherencia). Los baños de oro suelen tener pocas micras de espesor y los abrasivos de resina pueden levantarlos rápidamente. Aplica una gota del tamaño de una lenteja de Polywatch sobre el paño y frota en círculos pequeños con presión moderada durante uno o dos minutos."
+      ],
+      "callout": {
+        "label": "Prohibido el uso de tornos Dremel domésticos",
+        "text": "Una pulidora rotativa a altas revoluciones genera calor por fricción en cuestión de segundos. Ese calor funde localmente la resina acrílica, dejando marcas onduladas permanentes o deformando las roscas del capuchón."
+      }
+    },
+    {
+      "id": "como-evitar-grietas-por-tension-en-acrilico",
+      "level": 2,
+      "heading": "Cómo prevenir grietas internas y velado en resinas y demonstrators",
+      "paragraphs": [
+        "La causa más frecuente de grietas en plumas de resina y policarbonato transparente no son los golpes, sino el estrés químico y mecánico. Los alcoholes, disolventes de limpieza, geles hidroalcohólicos de manos y ciertos perfumes penetran en la estructura molecular del acrílico provocando una red de microfisuras internas llamada crazing.",
+        "El segundo factor es el apriete excesivo. Al cerrar el capuchón roscado o montar la sección de agarre tras una limpieza, detente justo en el punto donde la rosca asienta con suavidad. Forzar un cuarto de vuelta adicional somete al plástico a una tensión constante que acaba rajando el labio del capuchón meses después."
+      ]
+    },
+    {
+      "id": "proteccion-diaria-y-almacenamiento",
+      "level": 2,
+      "heading": "Cuidados diarios para que la resina conserve el brillo de estreno",
+      "paragraphs": [
+        "La prevención ahorra cualquier restauración futura. La mayoría de los microarañazos nacen al apoyar la pluma directamente sobre mesas de madera rugosa o al transportarla suelta junto a llaves, monedas o cremalleras metálicas.",
+        "Guarda siempre tus estilográficas en fundas individuales de piel suave o estuches con separadores elásticos forrados. Si acostumbras a encajar el capuchón en la parte trasera del barril mientras escribes (postear), hazlo sin presionar con fuerza para evitar el característico anillo de desgaste circular en la cola de la pluma."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la pasta de dientes para pulir una pluma estilográfica?",
+      "answer": "No es recomendable. Aunque algunas pastas dentífricas contienen sílice abrasiva, su tamaño de grano es irregular y suelen incluir fluoruros, mentol o agentes que pueden dejar residuos en las roscas y generar microarañazos nuevos en resinas blandas."
+    },
+    {
+      "question": "¿Puedo usar Polywatch en el plumín de oro o acero?",
+      "answer": "No hace falta y no es aconsejable en plumines chapados o bicolores, porque desgastaría el baño de rodio u oro. Para devolver el brillo a un plumín basta un paño específico de joyería (tipo Sunshine Cloth) evitando la punta de iridio."
+    },
+    {
+      "question": "¿Se puede reparar una grieta ya abierta en un capuchón de resina?",
+      "answer": "El pegamento de cianoacrilato común (Super Glue) cristaliza en blanco, no resiste la torsión y estropea el plástico. Una grieta estructural requiere soldadura química capilar realizada por un restaurador profesional o la sustitución de la pieza."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene pulir una pluma de uso diario?",
+      "answer": "Solo cuando el desgaste visual te moleste, quizá una vez cada uno o dos años. Cada pulido retira una capa microscópica de material, por lo que no debe hacerse como rutina mensual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

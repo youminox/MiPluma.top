@@ -1,0 +1,327 @@
+{
+  "id": 245,
+  "slug": "plumas-estilograficas-carga-vacio",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Mejores Plumas Estilográficas de Carga por Vacío (Vacuum Filler)",
+  "metaDescription": "Ranking de plumas estilograficas carga por vacio: comparamos Pilot Custom 823 y TWSBI Vac700R en Amazon España y USA/Latam con tabla técnica, criterios.",
+  "primaryKeyword": "plumas estilograficas carga por vacio",
+  "secondaryKeywords": [
+    "pilot custom 823",
+    "twsbi vac700r",
+    "asvine v126",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Selección comercial especializada para plumas estilograficas carga por vacio",
+  "amazonBrandsModels": [
+    "Pilot Custom 823",
+    "TWSBI Vac700R",
+    "Asvine V126",
+    "Asvine V200",
+    "Opus 88"
+  ],
+  "penSpecBadge": {
+    "category": "Estilográficas de gran autonomía (carga por vacío)",
+    "fillingSystem": "Émbolo de vacío con varilla metálica y junta de cierre",
+    "nibOrRefill": "Plumines de oro 14K #15 (Pilot) o acero #6 JoWo/Asvine",
+    "idealPaper": "Papel de 80 a 100 g/m² (Rhodia, Midori MD, Tomoe River)",
+    "compatibilityAlert": "En sesiones de más de una página desenrosca 1–2 vueltas el culote trasero para abrir la válvula; en avión ciérralo del todo para evitar fugas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1349,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor pluma estilográfica de carga por vacío por equilibrio, suavidad y fiabilidad de válvula es la Pilot Custom 823 (oro 14K #15). Quienes prefieren un cuerpo desmontable con plumín intercambiable tienen en la TWSBI Vac700R la opción más práctica, mientras que las Asvine V126 y V200 ofrecen carga por vacío con buen sellado por debajo de 60 €. Como alternativa con válvula de cierre sin varilla de vacío, la Opus 88 Jazz funciona por cuentagotas japonés con igual seguridad en vuelos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de plumas estilográficas de carga por vacío y válvula en Amazon",
+    "headers": [
+      "Modelo",
+      "Sistema",
+      "Capacidad",
+      "Plumín",
+      "Desmontaje"
+    ],
+    "rows": [
+      [
+        "Pilot Custom 823",
+        "Vacío (varilla)",
+        "~2,2 ml",
+        "Oro 14K #15",
+        "Sellado de fábrica"
+      ],
+      [
+        "TWSBI Vac700R",
+        "Vacío (doble cámara)",
+        "~2,3 ml",
+        "Acero #6 JoWo",
+        "Total con llave"
+      ],
+      [
+        "Asvine V126",
+        "Vacío (acrílico)",
+        "~2,0 ml",
+        "Acero #6 Asvine",
+        "Sección roscada"
+      ],
+      [
+        "Asvine V200",
+        "Vacío (titanio)",
+        "~2,1 ml",
+        "Asvine o Bock",
+        "Desmontable"
+      ],
+      [
+        "Opus 88 Jazz",
+        "Cuentagotas + válvula",
+        "~3,5 ml",
+        "Acero #6 JoWo",
+        "Total"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot Custom 823",
+      "badge": "Referencia absoluta",
+      "bestFor": "Escritores intensivos y viajeros que buscan oro 14K con 2,2 ml de autonomía",
+      "category": "Estilográfica de lujo de carga por vacío",
+      "fillingSystem": "Vacuum filler con varilla de acero y válvula en sección",
+      "nibOrTip": "Oro 14K Pilot #15 (F, M o B)",
+      "priceRange": "290–350 €",
+      "keySpecs": [
+        "Resina translúcida (Ámbar, Negro humo o Transparente)",
+        "Capacidad útil cercana a 2,2 ml",
+        "Longitud de 148 mm y 29 g"
+      ],
+      "pros": [
+        "Plumín #15 de oro 14K con flujo húmedo y suavidad excepcional",
+        "Equilibrio excelente sin capuchón o posteada",
+        "Válvula hermética ideal para vuelos frecuentes"
+      ],
+      "cons": [
+        "Limpieza lenta al cambiar de color de tinta",
+        "Desmontar el culote sin experiencia puede fisurar la resina"
+      ],
+      "analysis": "La Pilot Custom 823 une un depósito masivo con uno de los mejores plumines de serie japoneses. Al presionar el émbolo, la junta sella el depósito principal; basta desenroscar un par de milímetros el culote trasero para mantener flujo continuo en sesiones largas.",
+      "queryES": "Pilot Custom 823 pluma estilografica",
+      "queryUS": "Pilot Custom 823 fountain pen"
+    },
+    {
+      "name": "TWSBI Vac700R",
+      "badge": "Mejor mantenimiento",
+      "bestFor": "Quienes desmontan la pluma al completo para cambiar tintas o plumines",
+      "category": "Estilográfica demostradora de carga por vacío",
+      "fillingSystem": "Vacuum filler de doble cámara",
+      "nibOrTip": "Acero #6 JoWo (EF, F, M, B, Stub 1.1)",
+      "priceRange": "75–95 €",
+      "keySpecs": [
+        "Incluye llave metálica y grasa de silicona",
+        "Unidad de plumín desenroscable",
+        "Compatible con tintero TWSBI Vac20A"
+      ],
+      "pros": [
+        "Limpieza rapidísima al retirar la unidad #6",
+        "Variedad de trazos incluido Stub 1.1",
+        "Cuerpo transparente para vigilar la tinta"
+      ],
+      "cons": [
+        "Escalón pronunciado en la sección de agarre",
+        "Pesada si se postea el capuchón (~32 g)"
+      ],
+      "analysis": "La TWSBI Vac700R perfeccionó el sellado de doble cámara respecto a la Vac700 original. Su gran baza es la mantenibilidad: si usas tintas pigmentadas o con partículas, puedes desmontar el plumín y enjuagar el barril en segundos.",
+      "queryES": "TWSBI Vac700R pluma estilografica",
+      "queryUS": "TWSBI Vac700R fountain pen"
+    },
+    {
+      "name": "Asvine V126",
+      "badge": "Mejor compra económica",
+      "bestFor": "Probar el sistema vacuum filler con estética clásica por menos de 40 €",
+      "category": "Estilográfica acrílica de carga por vacío",
+      "fillingSystem": "Carga por vacío con varilla metálica",
+      "nibOrTip": "Acero #6 Asvine (EF, F, M)",
+      "priceRange": "28–38 €",
+      "keySpecs": [
+        "Acrílico esmerilado o translúcido en varios colores",
+        "Peso ligero de 26 g completa",
+        "Sección ergonómica sin escalones agresivos"
+      ],
+      "pros": [
+        "Sellado de vacío muy fiable para su precio",
+        "Plumines #6 bien calibrados de fábrica",
+        "Agarre más cómodo que la Vac700R"
+      ],
+      "cons": [
+        "El acabado esmerilado exige mirar a contraluz",
+        "Rosca de plumín propietaria de Asvine"
+      ],
+      "analysis": "La Asvine V126 ofrece un mecanismo de vacío real capaz de llenar más del 80 % del barril de una pulsación, con cierre de válvula seguro y ergonomía muy lograda.",
+      "queryES": "Asvine V126 pluma estilografica",
+      "queryUS": "Asvine V126 vacuum fountain pen"
+    },
+    {
+      "name": "Asvine V200",
+      "badge": "Construcción en titanio",
+      "bestFor": "Quienes buscan cuerpo en titanio CNC y opción de plumín Bock",
+      "category": "Estilográfica híbrida titanio-acrílico",
+      "fillingSystem": "Vacuum filler desmontable",
+      "nibOrTip": "Acero #6 Asvine o rosca Bock 250",
+      "priceRange": "48–68 €",
+      "keySpecs": [
+        "Sección, clip y culote en titanio mecanizado",
+        "Versión compatible con unidades Bock 250",
+        "Ventana panorámica completa de tinta"
+      ],
+      "pros": [
+        "Gran resistencia mecánica en titanio",
+        "Admite plumines Bock europeos en su versión específica",
+        "Buen equilibrio frontal"
+      ],
+      "cons": [
+        "Sección lisa algo resbaladiza",
+        "Peso superior a 36 g completa"
+      ],
+      "analysis": "La Asvine V200 sustituye los remates plásticos por titanio CNC y permite elegir alojamiento compatible con Bock 250 para personalizar la escritura manteniendo un gran depósito de vacío.",
+      "queryES": "Asvine V200 titanio pluma",
+      "queryUS": "Asvine V200 titanium fountain pen"
+    },
+    {
+      "name": "Opus 88 Jazz",
+      "badge": "Alternativa cuentagotas con válvula",
+      "bestFor": "Máxima capacidad (3,5 ml) y seguridad en avión sin juntas de succión",
+      "category": "Estilográfica cuentagotas con válvula de cierre",
+      "fillingSystem": "Cuentagotas con varilla de bloqueo",
+      "nibOrTip": "Acero #6 JoWo (EF, F, M, B, Stub 1.4)",
+      "priceRange": "105–130 €",
+      "keySpecs": [
+        "Incluye cuentagotas de vidrio",
+        "Capacidad récord de ~3,5 ml",
+        "Válvula trasera antivuelco"
+      ],
+      "pros": [
+        "Llenado al 100 % sin burbujas",
+        "Cero desgaste de juntas por succión",
+        "Cuerpo grueso que aísla del calor de la mano"
+      ],
+      "cons": [
+        "No carga directamente desde tintero",
+        "Capuchón de varias vueltas"
+      ],
+      "analysis": "Aunque es cuentagotas y no de vacío, la Opus 88 Jazz usa la misma varilla con válvula de cierre en sección. Es la alternativa más fiable si buscas seguridad aérea sin mantener juntas de succión.",
+      "queryES": "Opus 88 Jazz pluma estilografica",
+      "queryUS": "Opus 88 Jazz fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-carga-vacio",
+      "heading": "Cómo funciona una pluma de carga por vacío (vacuum filler)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una pluma de émbolo convencional donde el pistón aspira tinta de forma gradual, una carga por vacío usa la diferencia de presión atmosférica para llenar el barril de golpe. El mecanismo emplea una varilla metálica con un disco de goma que recorre un cuerpo cilíndrico ligeramente ensanchado hacia la sección.",
+        "Al tirar del culote hacia atrás y empujarlo con el plumín sumergido en el tintero, se crea un vacío parcial detrás del disco. En el último milímetro del recorrido, el disco alcanza la zona ensanchada del barril, rompe el sello y la presión atmosférica exterior empuja la tinta hacia el interior."
+      ],
+      "bullets": [
+        "Primera pulsación: llena entre el 65 % y el 80 % del depósito en un segundo.",
+        "Segunda pulsación (expulsando aire boca arriba): alcanza cerca del 95 %.",
+        "Válvula integrada: al enroscar el culote, el disco sella el paso hacia el alimentador."
+      ],
+      "callout": {
+        "label": "Regla de uso diario",
+        "text": "Con la válvula cerrada solo dispones de la tinta de la cámara delantera (media página). Para sesiones largas, desenrosca el culote trasero una o dos vueltas antes de escribir."
+      }
+    },
+    {
+      "id": "ventajas-viaje-autonomia",
+      "heading": "Por qué elegir vacío frente a émbolo o convertidor",
+      "level": 2,
+      "paragraphs": [
+        "Un convertidor estándar almacena entre 0,5 y 0,8 ml y un émbolo convencional ronda 1,2 a 1,6 ml; una pluma de carga por vacío supera los 2,0 ml. Para estudiantes, abogados o redactores intensivos, eso reduce las recargas semanales a la mitad.",
+        "La segunda ventaja es decisiva en avión. En cabina presurizada, el aire atrapado en un depósito normal se expande al bajar la presión y empuja tinta fuera del alimentador. Al cerrar la válvula trasera de una vacuum filler, el depósito principal queda aislado y no hay derrames."
+      ]
+    },
+    {
+      "id": "puntos-criticos-compra",
+      "heading": "Qué revisar antes de comprar tu modelo",
+      "level": 2,
+      "paragraphs": [
+        "El punto de mayor desgaste es la junta tórica de la rosca trasera donde desliza la varilla. Si la silicona se seca, la pluma pierde depresión al empujar y carga menos tinta.",
+        "También conviene decidir entre un cuerpo sellado (Pilot Custom 823, donde desmontar con llave puede fisurar la resina) o uno modular pensado para abrirse y lubricarse en casa (TWSBI Vac700R y Asvine V200)."
+      ],
+      "table": {
+        "caption": "Mantenimiento según arquitectura del modelo",
+        "headers": [
+          "Aspecto",
+          "Sellado (Pilot 823)",
+          "Modular (TWSBI / Asvine)"
+        ],
+        "rows": [
+          [
+            "Lubricación",
+            "Rara vez necesaria",
+            "Cada 6–12 meses con silicona"
+          ],
+          [
+            "Cambio de color",
+            "4–6 ciclos de vacío con agua",
+            "Desmontaje y enjuague directo"
+          ],
+          [
+            "Tintas con purpurina",
+            "Desaconsejado",
+            "Viable por acceso total"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-cargar-sin-derrames",
+      "heading": "Técnica para cargar al 95 % sin manchar el tintero",
+      "level": 2,
+      "paragraphs": [
+        "Empujar la varilla demasiado rápido en un tintero estrecho hace burbujear el aire con fuerza y salpica tinta. Mantén el plumín sumergido por encima del orificio de respiración mientras presionas con firmeza controlada.",
+        "Para llenar casi al borde sin tintero de viaje, haz una primera carga normal, apunta el plumín hacia el techo cinco segundos para que baje la tinta, empuja suavemente la varilla rodeando la base con papel absorbente hasta expulsar el aire superior y repite la succión en el tintero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida según presupuesto y uso",
+    "paragraphs": [
+      "Si buscas una pieza definitiva con plumín de oro 14K equilibrado para décadas, la Pilot Custom 823 (F o M) justifica su precio. Evita tintas con partículas para no complicar la limpieza.",
+      "Si prefieres desmontar la pluma, cambiar entre trazos como Stub 1.1 o limpiar rápido, elige la TWSBI Vac700R. Por debajo de 40 €, la Asvine V126 ofrece el mismo sistema con agarre cómodo, y la Asvine V200 suma titanio y compatibilidad Bock."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi pluma de vacío deja de escribir tras media página?",
+      "answer": "Porque el culote trasero está enroscado del todo y la válvula bloquea el depósito principal. Desenróscalo una o dos vueltas mientras escribes."
+    },
+    {
+      "question": "¿Puedo llevar una pluma de carga por vacío en avión?",
+      "answer": "Sí, es el sistema más seguro para volar. Enrosca por completo el culote trasero antes de embarcar para aislar el depósito principal."
+    },
+    {
+      "question": "¿Cuánto dura una carga de 2 ml en uso diario?",
+      "answer": "Con trazo F o M sobre papel de 80–90 g/m², equivale a 3 o 4 cartuchos estándar, suficientes para unas 35–55 páginas A4."
+    },
+    {
+      "question": "¿Es difícil limpiar el depósito al cambiar de tinta?",
+      "answer": "En modelos desmontables como la TWSBI Vac700R basta retirar la unidad de plumín; en la Pilot Custom 823 se limpia repitiendo ciclos de agua por vacío."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "id": 123,
+  "slug": "tintas-resistentes-al-agua-estilografica",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tintas-estilograficas",
+  "title": "Mejores Tintas Resistentes al Agua (Waterproof) para Estilográfica",
+  "metaDescription": "Comparativa de las mejores tintas resistentes al agua para pluma estilográfica: Platinum Carbon Black, Sailor Kiwaguro, Seiboku, De Atramentis Document y SketchINK.",
+  "primaryKeyword": "tintas resistentes al agua pluma estilografica",
+  "secondaryKeywords": [
+    "platinum carbon black",
+    "sailor kiwaguro",
+    "sailor seiboku",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Selección comercial especializada para tintas resistentes al agua pluma estilografica",
+  "amazonBrandsModels": [
+    "Platinum Carbon Black",
+    "Sailor Kiwaguro",
+    "Sailor Seiboku",
+    "De Atramentis Document Ink",
+    "Rohrer & Klingner SketchINK"
+  ],
+  "penSpecBadge": {
+    "category": "Tintas pigmentadas y permanentes para estilográfica",
+    "fillingSystem": "Tintero (60 ml / 50 ml / 45 ml) y cartuchos propietarios en marcas japonesas",
+    "nibOrRefill": "Compatibles con cualquier plumín de estilográfica con limpieza periódica",
+    "idealPaper": "Papel de acuarela, cuadernos de dibujo (120–300 g/m²) y papel de oficina",
+    "compatibilityAlert": "Nunca confundas tinta pigmentada para estilográfica con tinta china o acrílica: estas cinco opciones están formuladas sin goma laca para no obstruir el alimentador, pero exigen no dejar la pluma olvidada meses sin uso."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1603,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores tintas resistentes al agua para pluma estilográfica combinan nanopigmentos estables con un flujo seguro para el alimentador. Platinum Carbon Black es la referencia absoluta en negro intenso para dibujo con acuarela; Sailor Kiwaguro y Sailor Seiboku destacan por su secado rápido y bajo mantenimiento en escritura diaria; De Atramentis Document Ink ofrece la paleta cromática certificada más amplia y mezclable; y Rohrer & Klingner SketchINK resulta la alternativa más económica para bocetos rápidos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las mejores tintas waterproof para estilográfica",
+    "headers": [
+      "Tinta",
+      "Color / Tipo",
+      "Tiempo de secado aprox.",
+      "Resistencia a acuarela",
+      "Mantenimiento requerido"
+    ],
+    "rows": [
+      [
+        "Platinum Carbon Black",
+        "Negro carbón profundo (pigmentada)",
+        "Medio (20–30 s)",
+        "Excelente (cero sangrado tras secar)",
+        "Medio: limpiar cada 4–6 semanas"
+      ],
+      [
+        "Sailor Kiwaguro",
+        "Negro grafito satinado (nanopigmento)",
+        "Rápido (10–15 s)",
+        "Muy buena",
+        "Bajo-medio: muy fluida en plumines finos"
+      ],
+      [
+        "Sailor Seiboku",
+        "Azul-negro con sombreado (nanopigmento)",
+        "Rápido (12–18 s)",
+        "Muy buena",
+        "Bajo-medio: segura en plumas de uso diario"
+      ],
+      [
+        "De Atramentis Document Ink",
+        "Amplia gama certificada ISO (pigmentada)",
+        "Rápido-medio (15–20 s)",
+        "Excelente (mezclable entre sí)",
+        "Medio: evitar que se evapore en el plumín"
+      ],
+      [
+        "Rohrer & Klingner SketchINK",
+        "Gama de tonos mate para boceto (pigmentada)",
+        "Muy rápido (10–15 s)",
+        "Excelente",
+        "Medio-alto: tiende a secar rápido si no se tapa bien"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Platinum Carbon Black",
+      "badge": "Referencia en negro absoluto",
+      "bestFor": "Ilustradores que aplican acuarela encima, urban sketching y archivos permanentes",
+      "category": "Tinta nanopigmentada negra para estilográfica",
+      "fillingSystem": "Tintero de cristal de 60 ml (también disponible en cartuchos Platinum)",
+      "nibOrTip": "Apta para plumines EF, F, M y pinceles recargables",
+      "priceRange": "20–26 €",
+      "keySpecs": [
+        "Pigmento de carbono ultrafino de densidad negra extrema",
+        "Resistencia total al agua, alcohol de rotuladores y luz UV",
+        "Frasco de 60 ml con depósito interior para apurar las últimas cargas"
+      ],
+      "pros": [
+        "Negro profundo y opaco sin tonos grisáceos",
+        "No se corre ni una décima de milímetro al pasar aguadas de acuarela encima",
+        "Lubricación muy suave que hace deslizar plumines finos japoneses"
+      ],
+      "cons": [
+        "Tarda unos segundos más en secar sobre papeles muy satinados",
+        "Puede dejar un ligero brillo satinado según la absorción del papel"
+      ],
+      "analysis": "Platinum Carbon Black es el estándar de oro entre dibujantes y amantes de la tinta permanente. Sus partículas de carbono se anclan entre las fibras del papel y resisten lavados intensos con pincel húmedo apenas medio minuto después de trazar. En plumas con buen cierre hermético (como Platinum Preppy o Century 3776), permanece cargada semanas sin problemas de arranque.",
+      "queryES": "Platinum Carbon Black tinta tintero",
+      "queryUS": "Platinum Carbon Black fountain pen ink"
+    },
+    {
+      "name": "Sailor Kiwaguro",
+      "badge": "Mejor para escritura diaria",
+      "bestFor": "Documentos oficiales, cuadernos diarios y quienes buscan secado rápido en negro",
+      "category": "Tinta nanopigmentada negra ultrafina",
+      "fillingSystem": "Tintero de cristal de 50 ml (también en cartuchos Sailor)",
+      "nibOrTip": "Óptima en plumines EF, F y M",
+      "priceRange": "22–28 €",
+      "keySpecs": [
+        "Formulación de nanopigmentos desarrollada por Sailor para evitar atascos",
+        "Secado veloz ideal para evitar manchas en escritura continua",
+        "Comportamiento controlado incluso en papel de oficina corriente"
+      ],
+      "pros": [
+        "Seca notablemente más rápido que Carbon Black",
+        "Muy fácil de limpiar de la pluma cuando se enjuaga con agua templada",
+        "No ramifica ni traspasa fácilmente en papel estándar"
+      ],
+      "cons": [
+        "Bajo luz directa muestra un reflejo grisáceo/grafito ligeramente menos mate",
+        "Precio por mililitro algo superior a opciones europeas"
+      ],
+      "analysis": "Si quieres una tinta resistente al agua para escribir notas, firmar contratos o usar subrayadores sin esperar medio minuto a que seque, Sailor Kiwaguro es la elección más equilibrada. Su comportamiento en el alimentador recuerda al de una tinta de tinte tradicional, minimizando el riesgo de obstrucciones.",
+      "queryES": "Sailor Kiwaguro tinta negra",
+      "queryUS": "Sailor Kiwaguro nano black ink"
+    },
+    {
+      "name": "Sailor Seiboku",
+      "badge": "Mejor azul-negro permanente",
+      "bestFor": "Escritura ejecutiva y diaria con sombreado elegante y resistencia al agua",
+      "category": "Tinta nanopigmentada azul-negro",
+      "fillingSystem": "Tintero de cristal de 50 ml",
+      "nibOrTip": "Ideal en plumines F, M y B para lucir el sombreado",
+      "priceRange": "22–28 €",
+      "keySpecs": [
+        "Tono azul petróleo oscuro con variación tonal (shading) poco común en pigmentadas",
+        "Resistencia al agua, luz y borrado químico",
+        "Flujo generoso y lubricado sin tendencia a secarse en la punta"
+      ],
+      "pros": [
+        "Combina personalidad cromática (azul-negro con matices) y permanencia real",
+        "Comportamiento ejemplar en papeles difíciles",
+        "Tan fácil de mantener como la Kiwaguro"
+      ],
+      "cons": [
+        "No es un azul vivo tradicional sino un azul-negro sobrio",
+        "Si pasas acuarela muy húmeda antes de que seque del todo, puede soltar un mínimo halo azulado"
+      ],
+      "analysis": "Muchas tintas permanentes resultan planas y aburridas sobre el papel. Sailor Seiboku rompe esa regla ofreciendo un azul-negro complejo que muestra matices más claros y oscuros en cada trazo mientras mantiene la resistencia al agua propia de la serie nanopigmentada de Sailor.",
+      "queryES": "Sailor Seiboku tinta azul",
+      "queryUS": "Sailor Seiboku nano ink"
+    },
+    {
+      "name": "De Atramentis Document Ink",
+      "badge": "Paleta más amplia y mezclable",
+      "bestFor": "Ilustradores y profesionales que necesitan colores certificados (azul, sepia, verde, rojo) mezclables",
+      "category": "Tinta pigmentada de archivo certificada ISO 12757-2",
+      "fillingSystem": "Tintero de 45 ml",
+      "nibOrTip": "Recomendada en EF, F y M (flujo húmedo)",
+      "priceRange": "17–23 €",
+      "keySpecs": [
+        "Certificación de archivo resistente al agua, luz y disolventes",
+        "Todos los colores de la línea Document son mezclables entre sí sin precipitar",
+        "Fabricación artesanal alemana en una docena de tonos"
+      ],
+      "pros": [
+        "Permite crear tus propios tonos grises, sepias o turquesas permanentes",
+        "Excelente comportamiento bajo aguadas de acuarela",
+        "Disponibilidad en colores distintos al negro o azul clásico"
+      ],
+      "cons": [
+        "Flujo algo húmedo: ensancha ligeramente el trazo en papeles porosos",
+        "El tintero de 45 ml tiene boca estrecha para plumines muy grandes"
+      ],
+      "analysis": "De Atramentis Document Ink cubre el hueco que dejan las marcas japonesas cuando buscas tonos como marrón, turquesa o gris frío resistentes al agua. Su gran ventaja técnica es que puedes mezclar frascos de la serie Document entre sí para ajustar el matiz sin riesgo de reacciones químicas.",
+      "queryES": "De Atramentis Document Ink tinta",
+      "queryUS": "De Atramentis Document Ink"
+    },
+    {
+      "name": "Rohrer & Klingner SketchINK",
+      "badge": "Mejor relación precio-ml",
+      "bestFor": "Cuadernos de viaje, bocetos rápidos con acuarela y tonos mate naturales",
+      "category": "Tinta pigmentada mate para dibujo y escritura",
+      "fillingSystem": "Tintero de 50 ml",
+      "nibOrTip": "Plumines EF y F (ideal en estilográficas económicas de batalla)",
+      "priceRange": "11–15 €",
+      "keySpecs": [
+        "Secado ultrarrápido y acabado completamente mate sobre el papel",
+        "Colores con nombres de persona (Lotte negro, Marlene azul, Carmen rojo, Emma verde)",
+        "Excelente precio por mililitro dentro de las tintas pigmentadas"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que las nanopigmentadas japonesas",
+        "Seca en segundos permitiendo aplicar acuarela casi de inmediato",
+        "Acabado mate muy natural en cuadernos de dibujo"
+      ],
+      "cons": [
+        "Tiende a secarse antes en el plumín si la pluma no cierra herméticamente",
+        "Requiere limpieza algo más concienzuda con limpiador de plumas si se deja parada"
+      ],
+      "analysis": "Rohrer & Klingner SketchINK es la puerta de entrada más rentable al dibujo waterproof con estilográfica. Su tono Lotte (negro) y Frieda (gris azulado) ofrecen un acabado mate sin brillos que gusta mucho en cuadernos de viaje, aunque conviene usarla en estilográficas fáciles de desmontar y limpiar como una TWSBI Eco o Lamy Safari.",
+      "queryES": "Rohrer Klingner SketchINK tinta",
+      "queryUS": "Rohrer Klingner SketchINK fountain pen ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pigmentadas-vs-tinte-vs-ferrogalicas",
+      "level": 2,
+      "heading": "Diferencias entre tintas de tinte, ferrogálicas y nanopigmentadas",
+      "paragraphs": [
+        "La mayoría de tintas estándar llevan colorantes disueltos en agua: se limpian fácil, pero se disuelven al primer contacto con lluvia o pincel húmedo.",
+        "Para lograr resistencia real al agua existen dos familias seguras en estilográfica: las tintas pigmentadas modernas (partículas microscópicas insolubles) y las ferrogálicas suaves (que oxidan sobre el papel, aunque pueden soltar un ligero halo superficial al mojarse). Para acuarela y archivo permanente, las pigmentadas de esta selección son superiores."
+      ],
+      "callout": {
+        "label": "Advertencia crítica",
+        "text": "Nunca cargues tinta china, tinta caligráfica con goma laca ni tinta acrílica en una pluma estilográfica: solidifican en los microcanales del alimentador y arruinan la pluma."
+      }
+    },
+    {
+      "id": "como-elegir-segun-tu-uso",
+      "level": 2,
+      "heading": "Cómo elegir entre dibujo con acuarela, bullet journal y documentos",
+      "paragraphs": [
+        "Si tu objetivo principal es entintar bocetos y aplicar acuarela o rotuladores acuarelables encima, prioriza la resistencia absoluta al lavado y el acabado: Platinum Carbon Black y Rohrer & Klingner SketchINK lideran este apartado porque no sueltan ni un rastro de gris al pasar el pincel húmedo.",
+        "En cambio, si buscas una tinta permanente para el trabajo diario, firmar documentos legales o pasar subrayadores en un Bullet Journal sin manchar la mano, Sailor Kiwaguro y Seiboku ofrecen un secado más ágil y un tacto más dócil en el uso cotidiano."
+      ]
+    },
+    {
+      "id": "mantenimiento-sin-atascos",
+      "level": 2,
+      "heading": "Reglas de mantenimiento para usar tintas pigmentadas sin atascos",
+      "paragraphs": [
+        "Las nanopigmentadas actuales son seguras si aplicas tres hábitos simples: úsalas en plumas con capuchón hermético, agita suave el tintero cerrado antes de cargar y enjuaga la pluma con agua tibia cada cuatro o seis semanas antes de cambiar de tinta."
+      ],
+      "bullets": [
+        "Evita cargar tintas pigmentadas en estilográficas vintage con saco de látex o alimentadores difíciles de limpiar.",
+        "No dejes la pluma destapada sobre la mesa más de un par de minutos mientras haces pausas.",
+        "Si una SketchINK se reseca en la boquilla, un remojo de 30 minutos en agua con una gota de limpiador específico la deja limpia."
+      ]
+    },
+    {
+      "id": "papel-y-secado-en-practica",
+      "level": 2,
+      "heading": "El papel también decide el tiempo de secado y la nitidez",
+      "paragraphs": [
+        "Incluso la mejor tinta waterproof puede emborronarse si aplicas acuarela antes de que las partículas se asienten en la celulosa. En papeles muy satinados e impermeables (como Tomoe River o Clairefontaine Triomphe), espera al menos 30 a 45 segundos antes de pasar el pincel.",
+        "En papel de acuarela prensado en frío o cuadernos de grano fino (180–300 g/m²), la absorción es casi inmediata y podrás trabajar las aguadas en cuestión de 15 segundos sin perder definición en la línea."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué tinta waterproof comprar según tu presupuesto y pluma",
+    "paragraphs": [
+      "Antes de comprar un tintero completo, valora con qué frecuencia vas a usar la tinta. Si dibujas varias veces por semana o necesitas un negro infalible compatible con acuarela, Platinum Carbon Black (60 ml) ofrece el mejor rendimiento por gota y está disponible también en cajas de cartuchos para probarla sin compromiso.",
+      "Si prefieres una tinta todo terreno para escribir en la oficina sin preocuparte por lavados frecuentes de la pluma, elige Sailor Kiwaguro (negro) o Sailor Seiboku (azul-negro). Para explorar colores distintos al negro o trabajar con presupuesto ajustado, Rohrer & Klingner SketchINK y De Atramentis Document Ink te permiten ampliar la paleta manteniendo resistencia permanente al agua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las tintas pigmentadas obstruyen las plumas estilográficas?",
+      "answer": "No si están formuladas específicamente para estilográfica (como Platinum Carbon Black, Sailor Kiwaguro o SketchINK) y usas la pluma con regularidad. Solo dan problemas si dejas que la tinta se evapore por completo dentro del alimentador durante meses."
+    },
+    {
+      "question": "¿Puedo usar Platinum Carbon Black en una pluma cara con plumín de oro?",
+      "answer": "Sí, es químicamente segura para plumines de oro, acero y ebonita, siempre que el capuchón cierre bien y realices un enjuague periódico con agua cada pocas semanas."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar antes de pintar con acuarela encima?",
+      "answer": "En papel de acuarela poroso suelen bastar 15–20 segundos; en papel liso o satinado conviene esperar entre 30 y 60 segundos para garantizar que el pigmento quede fijado."
+    },
+    {
+      "question": "¿Se pueden mezclar tintas waterproof de distintas marcas?",
+      "answer": "No es recomendable mezclar marcas distintas porque pueden reaccionar sus aglutinantes y formar grumos. La única gama pensada para mezclarse entre sí con seguridad es De Atramentis Document Ink dentro de su propia serie."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

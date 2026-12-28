@@ -1,0 +1,209 @@
+{
+  "id": 158,
+  "slug": "como-cambiar-plumin-lamy-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Cómo Cambiar el Plumín de una Lamy (Z50/Z52/Z55) Paso a Paso sin Dañarlo",
+  "metaDescription": "Guía práctica sobre como cambiar plumin lamy safari y otros modelos (Z50, Z52, Z55): método de cinta adhesiva, tabla de compatibilidad y errores a evitar.",
+  "primaryKeyword": "como cambiar plumin lamy safari",
+  "secondaryKeywords": [
+    "como cambiar plumin",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como cambiar plumin lamy safari",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento y personalización de plumines Lamy",
+    "fillingSystem": "No requiere desmontar el alimentador ni vaciar el cartucho si se hace limpio",
+    "nibOrRefill": "Sistema modular sobre raíles: compatible con series Z50, Z52, Z55, Z56 y Z57",
+    "idealPaper": "Cualquier papel según el nuevo trazo elegido (EF, F, M, B o caligráfico 1.1–1.9 mm)",
+    "compatibilityAlert": "La Lamy 2000 utiliza un plumín encapuchado propio y no acepta plumines Z50/Z55; la Lamy Aion monta de serie el Z53, más corto y redondeado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar el plumín de una Lamy Safari, AL-Star, Vista o Studio sin dañar el alimentador, pega un trozo de cinta adhesiva transparente sobre la cara superior del plumín y tira recto en línea con el eje del cuerpo hasta que se deslice fuera de los raíles. Después, alinea el nuevo plumín (Z50, Z52 o Z55) sobre las guías laterales del alimentador y empújalo suavemente por los hombros hasta que haga tope.",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad de plumines intercambiables Lamy",
+    "headers": [
+      "Referencia",
+      "Material y acabado",
+      "Trazos habituales",
+      "Modelos compatibles",
+      "Observaciones"
+    ],
+    "rows": [
+      [
+        "Lamy Z50",
+        "Acero inoxidable cromado o negro",
+        "EF, F, M, B, LH, 1.1, 1.5, 1.9 mm",
+        "Safari, AL-Star, Vista, Studio, Scala, Nexx, Joy, CP1",
+        "El recambio estándar más económico"
+      ],
+      [
+        "Lamy Z52",
+        "Acero inoxidable PVD negro",
+        "EF, F, M, B",
+        "Mismos modelos que Z50 (diseñado para Lx)",
+        "Acabado oscuro con grabado láser"
+      ],
+      [
+        "Lamy Z53",
+        "Acero inoxidable satinado",
+        "EF, F, M, B",
+        "Lamy Aion (compatible con rail Z50)",
+        "Perfil ligeramente más corto y redondeado"
+      ],
+      [
+        "Lamy Z55 / Z56 / Z57",
+        "Oro de 14 quilates (bicolor, rodiado o negro)",
+        "EF, F, M, B, OM, OB",
+        "Safari, AL-Star, Studio, Dialog, Imporium",
+        "Mejora directa en elasticidad y suavidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plumín de recambio Lamy Z50",
+      "badge": "Recambio estándar oficial",
+      "bestFor": "Probar nuevos grosores de trazo (de EF a caligráfico 1.5 mm) en tu Safari o AL-Star",
+      "category": "Plumín intercambiable de acero inoxidable",
+      "fillingSystem": "Montaje por deslizamiento sobre alimentador Lamy",
+      "nibOrTip": "Acero inoxidable pulido o negro (EF, F, M, B, LH, Stub)",
+      "priceRange": "8–13 €",
+      "keySpecs": [
+        "Encaje exacto en los raíles del alimentador ABS Lamy",
+        "Disponible en versión zurdos (LH) y caligráficos sin iridio",
+        "Cambio en menos de un minuto sin herramientas especiales"
+      ],
+      "pros": [
+        "Precio muy bajo para experimentar con trazos distintos",
+        "Compatible con casi todo el catálogo Lamy moderno",
+        "Permite sustituir un plumín doblado sin tirar la pluma"
+      ],
+      "cons": [
+        "Ligera variabilidad de grosor de fábrica entre unidades EF y F",
+        "Tacto firme con poca flexibilidad"
+      ],
+      "analysis": "El Lamy Z50 explica por qué tantos usuarios conservan su primera Safari durante años. En lugar de comprar otra pluma para cambiar de grosor o usar un caligráfico de 1,1 mm, basta con deslizar un Z50 suelto sobre el mismo alimentador.",
+      "queryES": "plumin recambio lamy z50",
+      "queryUS": "Lamy Z50 replacement nib"
+    },
+    {
+      "name": "Plumín de oro Lamy Z55 14K",
+      "badge": "Mejora de gama alta",
+      "bestFor": "Dar un salto notable de suavidad y respuesta a una Lamy Studio, Scala o Safari",
+      "category": "Plumín intercambiable de oro 14 quilates",
+      "fillingSystem": "Montaje estándar por raíles Lamy",
+      "nibOrTip": "Oro 14K bicolor rodiado (EF, F, M, B)",
+      "priceRange": "95–130 €",
+      "keySpecs": [
+        "Aleación de oro de 14 quilates con acabado bicolor",
+        "Mayor elasticidad y flujo ligeramente más generoso que el Z50",
+        "Misma huella de montaje que los plumines de acero Z50"
+      ],
+      "pros": [
+        "Deslizamiento sensiblemente más dulce y menos rígido",
+        "Transforma una Studio o AL-Star en una pieza de escritura superior",
+        "Mantiene intacta la facilidad de sustitución"
+      ],
+      "cons": [
+        "Cuesta varias veces más que una Lamy Safari completa",
+        "Requiere cuidado adicional al manipularlo para no marcar el oro"
+      ],
+      "analysis": "El Lamy Z55 aprovecha el mismo raíl que equipa una Safari para montar oro de 14 quilates. Su iridio pulido y la ligera amortiguación del oro aportan una sensación mucho más fluida en sesiones largas.",
+      "queryES": "plumin oro lamy z55 14k",
+      "queryUS": "Lamy Z55 14k gold nib"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-de-plumines-lamy-z50-z52-z53-y-z55",
+      "heading": "Compatibilidad de plumines Lamy: Z50, Z52, Z53 y Z55",
+      "level": 2,
+      "paragraphs": [
+        "Lamy diseñó casi toda su gama moderna alrededor de un mismo alimentador de plástico ABS con dos pestañas laterales. Eso significa que un plumín Z50 de acero, un Z52 negro PVD o un Z55 de oro de 14 quilates encajan indistintamente en una Safari, AL-Star, Vista, Studio, Scala, CP1, Nexx, Joy, Dialog 3 o Imporium.",
+        "La gran excepción es la Lamy 2000: al emplear un plumín encapuchado integrado en el diseño de 1966, no comparte nada con el sistema Z50. Por su parte, el plumín Z53 de la Lamy Aion sí comparte la anchura de raíl, aunque su geometría más corta cambia ligeramente la estética si se monta en otras plumas."
+      ]
+    },
+    {
+      "id": "metodo-de-la-cinta-adhesiva-paso-a-paso",
+      "heading": "Método de la cinta adhesiva paso a paso sin tocar el alimentador",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas tirar del plumín con los dedos desnudos, es fácil que resbale por la tinta o que acabes presionando las delicadas aletas inferiores del alimentador. El método de la cinta adhesiva (celo transparente o cinta de carrocero) evita cualquier esfuerzo lateral y reparte la tracción de forma uniforme.",
+        "Antes de empezar, coloca un pañuelo de papel sobre la mesa y comprueba que la pluma esté limpia o, si está cargada, mantenla con el plumín mirando ligeramente hacia arriba para no mancharte."
+      ],
+      "bullets": [
+        "Corta un trozo de cinta adhesiva de unos 6 o 7 centímetros.",
+        "Pégala firmemente sobre la cara superior del plumín (dejando libre el alimentador de abajo) y deja un extremo doblado como lengüeta.",
+        "Sujeta la sección de agarre con una mano y tira de la cinta en línea recta hacia delante, siguiendo exactamente el eje de la pluma.",
+        "El plumín saldrá deslizándose limpio de los raíles en un segundo; despega la cinta y limpia cualquier resto de adhesivo con un paño."
+      ],
+      "callout": {
+        "label": "Alternativa sin cinta",
+        "text": "También puedes usar una goma de agarre de caucho o un paño de microfibra sujetando únicamente los bordes metálicos traseros del plumín, nunca la punta ni el alimentador."
+      }
+    },
+    {
+      "id": "instalacion-alineacion-y-primera-carga-del-nuevo-plumin",
+      "heading": "Instalación, alineación y comprobación del nuevo plumín",
+      "level": 2,
+      "paragraphs": [
+        "Con el alimentador al aire, aprovecha para retirar con agua o papel húmedo la tinta acumulada en la parte superior del canal. Toma el nuevo plumín por sus hombros laterales y presenta sus pestañas dobladas sobre las guías del alimentador.",
+        "Deslízalo hacia atrás en línea recta hasta que el borde trasero toque el tope de la sección y notes un asentamiento firme. No hace falta forzar: una vez en su sitio, comprueba a contraluz que la rendija central del plumín quede alineada con el canal superior del alimentador antes de escribir."
+      ]
+    },
+    {
+      "id": "errores-que-doblan-el-alimentador-y-como-evitarlos",
+      "heading": "Errores que doblan el alimentador y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cambio es muy sencillo, casi todas las averías ocurren por usar herramientas metálicas o por intentar sacar un plumín bloqueado por tinta seca. Si el plumín lleva meses atascado con tinta pigmentada o ferrogálica, nunca tires a la fuerza.",
+        "En ese caso, sumerge la boquilla en agua tibia durante una hora para ablandar los residuos antes de aplicar la cinta adhesiva. Así el plumín saldrá suave sin arrancar las guías del plástico."
+      ],
+      "bullets": [
+        "Prohibido usar alicates metálicos directamente sobre el acero o el oro: rayan el metal y desalinean los gavilanes.",
+        "No hagas palanca hacia arriba ni hacia los lados: el movimiento debe ser 100 % axial.",
+        "No tires del alimentador completo salvo que necesites una limpieza profunda, ya que cuesta más volver a encajarlo en su muesca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede cambiar el plumín de una Lamy Safari con la pluma cargada de tinta?",
+      "answer": "Sí, es posible hacerlo con el cartucho o convertidor puesto si mantienes la boquilla inclinada hacia arriba y apoyas un pañuelo debajo, aunque resulta más limpio hacerlo al cambiar de cartucho."
+    },
+    {
+      "question": "¿Sirven los plumines Lamy Z50 en una Lamy 2000?",
+      "answer": "No. La Lamy 2000 tiene un diseño encapuchado específico con su propio plumín de oro 14K y no es compatible con las series Z50, Z52, Z53 ni Z55."
+    },
+    {
+      "question": "¿Qué hago si el plumín nuevo no escribe nada más instalarlo?",
+      "answer": "Suele deberse a una bolsa de aire o a restos de aceite de fábrica. Enjuaga el plumín nuevo con agua y una gota mínima de lavavajillas antes de montarlo, y si usas convertidor, gira un poco el émbolo hasta humedecer el alimentador."
+    },
+    {
+      "question": "¿Cada cuántas veces se puede cambiar el plumín sin que coja holgura?",
+      "answer": "Las pestañas del acero y los raíles del alimentador ABS soportan decenas de cambios sin perder sujeción, siempre que no se fuercen lateralmente al extraerlos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

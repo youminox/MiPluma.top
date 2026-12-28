@@ -1,0 +1,363 @@
+{
+  "id": 20,
+  "slug": "mejores-tintas-pluma-estilografica",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "tintas-estilograficas",
+  "title": "Mejores Tintas para Pluma Estilográfica: Ranking Tinteros",
+  "metaDescription": "Ranking de mejores tintas para pluma estilografica: comparamos Pilot Iroshizuku y Diamine en Amazon España y USA/Latam con tabla técnica, criterios de.",
+  "primaryKeyword": "mejores tintas para pluma estilografica",
+  "secondaryKeywords": [
+    "pilot iroshizuku",
+    "diamine",
+    "waterman serenity blue",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Ranking pilar de los mejores productos de mejores tintas para pluma estilografica",
+  "amazonBrandsModels": [
+    "Pilot Iroshizuku",
+    "Diamine",
+    "Waterman Serenity Blue",
+    "Pelikan 4001",
+    "J. Herbin",
+    "Platinum Carbon Black"
+  ],
+  "penSpecBadge": {
+    "category": "Tintas en tintero para estilográfica (colorante y pigmentada)",
+    "fillingSystem": "Compatible con convertidores, émbolos y sistemas de vacío",
+    "nibOrRefill": "Apta para plumines EF, F, M, B, Stub y flexibles",
+    "idealPaper": "80–100 g/m² (Pelikan 4001 para papel fino; Iroshizuku para papel satinado)",
+    "compatibilityAlert": "Nunca uses tinta china, acrílica ni de caligrafía con goma laca en estilográficas; obstruyen el alimentador de forma irreversible."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 2008,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-tintas-pluma-estilografica.webp",
+  "imageAlt": "Colección de cuatro tinteros de cristal facetado con tintas azul cobalto, rojo sangre de buey, verde bosque y ámbar sepia iluminados por luz natural",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Si buscas la tinta más fluida, lubricada y visualmente atractiva, la gama Pilot Iroshizuku lidera el segmento premium, mientras que Diamine ofrece la mayor variedad cromática al mejor precio por mililitro. Para uso diario sin complicaciones en cualquier papel de oficina, Pelikan 4001 controla el sangrado mejor que ninguna, Waterman Serenity Blue es la referencia más segura para plumas clásicas y Platinum Carbon Black es la mejor opción impermeable.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las 6 mejores tintas en tintero para estilográfica",
+    "headers": [
+      "Tinta / Gama",
+      "Base",
+      "Flujo",
+      "Resistencia al agua",
+      "Formato habitual"
+    ],
+    "rows": [
+      [
+        "Pilot Iroshizuku",
+        "Colorante (dye)",
+        "Muy húmedo y lubricado",
+        "Baja",
+        "Tintero cristal 50 ml / 15 ml"
+      ],
+      [
+        "Diamine (gama estándar)",
+        "Colorante (dye)",
+        "Medio-húmedo",
+        "Baja (salvo series especiales)",
+        "Frasco 30 ml / cristal 80 ml"
+      ],
+      [
+        "Waterman Serenity Blue",
+        "Colorante (dye)",
+        "Equilibrado y muy limpio",
+        "Baja",
+        "Tintero cristal 50 ml"
+      ],
+      [
+        "Pelikan 4001",
+        "Colorante (dye)",
+        "Seco / controlado",
+        "Baja (Azul Real borrable)",
+        "Tintero cristal 30 ml / 62,5 ml"
+      ],
+      [
+        "J. Herbin (La Perle des Encres)",
+        "Colorante (dye)",
+        "Medio, pH neutro",
+        "Baja",
+        "Tintero cristal 30 ml"
+      ],
+      [
+        "Platinum Carbon Black",
+        "Nanopigmentada",
+        "Húmedo",
+        "Total (impermeable y archivo)",
+        "Tintero cristal 60 ml"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot Iroshizuku",
+      "badge": "Mejor tinta premium",
+      "bestFor": "Plumines finos o secos y cuadernos de calidad",
+      "category": "Tinta colorante japonesa de alta gama",
+      "fillingSystem": "Tintero de cristal pesado con muesca interior de apurado",
+      "nibOrTip": "Ideal para puntos EF, F y M que necesiten suavidad extra",
+      "priceRange": "22–32 € (50 ml)",
+      "keySpecs": [
+        "Formulación muy fluida que reduce la fricción del plumín sobre el papel",
+        "Colores icónicos como Kon-Peki, Shin-Kai, Yama-Budo y Take-Sumi",
+        "Frasco de cristal grueso de 50 ml con cavidad cónica en la base",
+        "Limpieza rápida en agua pese a su alta saturación cromática"
+      ],
+      "pros": [
+        "Sensación de deslizamiento incomparable incluso en plumines rígidos",
+        "El diseño del tintero facilita cargar hasta las últimas gotas",
+        "Sombreado elegante y colores muy vivos sin obstrucciones"
+      ],
+      "cons": [
+        "Precio por mililitro elevado frente a marcas europeas",
+        "En papel poroso de oficina puede ramificar con plumines gruesos"
+      ],
+      "analysis": "La serie Iroshizuku de Pilot es el estándar de oro cuando quieres transformar un plumín que rasca ligeramente en una experiencia suave. Su flujo húmedo y lubricado compensa plumines EF japoneses o modelos algo secos de fábrica. Tonos como Kon-Peki (azul cerúleo) o Yama-Budo (granate vibrante) muestran un sombreado espectacular en papeles satinados, y el tintero facetado es uno de los más funcionales del mercado.",
+      "queryES": "Pilot Iroshizuku tinta 50ml",
+      "queryUS": "Pilot Iroshizuku fountain pen ink 50ml"
+    },
+    {
+      "name": "Diamine",
+      "badge": "Mejor variedad y precio",
+      "bestFor": "Probar decenas de colores sin gastar mucho",
+      "category": "Tinta colorante británica",
+      "fillingSystem": "Frasco plástico de 30 ml o cristal de 80 ml",
+      "nibOrTip": "Apta para todo tipo de plumines",
+      "priceRange": "5–14 €",
+      "keySpecs": [
+        "Catálogo superior a cien colores (Oxblood, Writer's Blood, Sherwood Green)",
+        "Excelente relación cantidad-precio en el formato de 30 ml",
+        "Comportamiento fiable y fácil de enjuagar en casi toda la gama estándar",
+        "Disponibilidad frecuente en packs de varios colores"
+      ],
+      "pros": [
+        "Coste imbatible por mililitro en Amazon",
+        "Tonos únicos como Oxblood y Ancient Copper imposibles de clonar",
+        "Flujo equilibrado que funciona bien en la mayoría de plumas"
+      ],
+      "cons": [
+        "La boca del bote plástico de 30 ml es estrecha para plumas muy gruesas",
+        "Algunas tintas con brillo metálico (Shimmer) requieren limpieza frecuente"
+      ],
+      "analysis": "Fabricada en Liverpool desde 1864, Diamine permite construir una colección cromática completa sin arruinarse. Su formato de 30 ml es perfecto para no acumular litros de tinta que tardarás años en gastar. Si buscas un rojo oscuro elegante para corregir o escribir diarios, Diamine Oxblood es una compra obligada; si prefieres un azul-negro clásico, Twilight o Registrar's (ferrogálica) cubren cualquier necesidad.",
+      "queryES": "Diamine tinta pluma estilografica 30ml",
+      "queryUS": "Diamine fountain pen ink 30ml"
+    },
+    {
+      "name": "Waterman Serenity Blue",
+      "badge": "La más segura",
+      "bestFor": "Plumas vintage, pruebas técnicas y uso diario fiable",
+      "category": "Tinta colorante clásica",
+      "fillingSystem": "Tintero de cristal de 50 ml inclinable en las esquinas",
+      "nibOrTip": "Compatible con cualquier alimentador, incluido ebonita antigua",
+      "priceRange": "9–13 € (50 ml)",
+      "keySpecs": [
+        "Fórmula de pH neutro reconocida por restauradores de todo el mundo",
+        "Azul intenso clásico con ligero matiz violáceo en papeles satinados",
+        "Tintero facetado diseñado para apoyarse de lado cuando queda poca tinta",
+        "Limpieza instantánea sin teñir convertidores transparentes"
+      ],
+      "pros": [
+        "Cero problemas de obstrucción, sedimentos o manchas permanentes",
+        "Precio muy económico para 50 ml de cristal",
+        "Referencia absoluta para comprobar si una pluma nueva escribe bien"
+      ],
+      "cons": [
+        "Nula resistencia al agua si se moja el cuaderno",
+        "Color tradicional poco llamativo para quienes buscan tonos exóticos"
+      ],
+      "analysis": "Waterman Serenity Blue (antes conocida como Florida Blue) es la tinta de diagnóstico que utilizan prácticamente todos los técnicos y ajustadores de plumines. Si compras una estilográfica nueva y notas cortes de flujo, cargarla con Serenity Blue te permite saber al instante si el problema es de la pluma o de la tinta anterior. Además, su tintero biselado permite inclinar el frasco para aprovechar hasta la última gota.",
+      "queryES": "Waterman Serenity Blue tinta 50ml",
+      "queryUS": "Waterman Serenity Blue fountain pen ink"
+    },
+    {
+      "name": "Pelikan 4001",
+      "badge": "Mejor para papel normal",
+      "bestFor": "Apuntes universitarios, oficina y plumas muy húmedas",
+      "category": "Tinta colorante alemana de flujo seco",
+      "fillingSystem": "Tintero de cristal de 30 ml o 62,5 ml",
+      "nibOrTip": "Ideal para domar plumines M y B muy generosos",
+      "priceRange": "6–10 € (30 ml)",
+      "keySpecs": [
+        "Formulación intencionadamente seca para reducir el sangrado en papel fino",
+        "Secado rápido muy apreciado por escritores zurdos",
+        "Azul Real (Royal Blue) lavable de tejidos escolares",
+        "Disponibilidad universal y precio muy bajo"
+      ],
+      "pros": [
+        "Evita que la tinta traspase folios económicos de 70–80 g/m²",
+        "Seca rápido y minimiza borrones con la mano",
+        "Mantiene el trazo fino incluso en plumas europeas anchas"
+      ],
+      "cons": [
+        "Puede sentirse algo seca o áspera en plumines EF muy rígidos",
+        "El Azul Real pierde intensidad con los años frente a la luz directa"
+      ],
+      "analysis": "Cuando una estilográfica alemana o un punto grueso suelta demasiada tinta sobre papel corriente de impresora, cambiar el plumín no es la única solución: basta con pasar a Pelikan 4001. Su menor tensión superficial contiene el trazo dentro de los bordes de la letra, evita el efecto pluma y seca en pocos segundos. Es la tinta más práctica para estudiantes que toman apuntes a gran velocidad.",
+      "queryES": "Pelikan 4001 tinta tintero",
+      "queryUS": "Pelikan 4001 fountain pen ink"
+    },
+    {
+      "name": "J. Herbin",
+      "badge": "Tonos clásicos suaves",
+      "bestFor": "Correspondencia, diarios y papeles crema",
+      "category": "Tinta colorante francesa tradicional",
+      "fillingSystem": "Tintero de cristal de 30 ml con reposaplumas integrado",
+      "nibOrTip": "Apta para plumines medios y finos",
+      "priceRange": "10–14 € (30 ml)",
+      "keySpecs": [
+        "Tintes naturales de pH equilibrado y fórmula no tóxica",
+        "Colores muy apreciados como Lie de Thé, Perle Noire y Poussière de Lune",
+        "Frasco de vidrio con acanaladura frontal para apoyar la pluma",
+        "Acabado mate y sobrio sobre el papel"
+      ],
+      "pros": [
+        "Paleta elegante y discreta muy agradable para leer páginas enteras",
+        "Limpieza muy sencilla y comportamiento noble en plumas antiguas",
+        "Perle Noire es uno de los negros más intensos y fiables"
+      ],
+      "cons": [
+        "El tintero de 30 ml tiene poca profundidad para plumas de émbolo grande",
+        "Varios colores claros resultan poco saturados en puntos EF"
+      ],
+      "analysis": "La casa francesa J. Herbin aporta matices difíciles de encontrar en otras marcas, con tonos apagados y orgánicos que cansan menos la vista tras horas de lectura. Su Perle Noire es un negro profundo de referencia diaria, mientras que Lie de Thé ofrece un marrón té con un sombreado precioso. Ten en cuenta únicamente que la poca altura de su frasco de 30 ml obliga a usar jeringuilla o tintero auxiliar cuando baja de la mitad.",
+      "queryES": "J Herbin tinta 30ml pluma",
+      "queryUS": "J Herbin fountain pen ink 30ml"
+    },
+    {
+      "name": "Platinum Carbon Black",
+      "badge": "Mejor tinta impermeable",
+      "bestFor": "Dibujo con acuarela, documentos legales y cheques",
+      "category": "Tinta nanopigmentada permanente",
+      "fillingSystem": "Tintero de cristal de 60 ml con reservorio de plástico interno",
+      "nibOrTip": "Apta para estilográficas de uso frecuente con buen sellado",
+      "priceRange": "20–26 € (60 ml)",
+      "keySpecs": [
+        "Partículas ultrafinas de pigmento de carbono resistentes al agua y UV",
+        "Negro mate absoluto que no se emborrona al pasar acuarela o rotulador",
+        "Incluye cono interior de plástico para facilitar el llenado hasta el final",
+        "Apta para archivo documental permanente"
+      ],
+      "pros": [
+        "Impermeabilidad total una vez seca sobre el papel",
+        "Negro más denso y opaco que cualquier tinta colorante",
+        "Gran rendimiento en ilustradores y urban sketchers"
+      ],
+      "cons": [
+        "No debe dejarse secar durante meses dentro de la pluma",
+        "Exige limpieza periódica con agua y limpiador de plumines"
+      ],
+      "analysis": "Si necesitas que tus trazos resistan lluvia, café o veladuras de acuarela sin moverse un milímetro, ninguna tinta colorante convencional sirve. Platinum Carbon Black utiliza nanopartículas de carbono que se fijan a las fibras del papel con una opacidad absoluta. Eso sí, al ser pigmentada requiere un mínimo de disciplina: úsala en plumas con capuchón hermético (como las propias Platinum con sistema Slip & Seal o TWSBI Eco) y enjuaga el alimentador cada cuatro semanas.",
+      "queryES": "Platinum Carbon Black tinta 60ml",
+      "queryUS": "Platinum Carbon Black ink 60ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "colorante-vs-pigmentada-ferrogalica",
+      "heading": "Tintas colorantes, pigmentadas y ferrogálicas: qué cambia en tu pluma",
+      "paragraphs": [
+        "Más del 90 % de las tintas para estilográfica son tintas de colorante (dye-based): pigmentos disueltos por completo en agua con humectantes y conservantes. Su gran ventaja es la seguridad mecánica; si la tinta se evapora dentro del alimentador, basta con sumergir el plumín en agua tibia para disolverla de nuevo sin daños.",
+        "Las tintas nanopigmentadas (como Platinum Carbon Black) contienen partículas microscópicas sólidas en suspensión que no se disuelven al secarse, ofreciendo resistencia total al agua y a la decoloración solar. Por su parte, las tintas ferrogálicas modernas reaccionan químicamente con la celulosa del papel y se oscurecen al secarse, aunque requieren limpieza regular para no corroer aceros económicos."
+      ],
+      "callout": {
+        "label": "Advertencia crítica",
+        "text": "Comprueba siempre que la etiqueta indique 'para pluma estilográfica' (Fountain Pen Ink). Las tintas de caligrafía con plumilla, tinta china o acrílicas contienen aglutinantes que solidifican dentro del alimentador."
+      }
+    },
+    {
+      "id": "flujo-humedo-vs-seco-papel",
+      "heading": "Cómo emparejar el flujo de la tinta con tu plumín y tu papel",
+      "paragraphs": [
+        "El comportamiento de una estilográfica depende a partes iguales del plumín, del papel y de la tinta. Un plumín japonés EF suele tener poca separación entre gavilanes y puede sentirse áspero con una tinta seca como Pelikan 4001; en cambio, al cargarlo con Pilot Iroshizuku o Waterman Serenity Blue gana fluidez al instante.",
+        "A la inversa, si escribes sobre folios corporativos porosos o agendas finas con una pluma europea de punto M, una tinta muy húmeda provocará ramificaciones (feathering) y traspaso a la cara trasera de la hoja. En ese escenario, pasar a una tinta controlada como Pelikan 4001 o J. Herbin resuelve el problema sin cambiar de pluma."
+      ],
+      "table": {
+        "caption": "Combinaciones recomendadas de tinta según problema habitual",
+        "headers": [
+          "Situación",
+          "Tinta recomendada",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Plumín EF que rasca o corta trazos",
+            "Pilot Iroshizuku",
+            "Mayor lubricación y tensión superficial baja"
+          ],
+          [
+            "La tinta traspasa papel de 80 g/m²",
+            "Pelikan 4001",
+            "Flujo seco que limita la absorción lateral"
+          ],
+          [
+            "Pluma vintage de saco de látex",
+            "Waterman Serenity Blue",
+            "pH neutro sin componentes agresivos"
+          ],
+          [
+            "Dibujo con acuarela o firma legal",
+            "Platinum Carbon Black",
+            "Nanopigmento 100 % impermeable al agua"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ergonomia-del-tintero-y-llenado",
+      "heading": "La importancia olvidada: el diseño del tintero",
+      "paragraphs": [
+        "Comprar un tintero barato puede volverse incómodo cuando el nivel baja del primer tercio y el alimentador deja de sumergirse por completo. Los frascos plásticos de 30 ml de Diamine tienen una boca estrecha donde una pluma gruesa (como una Montblanc 149 o Pelikan M800) apenas entra.",
+        "En cambio, marcas como Pilot Iroshizuku (con su depresión cónica interior), Waterman (con sus caras laterales inclinadas) o Platinum (con un cono recolector de plástico integrado) están pensadas para apurar la tinta sin mancharte los dedos ni recurrir a jeringuillas de relleno."
+      ]
+    },
+    {
+      "id": "conservacion-y-limpieza-tinteros",
+      "heading": "Caducidad, almacenamiento y limpieza entre cambios de color",
+      "paragraphs": [
+        "Una tinta de estilográfica bien cerrada y guardada lejos de la luz solar directa puede durar más de diez años en perfecto estado. Sin embargo, evita devolver al tintero sobrantes de tinta desde una pluma sucia para no contaminar el frasco con bacterias u hongos.",
+        "Siempre que cambies de marca o pases de un color oscuro a uno claro, vacía el convertidor o émbolo y enjuaga con agua fría hasta que salga transparente. Mezclar tintas de distintos fabricantes directamente dentro de la pluma puede provocar reacciones químicas que espesen el líquido y atasquen el alimentador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primer tintero o ampliar tu colección en Amazon",
+    "paragraphs": [
+      "Si estás empezando con tinteros, la compra más inteligente es un frasco de 50 ml de Waterman Serenity Blue o un azul clásico de Pelikan 4001: ambos cuestan alrededor de 10 euros, rinden cientos de páginas y nunca te darán un susto mecánico. A partir de ahí, los botes de 30 ml de Diamine permiten explorar rojos oscuros (Oxblood), verdes bosque o azules intensos por poco dinero.",
+      "Reserva la gama Pilot Iroshizuku para ese plumín favorito al que quieres sacar el máximo partido sobre buen papel satinado, y añade Platinum Carbon Black únicamente si de verdad necesitas resistencia al agua en bocetos o documentos oficiales. Verifica siempre que el vendedor envíe el tintero bien protegido para evitar roturas de vidrio durante el transporte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un tintero de 50 ml de tinta para estilográfica?",
+      "answer": "Un convertidor estándar carga unos 0,7 ml y un émbolo alrededor de 1,4 ml. Un frasco de 50 ml equivale a entre 35 y 70 cargas completas, suficientes para escribir miles de páginas antes de agotarse."
+    },
+    {
+      "question": "¿Se pueden mezclar dos tintas de la misma marca?",
+      "answer": "En tintas colorantes de la misma gama (por ejemplo, dos tonos estándar de Pilot Iroshizuku o de Diamine) suele ser seguro mezclarlas en un vial aparte y probarlas antes de cargar la pluma. Nunca mezcles tintas de distintas marcas ni combines pigmentadas con colorantes."
+    },
+    {
+      "question": "¿La tinta Platinum Carbon Black estropea las plumas?",
+      "answer": "No, siempre que no la dejes secar por completo dentro del alimentador durante meses. Úsala en estilográficas con buen cierre hermético y realiza un enjuague con agua cada 3 o 4 semanas."
+    },
+    {
+      "question": "¿Qué tinta seca más rápido para personas zurdas?",
+      "answer": "Pelikan 4001 (especialmente en Azul Real o Negro Brillante) y J. Herbin secan bastante rápido, sobre todo combinadas con un plumín Fino (F) o Extrafino (EF) sobre papel que absorba bien."
+    }
+  ],
+  "relatedSlugs": [
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "tintas-colorante-dye-vs-pigmentadas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

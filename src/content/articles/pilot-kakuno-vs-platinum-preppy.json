@@ -1,0 +1,265 @@
+{
+  "id": 267,
+  "slug": "pilot-kakuno-vs-platinum-preppy",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "estilograficas-iniciacion",
+  "title": "Pilot Kakuno vs Platinum Preppy: Mejor Estilográfica Japonesa Barata",
+  "metaDescription": "Comparativa Pilot Kakuno vs Platinum Preppy: plumín, sistema de carga, ergonomía, recambios y precio en Amazon España y USA/Latam con veredicto claro.",
+  "primaryKeyword": "pilot kakuno vs platinum preppy",
+  "secondaryKeywords": [
+    "pilot kakuno",
+    "platinum preppy",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Comparativa directa de decisión entre Pilot Kakuno y Platinum Preppy",
+  "amazonBrandsModels": [
+    "Pilot Kakuno",
+    "Platinum Preppy"
+  ],
+  "penSpecBadge": {
+    "category": "Estilográficas japonesas de iniciación económica",
+    "fillingSystem": "Cartuchos y convertidores propietarios (Pilot vs Platinum)",
+    "nibOrRefill": "Acero japonés fino de alta precisión (EF, F, M / 02, 03, 05)",
+    "idealPaper": "Papel estándar de 70–90 g/m² (excelentes en papel común de oficina)",
+    "compatibilityAlert": "Ninguna admite cartuchos internacionales universales: Pilot y Platinum usan bocas propietarias incompatibles entre sí."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Platinum Preppy gana si buscas el precio más bajo y un cierre hermético (Slip & Seal) que evita que la tinta se seque durante meses; además permite convertirla en cuentagotas. La Pilot Kakuno es superior en ergonomía, robustez del plástico y suavidad del plumín para sesiones largas, y admite el convertidor de gran capacidad Pilot CON-70.",
+  "comparisonTable": {
+    "caption": "Pilot Kakuno vs Platinum Preppy: especificaciones cara a cara",
+    "headers": [
+      "Característica",
+      "Pilot Kakuno",
+      "Platinum Preppy"
+    ],
+    "rows": [
+      [
+        "Precio en Amazon",
+        "13–19 €",
+        "5–9 €"
+      ],
+      [
+        "Grosores disponibles",
+        "EF, F, M (corte japonés)",
+        "02 (EF), 03 (F), 05 (M)"
+      ],
+      [
+        "Cierre del capuchón",
+        "A presión con orificios de seguridad",
+        "Slip & Seal hermético (>1 año)"
+      ],
+      [
+        "Empuñadura",
+        "Triangular suave con guía sutil",
+        "Cilíndrica lisa transparente"
+      ],
+      [
+        "Convertidores",
+        "Pilot CON-40 y CON-70 (1,1 ml)",
+        "Platinum Converter (~0,5 ml)"
+      ],
+      [
+        "Cuentagotas",
+        "No (agujeros en el culote)",
+        "Sí, con junta y silicona"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot Kakuno",
+      "badge": "Mejor ergonomía y plumín",
+      "bestFor": "Apuntes largos con agarre cómodo y gran capacidad con CON-70",
+      "category": "Estilográfica ergonómica de iniciación",
+      "fillingSystem": "Cartucho Pilot o convertidores CON-40 / CON-70",
+      "nibOrTip": "Acero Pilot con carita grabada (EF, F, M)",
+      "priceRange": "13–19 €",
+      "keySpecs": [
+        "Cuerpo hexagonal de resina ABS resistente",
+        "Sección triangular sutil sin aristas molestas",
+        "Admite el convertidor de botón CON-70 de 1,1 ml"
+      ],
+      "pros": [
+        "Plumín muy consistente y suave en escritura rápida",
+        "Plástico grueso mucho más duro que el de la Preppy"
+      ],
+      "cons": [
+        "Orificios de ventilación que aceleran la evaporación",
+        "No incluye clip en el capuchón"
+      ],
+      "analysis": "Pensada originalmente para estudiantes en Japón, la Kakuno ofrece un cuerpo hexagonal que no rueda, un plástico sólido y un plumín tolerante ideal para sesiones largas.",
+      "queryES": "Pilot Kakuno pluma estilografica",
+      "queryUS": "Pilot Kakuno fountain pen"
+    },
+    {
+      "name": "Platinum Preppy",
+      "badge": "Mejor precio y cierre hermético",
+      "bestFor": "Uso esporádico, presupuesto mínimo o conversión a cuentagotas",
+      "category": "Estilográfica ultrabarata sellada",
+      "fillingSystem": "Cartucho Platinum, convertidor o cuentagotas",
+      "nibOrTip": "Acero Platinum 02 (EF), 03 (F) y 05 (M)",
+      "priceRange": "5–9 €",
+      "keySpecs": [
+        "Mecanismo Slip & Seal con muelle interior",
+        "Cuerpo de policarbonato transparente con clip",
+        "Convertible a cuentagotas con junta tórica"
+      ],
+      "pros": [
+        "Arranca al instante tras meses guardada",
+        "El punto 02 (EF) es ultrafino y muy económico"
+      ],
+      "cons": [
+        "Plástico fino propenso a grietas por golpes",
+        "El convertidor cuesta casi igual que la pluma"
+      ],
+      "analysis": "Su secreto es el capuchón Slip & Seal: un manguito con muelle abraza la boquilla y frena la evaporación durante más de un año, imbatible para tener siempre lista.",
+      "queryES": "Platinum Preppy pluma estilografica",
+      "queryUS": "Platinum Preppy fountain pen"
+    },
+    {
+      "name": "Platinum Plaisir",
+      "badge": "Preppy en aluminio",
+      "bestFor": "Quienes quieren el cierre de la Preppy en cuerpo metálico duradero",
+      "category": "Estilográfica en aluminio anodizado",
+      "fillingSystem": "Cartucho o convertidor Platinum",
+      "nibOrTip": "Misma boquilla y plumín de la Preppy (03 F / 05 M)",
+      "priceRange": "16–22 €",
+      "keySpecs": [
+        "Cuerpo de aluminio anodizado ligero",
+        "Mantiene el sellado hermético Slip & Seal",
+        "Sección intercambiable con cualquier Preppy"
+      ],
+      "pros": [
+        "Elimina la fragilidad del policarbonato",
+        "Estética sobria para oficina"
+      ],
+      "cons": [
+        "No admite conversión a cuentagotas",
+        "Agarre plástico algo liso"
+      ],
+      "analysis": "Comparte exactamente la mecánica y boquilla de la Preppy dentro de un chasis de aluminio que resiste caídas en mochila o bolsillo.",
+      "queryES": "Platinum Plaisir pluma estilografica",
+      "queryUS": "Platinum Plaisir fountain pen"
+    },
+    {
+      "name": "Pilot Metropolitan (MR)",
+      "badge": "Alternativa metálica Pilot",
+      "bestFor": "Presentación formal en latón lacado con el plumín de la Kakuno",
+      "category": "Estilográfica clásica en latón",
+      "fillingSystem": "Cartucho Pilot / CON-40 (MR europea usa universal)",
+      "nibOrTip": "Acero Pilot F o M",
+      "priceRange": "22–30 €",
+      "keySpecs": [
+        "Cuerpo de latón lacado (~26 g)",
+        "Cierre a presión clásico de perfil puro",
+        "Plumín idéntico al de la Kakuno"
+      ],
+      "pros": [
+        "Aspecto profesional y gran durabilidad",
+        "Misma suavidad y control de trazo Pilot"
+      ],
+      "cons": [
+        "Escalón marcado en la sección de agarre",
+        "No admite el convertidor CON-70"
+      ],
+      "analysis": "Si te gusta la respuesta del plumín Pilot pero necesitas un cuerpo metálico formal para reuniones, la Metropolitan traslada esa escritura a un chasis clásico.",
+      "queryES": "Pilot Metropolitan MR pluma estilografica",
+      "queryUS": "Pilot Metropolitan fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plumin-y-trazo-japones",
+      "heading": "Plumín y calidad de trazo: la suavidad de Pilot frente a la precisión de Platinum",
+      "paragraphs": [
+        "Ambas marcas tallan sus plumines bajo estándar japonés: un F japonés equivale aproximadamente a un EF europeo. El plumín de la Pilot Kakuno destaca por un deslizamiento muy suave y fluido, tolerante con giros ligeros de muñeca.",
+        "La Platinum Preppy ofrece un trazo ligeramente más firme con un punto extra de retroalimentación táctil tipo lápiz afilado. Además, su grosor 02 (EF) logra líneas ultrafinas ideales para cuadrículas de 4 mm o papel corriente."
+      ],
+      "bullets": [
+        "Pilot Kakuno F (~0,35 mm): muy suave y húmeda en escritura rápida.",
+        "Platinum Preppy 02 (~0,25 mm): ideal para agendas pequeñas y papel fino.",
+        "Ambas ofrecen puntos M (~0,5 mm) aptos para uso diario."
+      ]
+    },
+    {
+      "id": "cierre-slip-seal-vs-seguridad",
+      "heading": "Cierre del capuchón: el sellado Slip & Seal frente a los orificios de seguridad",
+      "paragraphs": [
+        "La Platinum Preppy integra el sistema Slip & Seal: un manguito con muelle sella herméticamente el plumín al cerrar, evitando que la tinta se evapore aunque pase meses en un cajón.",
+        "La Pilot Kakuno incluye dos pequeños orificios de ventilación en el capuchón y en el barril por normativa de seguridad infantil. Si escribes a diario no lo notarás, pero si pasa semanas parada la tinta se espesará antes que en la Preppy."
+      ],
+      "callout": {
+        "label": "Truco para la Kakuno",
+        "text": "Si usas la Pilot Kakuno de forma esporádica, guarda la pluma en un estuche cerrado; si se espesa tras semanas sin uso, bastará mojar brevemente la punta."
+      }
+    },
+    {
+      "id": "ergonomia-materiales-resistencia",
+      "heading": "Ergonomía, materiales y durabilidad en el estuche",
+      "paragraphs": [
+        "La Pilot Kakuno utiliza plástico ABS grueso de formato hexagonal que no rueda sobre el escritorio y resiste caídas cotidianas sin crujir ni agrietarse. Sus tres caras sutiles en la empuñadura guían los dedos con comodidad durante sesiones de estudio prolongadas, evitando que la mano gire involuntariamente.",
+        "La Platinum Preppy emplea policarbonato transparente más fino y ligero. Permite ver el nivel de tinta restante al instante e incluye un clip práctico de metal cromado, pero el cuerpo tiende a rajarse si la aprietas en exceso al cerrarla o si cae sobre suelo duro sin estuche. Para llevar suelta en una mochila escolar, la Kakuno ofrece un margen de seguridad muy superior."
+      ]
+    },
+    {
+      "id": "sistemas-de-carga-y-cuentagotas",
+      "heading": "Cartuchos, convertidores y truco de cuentagotas",
+      "paragraphs": [
+        "Ninguna de las dos acepta cartuchos internacionales estándar cortos: cada fabricante japonés utiliza su propio diámetro de boquilla. En la Pilot Kakuno la gran ventaja práctica es su compatibilidad con el convertidor Pilot CON-70 de 1,1 ml, un sistema de botón que duplica con creces la capacidad de los convertidores de giro habituales y resulta mucho más limpio de recargar en tintero.",
+        "La Platinum Preppy admite cartuchos propietarios de gran capacidad o el convertidor Platinum (~0,5 ml), cuyo precio casi iguala al de la propia pluma. Sin embargo, al no tener orificios en la base del barril se convierte fácilmente en cuentagotas (eyedropper) añadiendo una junta tórica de goma y grasa de silicona en la rosca para cargar más de 3 ml de tinta líquida."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar",
+      "heading": "Veredicto final: cuál elegir según tu perfil de escritura",
+      "paragraphs": [
+        "Elige la Pilot Kakuno si vas a escribir a diario apuntes o diarios y valoras un cuerpo robusto, agarre ergonómico y tintero cómodo con el convertidor CON-70.",
+        "Elige la Platinum Preppy si buscas el mínimo gasto, necesitas plumas secundarias siempre listas gracias al cierre Slip & Seal o quieres el trazo ultrafino 02. Si prefieres metal, la Platinum Plaisir te da esa misma fiabilidad en aluminio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos rápidos antes de añadir tu Kakuno o Preppy al carrito",
+    "paragraphs": [
+      "Ambas incluyen un único cartucho inicial en la caja. Añade en el mismo pedido una caja de cartuchos propietarios (Pilot IC-50 o Platinum SPSQ-400) o el convertidor de la marca si prefieres tintero.",
+      "Para cuadernos normales y escritura diaria, el punto F de Kakuno o el 03 (F) de Preppy son los más equilibrados; reserva el EF / 02 para letra diminuta o papel muy fino."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los cartuchos de Pilot Kakuno sirven para la Platinum Preppy?",
+      "answer": "No. Pilot y Platinum usan bocas propietarias incompatibles en diámetro y perforación."
+    },
+    {
+      "question": "¿La Platinum Preppy realmente no se seca durante meses?",
+      "answer": "Sí. El mecanismo Slip & Seal con muelle interior sella la cámara del plumín y evita la evaporación durante más de un año."
+    },
+    {
+      "question": "¿Se puede convertir la Pilot Kakuno en cuentagotas?",
+      "answer": "No. La Kakuno tiene dos orificios de ventilación en la base del barril por donde saldría la tinta líquida."
+    },
+    {
+      "question": "¿Qué convertidor le vale a la Pilot Kakuno?",
+      "answer": "Admite tanto el Pilot CON-40 como el Pilot CON-70 de botón (1,1 ml), mucho más cómodo y capaz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

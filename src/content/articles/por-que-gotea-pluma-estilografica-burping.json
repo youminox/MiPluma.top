@@ -1,0 +1,199 @@
+{
+  "id": 140,
+  "slug": "por-que-gotea-pluma-estilografica-burping",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Por Qué Gotea o Suda Tinta una Pluma Estilográfica (Efecto Burping y Soluciones)",
+  "metaDescription": "Guía práctica sobre por que gotea mi pluma estilografica burping: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "por que gotea mi pluma estilografica burping",
+  "secondaryKeywords": [
+    "por que gotea",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre por que gotea mi pluma estilografica burping",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Diagnóstico de flujo y física de capilaridad",
+    "fillingSystem": "Cuentagotas (eyedropper), émbolo, vacío y cartucho/convertidor",
+    "nibOrRefill": "Interacción entre depósito de aire, alimentador y respiradero",
+    "idealPaper": "Papel de 80–100 g/m² para comprobar el exceso de flujo sin sangrado",
+    "compatibilityAlert": "Las plumas convertidas a cuentagotas (eyedropper) sin válvula de cierre son las más propensas al burping cuando baja el nivel de tinta por debajo del 30 %."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1403,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una pluma estilográfica gotea por efecto burping cuando el aire atrapado dentro del depósito se calienta con el calor de tu mano (o pierde presión en un avión) y se expande, empujando la tinta a través del alimentador hasta formar una gota en el plumín. Mantener el depósito por encima de la mitad, usar convertidores con agitador o elegir plumas con válvula de cierre elimina el problema casi por completo.",
+  "comparisonTable": {
+    "caption": "Causas principales de goteo en estilográficas y cómo distinguirlas al instante",
+    "headers": [
+      "Síntoma observado",
+      "Causa física probable",
+      "Sistemas más afectados",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Gota grande en la punta al escribir tras varios minutos",
+        "Expansión térmica del aire (efecto burping)",
+        "Cuentagotas (eyedropper) y depósitos grandes casi vacíos",
+        "Rellenar el depósito o sujetar la pluma punta arriba 30 segundos"
+      ],
+      [
+        "Tinta acumulada en la sección de agarre y dentro del capuchón",
+        "Entrada de aire por fisura, rosca sin sellar o cartucho flojo",
+        "Cartucho/convertidor mal asentado o boquillas rajadas",
+        "Revisar el asiento del cartucho y aplicar grasa de silicona en roscas"
+      ],
+      [
+        "Mancha súbita tras viajar o subir a un puerto de montaña",
+        "Diferencia de presión barométrica entre cabina y depósito",
+        "Todos los sistemas cerrados con bolsa de aire",
+        "Viajar con el depósito lleno al 100 % o completamente vacío, punta arriba"
+      ],
+      [
+        "Exceso continuo de tinta sin formar gotas aisladas",
+        "Plumín y alimentador desalineados o tinta demasiado fluida",
+        "Plumas vintage de ebonita o plumines manipulados",
+        "Reasentar el conjunto plumín-alimentador y limpiar las aletas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Grasa de silicona pura para plumas estilográficas",
+      "badge": "Sellado preventivo",
+      "bestFor": "Sellar roscas en conversiones eyedropper y lubricar émbolos sin dañar resinas",
+      "category": "Lubricante y sellante inerte",
+      "fillingSystem": "Compatible con roscas de barril, juntas tóricas y pistones",
+      "nibOrTip": "Aplicación puntual con palillo o bastoncillo",
+      "priceRange": "7–12 €",
+      "keySpecs": [
+        "Fórmula 100 % silicona pura sin disolventes derivados del petróleo",
+        "Resistencia al agua y a tintas ácidas o alcalinas sin degradarse",
+        "Bote compacto suficiente para decenas de mantenimientos"
+      ],
+      "pros": [
+        "Evita filtraciones de aire por la rosca de la boquilla",
+        "No ataca acrílicos, resinas ABS ni ebonita",
+        "Mantiene suaves los émbolos de TWSBI, Pelikan o Pilot Custom"
+      ],
+      "cons": [
+        "Un exceso aplicado cerca del alimentador puede obstruir el canal de tinta",
+        "Requiere limpiar los restos con papel antes de cerrar el barril"
+      ],
+      "analysis": "Cuando una estilográfica gotea de forma intermitente por la unión entre la boquilla y el cuerpo, o cuando usas un modelo convertido a cuentagotas, una película finísima de grasa de silicona pura sella herméticamente la rosca. Impide que entre aire externo que desequilibre la presión negativa del alimentador.",
+      "queryES": "grasa silicona pura pluma estilografica",
+      "queryUS": "pure silicone grease fountain pen"
+    },
+    {
+      "name": "TWSBI Vac700R Pluma Estilográfica",
+      "badge": "Antiderrames en viaje",
+      "bestFor": "Quienes viajan en avión o sufren burping con plumas de gran capacidad",
+      "category": "Estilográfica de carga por vacío con válvula de cierre",
+      "fillingSystem": "Carga por vacío (Vacuum filler) de 2,2 ml con cierre hermético",
+      "nibOrTip": "Plumín JoWo #6 de acero inoxidable (EF, F, M, B, Stub 1.1)",
+      "priceRange": "75–90 €",
+      "keySpecs": [
+        "Válvula de goma en el culote que aísla el depósito principal del alimentador",
+        "Gran capacidad de tinta para sesiones largas sin recargas",
+        "Desmontaje sencillo con llave incluida para mantenimiento"
+      ],
+      "pros": [
+        "Cero goteos en avión al cerrar el culote trasero",
+        "Elimina el efecto burping durante el transporte",
+        "Ventana transparente total para controlar el volumen de tinta"
+      ],
+      "cons": [
+        "Hay que desenroscar ligeramente el culote para sesiones de escritura larga",
+        "Cuerpo algo voluminoso para manos muy pequeñas"
+      ],
+      "analysis": "El diseño de carga por vacío con válvula trasera es la respuesta mecánica definitiva contra el efecto burping. Al enroscar el culote hasta el fondo, el vástago sella el paso entre el depósito principal y la cámara frontal del alimentador, bloqueando cualquier expansión térmica o cambio de presión.",
+      "queryES": "TWSBI Vac700R pluma estilografica",
+      "queryUS": "TWSBI Vac700R fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-efecto-burping",
+      "heading": "Qué es el efecto burping y por qué ocurre en el depósito",
+      "level": 2,
+      "paragraphs": [
+        "Una pluma estilográfica funciona gracias a un equilibrio delicado entre gravedad y capilaridad: la tinta solo puede salir por el alimentador si entra exactamente el mismo volumen de aire por el canal de ventilación para ocupar su lugar. Cuando el depósito está lleno de tinta, ese intercambio es estable porque los líquidos apenas se dilatan con el calor corporal.",
+        "El problema aparece cuando el depósito contiene más aire que tinta, algo habitual al bajar del 30 % de capacidad. Al sujetar la pluma durante cinco o diez minutos, el calor de tus dedos atraviesa la pared del barril y calienta esa bolsa de aire. Según la ley de los gases ideales, el aire caliente aumenta de volumen y genera sobrepresión interna; como la única salida libre es el canal del alimentador, ese aire empuja la tinta hacia fuera en forma de gota repentina sobre el papel."
+      ],
+      "callout": {
+        "label": "Dato físico clave",
+        "text": "El plástico acrílico y la ebonita conducen el calor corporal más despacio que el latón o el aluminio, pero en paredes finas de cuentagotas (como una Platinum Preppy convertida) la temperatura interna sube en menos de tres minutos."
+      }
+    },
+    {
+      "id": "diferenciar-burping-fuga-mecanica",
+      "heading": "Cómo distinguir el burping de una fuga por grieta o mal asiento",
+      "level": 2,
+      "paragraphs": [
+        "No todo goteo es burping. Si al destapar la pluma encuentras tinta fresca manchando toda la sección de agarre o acumulada en el fondo del capuchón, la causa suele ser una entrada de aire no controlada por la parte trasera del sistema. Sin vacío parcial que retenga la tinta, la gravedad vacía el depósito poco a poco.",
+        "Revisa cuatro puntos críticos antes de culpar al calor de tu mano:"
+      ],
+      "bullets": [
+        "Cartucho o convertidor flojo: si la boca del cartucho tiene una microfisura o no ha llegado al tope de la espiga, entrará aire por detrás y la pluma goteará de forma constante.",
+        "Plumín y alimentador desplazados: tras una caída o una limpieza, si el alimentador no está apretado hasta el fondo de la boquilla, queda holgura en el canal capilar.",
+        "Fisura capilar en la boquilla: muy frecuente en plásticos rígidos sometidos a presión excesiva al enroscar el barril.",
+        "Capuchón con efecto pistón: tirar bruscamente de un capuchón de ajuste muy ceñido crea succión y arranca gotas de tinta del alimentador hacia el interior de la tapa."
+      ]
+    },
+    {
+      "id": "soluciones-practicas-evitar-goteo",
+      "heading": "Soluciones prácticas para detener el goteo y prevenir manchas",
+      "level": 2,
+      "paragraphs": [
+        "La medida más eficaz frente al burping consiste en no dejar que el depósito baje del último cuarto de carga, sobre todo en plumas eyedropper o de émbolo con gran volumen interno. Cuando notes que el trazo empieza a salir anormalmente húmedo o brillante, detén la escritura, coloca la pluma en vertical con el plumín hacia arriba durante veinte segundos y envuelve la base del alimentador con un pañuelo para recoger el aire expandido.",
+        "Si utilizas una pluma convertida a cuentagotas, aplica una capa mínima de grasa de silicona pura en las roscas del barril y añade una junta tórica adecuada. En caso de usar convertidores, los modelos con una pequeña bola metálica o muelle interno rompen la tensión superficial y evitan que la tinta quede atrapada en la parte trasera mientras el aire queda delante."
+      ]
+    },
+    {
+      "id": "viajes-en-avion-y-cambios-altitud",
+      "heading": "Viajes en avión, altitud y transporte seguro sin derrames",
+      "level": 2,
+      "paragraphs": [
+        "Los cambios de presión en cabina producen exactamente el mismo efecto que el calor de la mano, pero multiplicado. Al ascender, la presión atmosférica de la cabina desciende al equivalente de unos 2.400 metros de altitud, mientras que el aire atrapado dentro de tu pluma conserva la presión del aeropuerto de origen.",
+        "Para volar sin sustos, aplica una de estas tres reglas: lleva la estilográfica completamente llena (sin cámara de aire que pueda expandirse), llévala totalmente vacía y limpia, o utiliza un modelo con válvula de cierre hermético como una Pilot Custom 823 o una TWSBI Vac700R. En cualquier caso, colócala siempre en el bolsillo superior con el plumín apuntando hacia arriba durante el despegue."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi pluma nueva gotea dentro del capuchón si nunca se ha caído?",
+      "answer": "La causa más habitual en plumas nuevas es destapar el capuchón demasiado rápido si cierra a presión muy ajustada, lo que genera un vacío momentáneo que succiona tinta del alimentador. También puede deberse a agitación brusca en una mochila o a un cartucho que no quedó insertado hasta el fondo."
+    },
+    {
+      "question": "¿El tipo de tinta influye en que una pluma sude o gotee?",
+      "answer": "Sí. Las tintas muy fluidas y lubricadas (como muchas Pilot Iroshizuku o J. Herbin) tienen menor tensión superficial y escapan con mayor facilidad ante un cambio térmico o una ligera desalineación del alimentador que tintas más secas como Pelikan 4001."
+    },
+    {
+      "question": "¿Puedo usar vaselina normal en lugar de grasa de silicona para sellar la rosca?",
+      "answer": "No es recomendable. La vaselina es un derivado del petróleo que con el tiempo degrada juntas tóricas de goma, reblandece ciertos plásticos y puede mezclarse con la tinta si entra en contacto con el interior del barril. Usa siempre grasa de silicona 100 % pura."
+    },
+    {
+      "question": "¿Por qué las plumas con cartucho casi nunca sufren burping frente a las eyedropper?",
+      "answer": "Porque un cartucho contiene muy poco volumen total (entre 0,7 y 1,4 ml) y queda aislado del calor directo de tus dedos por el grosor del barril de la pluma y una cámara de aire intermedia, reduciendo drásticamente la transferencia térmica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

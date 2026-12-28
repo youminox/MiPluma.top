@@ -1,0 +1,262 @@
+{
+  "id": 65,
+  "slug": "cross-century-ii",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Cross Century II: Análisis en Bolígrafo, Rollerball y Estilográfica",
+  "metaDescription": "Análisis técnico de Cross Century II: especificaciones, compatibilidad de cartuchos, pros, contras y alternativas reales en Amazon (Cross Century II y.",
+  "primaryKeyword": "cross century ii analisis",
+  "secondaryKeywords": [
+    "cross century ii",
+    "cross classic century",
+    "parker sonnet",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Cross Century II en Amazon",
+  "amazonBrandsModels": [
+    "Cross Century II",
+    "Cross Classic Century",
+    "Parker Sonnet"
+  ],
+  "penSpecBadge": {
+    "category": "Instrumento ejecutivo de perfil medio (bolígrafo, rollerball y estilográfica)",
+    "fillingSystem": "Propietario Cross: recambio roscado (#8513), Selectip (#8523) o cartucho/convertidor #8756",
+    "nibOrRefill": "Bola 1,0 mm, roller gel 0,7 mm o plumín acero/oro F y M",
+    "idealPaper": "Papel de oficina 80 g/m² en bolígrafo; 90 g/m² satinado en rollerball y pluma",
+    "compatibilityAlert": "Sistema 100 % propietario Cross. No admite recambios Parker G2, cartuchos internacionales estándar ni convertidores universales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1626,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cross Century II es la evolución de perfil medio del icónico Classic Century: mantiene el remate cónico y el equilibrio metálico de la firma estadounidense, pero amplía el diámetro hasta 10,2 mm para ofrecer una ergonomía cómoda en sesiones largas. Disponible en bolígrafo de giro silencioso, rollerball Selectip y pluma estilográfica, destaca por su presencia formal y garantía mecánica de por vida, aunque exige asumir el uso de recambios propietarios Cross.",
+  "comparisonTable": {
+    "caption": "Cross Century II frente a Cross Classic Century y Parker Sonnet",
+    "headers": [
+      "Modelo",
+      "Diámetro aprox.",
+      "Formatos disponibles",
+      "Peso aprox.",
+      "Sistema de recambio"
+    ],
+    "rows": [
+      [
+        "Cross Century II",
+        "10,2 mm (medio)",
+        "Bolígrafo, rollerball y estilográfica",
+        "28–32 g",
+        "Cross propietario (8513 / Selectip / 8756)"
+      ],
+      [
+        "Cross Classic Century",
+        "7,6 mm (ultrafino)",
+        "Bolígrafo, portaminas y estilográfica fina",
+        "16–19 g",
+        "Cross propietario (8513 / cartucho slim)"
+      ],
+      [
+        "Parker Sonnet",
+        "10,8 mm (medio)",
+        "Bolígrafo, rollerball y estilográfica",
+        "26–30 g",
+        "Parker G2 / roller Parker / internacional Parker"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cross Century II",
+      "badge": "Equilibrio ejecutivo",
+      "bestFor": "Escritura diaria prolongada y regalo corporativo con presencia",
+      "category": "Bolígrafo, rollerball y estilográfica de gama media-alta",
+      "fillingSystem": "Propietario Cross según formato (roscado, Selectip o cartucho/convertidor)",
+      "nibOrTip": "Bolígrafo M 1,0 mm, rollerball 0,7 mm o plumín F/M",
+      "priceRange": "75–160 € (según formato y baño)",
+      "keySpecs": [
+        "Cuerpo metálico de 10,2 mm de diámetro con remate cónico característico",
+        "Disponible en acabados Medalist, Negro Laca, Cromo y Azul Translúcido",
+        "Mecanismo de giro continuo sin holguras en la versión bolígrafo",
+        "Garantía mecánica de por vida ofrecida por A.T. Cross"
+      ],
+      "pros": [
+        "Grosor ergonómico mucho más descansado que el Classic Century",
+        "Acabados en laca multicapa y cromo con excelente resistencia al roce",
+        "La versión rollerball Selectip admite puntas de gel, porosa y jumbo"
+      ],
+      "cons": [
+        "Recambios propietarios más caros y menos variados que el estándar Parker G2",
+        "La estilográfica suele incluir cartuchos pero no siempre el convertidor #8756"
+      ],
+      "analysis": "El Cross Century II resuelve la estrechez del Classic Century original. Al superar los diez milímetros de grosor y los 28 gramos, reparte mejor la presión en jornadas largas. En bolígrafo conserva el giro silencioso; en rollerball Selectip admite tinta líquida, gel o fibra; y en estilográfica monta un plumín rígido de arranque inmediato.",
+      "queryES": "Cross Century II",
+      "queryUS": "Cross Century II pen"
+    },
+    {
+      "name": "Cross Classic Century",
+      "badge": "Perfil ultrafino",
+      "bestFor": "Agendas de piel estrechas, bolsillo de traje y firmas rápidas",
+      "category": "Bolígrafo ejecutivo esbelto",
+      "fillingSystem": "Recambio Cross de aceite con rosca trasera (#8513 / #8514)",
+      "nibOrTip": "Bola de 0,7 mm (F) o 1,0 mm (M)",
+      "priceRange": "35–65 €",
+      "keySpecs": [
+        "Diámetro ultrafino de 7,6 mm similar al de un lápiz clásico",
+        "Peso contenido entre 16 y 19 gramos según acabado metálico",
+        "Comparte exactamente los mismos recambios de bolígrafo que el Century II",
+        "Estuche rígido de presentación incluido de serie"
+      ],
+      "pros": [
+        "Encaja sin forzar en presillas pequeñas de cuadernos y carteras",
+        "Precio notablemente inferior manteniendo la estética Cross",
+        "Ligereza ideal para llevar en camisa o chaqueta"
+      ],
+      "cons": [
+        "Fatiga los dedos en manos grandes si se redactan varias páginas seguidas",
+        "Menor variedad de grosores y colores en comparación con Selectip"
+      ],
+      "analysis": "Si tu prioridad es la portabilidad absoluta o necesitas un bolígrafo que entre en la anilla lateral de una agenda de cuero, el Cross Classic Century sigue siendo una referencia difícil de igualar. Aunque comparte el mismo mecanismo de giro y los mismos recambios roscados que el bolígrafo Century II, la diferencia de diámetro cambia por completo la sensación táctil: es una herramienta de firma y apunte breve, mientras que el Century II está pensado para escribir durante horas.",
+      "queryES": "Cross Classic Century boligrafo",
+      "queryUS": "Cross Classic Century ballpoint pen"
+    },
+    {
+      "name": "Parker Sonnet",
+      "badge": "Alternativa versátil",
+      "bestFor": "Quienes buscan recambios universales y estética clásica europea",
+      "category": "Bolígrafo, rollerball y estilográfica clásica",
+      "fillingSystem": "Parker G2 en bolígrafo; cartucho/convertidor Parker en pluma",
+      "nibOrTip": "Punta M 1,0 mm o plumín de acero/oro 18k",
+      "priceRange": "85–190 €",
+      "keySpecs": [
+        "Barril redondeado de unos 10,8 mm con clip de flecha Parker",
+        "Compatibilidad en bolígrafo con el formato universal Parker G2",
+        "Equilibrio muy neutro con capuchón posteado o sin postear",
+        "Ensamblaje cuidado en laca negra, acero cepillado o acabados ciselé"
+      ],
+      "pros": [
+        "Permite usar recambios híbridos de terceros como Uni Jetstream SXR-600",
+        "Diseño algo más cálido y curvo frente a la línea recta de Cross",
+        "Amplia disponibilidad de plumines de repuesto en la versión estilográfica"
+      ],
+      "cons": [
+        "Algunas estilográficas Sonnet antiguas sufrían evaporación si el capuchón no sellaba bien",
+        "Precio ligeramente superior a igualdad de acabado básico"
+      ],
+      "analysis": "El Parker Sonnet compite con el Cross Century II en tamaño y enfoque profesional. Su ventaja práctica en bolígrafo es el estándar Parker G2, compatible con tintas híbridas y de gel de otras marcas. Frente al corte recto de Cross, apuesta por curvas clásicas y un plumín algo más elástico.",
+      "queryES": "Parker Sonnet",
+      "queryUS": "Parker Sonnet pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-diseno-y-ergonomia-century-ii",
+      "heading": "Arquitectura del Cross Century II: qué cambia respecto al Classic Century",
+      "paragraphs": [
+        "A simple vista, el Cross Century II conserva los rasgos genéticos de la casa de Providence: el remate cónico negro en la corona, el clip estilizado sujeto por el lateral del capuchón y las líneas rectas sin adornos superfluos. Sin embargo, pasar de los 7,6 mm del Classic Century a los 10,2 mm del Century II transforma por completo la ergonomía.",
+        "Con un peso que ronda los 28 gramos en bolígrafo y alcanza los 30–32 gramos en rollerball o estilográfica con el capuchón puesto, el instrumento descansa en la comisura del pulgar sin exigir fuerza para mantener el trazo. El diámetro medio evita que los dedos se monten unos sobre otros, un defecto frecuente en bolígrafos ultrafinos cuando se redactan actas, diarios o contratos extensos."
+      ],
+      "bullets": [
+        "Longitud aproximada: 135 mm cerrado; 148 mm en estilográfica con capuchón posteado.",
+        "Diámetro del barril: 10,2 mm en la zona media, equilibrado para manos medianas y grandes.",
+        "Acabados destacados: Medalist (cromo y dorado), Negro Laca 23k y Azul Translúcido."
+      ]
+    },
+    {
+      "id": "tres-formatos-boligrafo-rollerball-estilografica",
+      "heading": "Bolígrafo, rollerball Selectip o estilográfica: análisis por formato",
+      "paragraphs": [
+        "Elegir el acabado es solo la mitad de la decisión; el comportamiento diario varía radicalmente según el sistema de escritura que escojas dentro de la gama Century II. El bolígrafo utiliza el conocido mecanismo giratorio continuo de Cross, silencioso y sin botón superior, alimentado por el cartucho metálico roscado de tinta en pasta base aceite. Seca al instante sobre papel satinado o recibos térmicos, aunque exige algo más de presión vertical.",
+        "El rollerball Selectip ofrece la experiencia más polivalente de la serie. Su capuchón a presión libera una cámara interna compatible con tres familias de recambios oficiales: tinta líquida de rollerball tradicional, tinta gel de trazo denso y punta porosa de rotulador técnico. Por último, la estilográfica monta un plumín de acero inoxidable (o de oro en ediciones superiores) de flujo moderado y punto ligeramente rígido, ideal para escritura rápida en papel de oficina sin sangrado excesivo."
+      ],
+      "table": {
+        "caption": "Comparativa interna entre las tres versiones de Cross Century II",
+        "headers": [
+          "Formato Century II",
+          "Cierre / Apertura",
+          "Referencia recambio",
+          "Sensación de escritura"
+        ],
+        "rows": [
+          [
+            "Bolígrafo",
+            "Giro silencioso",
+            "Cross #8513 (M) / #8514 (F)",
+            "Firme, limpio y sin manchas"
+          ],
+          [
+            "Rollerball Selectip",
+            "Capuchón a presión",
+            "Cross #8523 (roller) / #8521 (azul)",
+            "Fluido, oscuro y sin apenas presión"
+          ],
+          [
+            "Estilográfica",
+            "Capuchón a presión",
+            "Cartuchos #8921 o convertidor #8756",
+            "Preciso, rígido y controlado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-recambios-y-convertidores",
+      "heading": "Recambios propietarios y el detalle del convertidor en la estilográfica",
+      "paragraphs": [
+        "El punto técnico más importante al comprar un Cross Century II es verificar sus consumibles. Ninguna de las tres variantes sigue estándares universales: el bolígrafo lleva rosca plástica en la cola del cartucho, el rollerball usa el formato largo Selectip y la pluma estilográfica requiere cartuchos propietarios Cross de boquilla estrecha.",
+        "Si optas por la estilográfica y planeas usar tinta de tintero, presta atención al código del convertidor: el Century II moderno utiliza el convertidor de rosca Cross #8756 (habitualmente con cuerpo transparente y pomo roscado negro o naranja según lote), que se enrosca en la sección para evitar desconexiones accidentales. El modelo de presión #8751 está pensado para otras líneas antiguas o más estrechas y no sella con la misma seguridad."
+      ],
+      "callout": {
+        "label": "Aviso de compatibilidad",
+        "text": "Antes de cerrar tu pedido de la estilográfica Cross Century II, comprueba en la descripción si incluye el convertidor #8756 en la caja. Muchos vendedores de Amazon solo adjuntan dos cartuchos negros de muestra."
+      }
+    },
+    {
+      "id": "acabados-durabilidad-y-mantenimiento",
+      "heading": "Acabados, resistencia al desgaste y mantenimiento a largo plazo",
+      "paragraphs": [
+        "Las lacas multicapa de Cross —especialmente la Negro Laca con detalles dorados y la Azul Translúcido sobre base grabada— ofrecen una profundidad visual notable y buen agarre sin resultar resbaladizas. No obstante, si el instrumento va a convivir con llaves o monedas en un maletín, los acabados cromados o satinados disimulan mucho mejor los microarañazos.",
+        "En el apartado mecánico, el mecanismo de giro del bolígrafo resiste años de uso sin coger holgura lateral, respaldado por la garantía mecánica de por vida de la marca. En la estilográfica, conviene realizar un enjuague con agua tibia cada dos o tres cargas de tinta para mantener limpio el alimentador ABS y evitar restos secos en la junta del capuchón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar un Cross Century II en Amazon",
+    "paragraphs": [
+      "En Amazon aparecen listados casi idénticos bajo el nombre Century II que mezclan acabados, años de fabricación y formatos. Verifica siempre la primera línea de especificaciones para confirmar si estás comprando el bolígrafo (Ballpoint), el rollerball (Selectip) o la pluma estilográfica (Fountain Pen), así como el punto del plumín (Fino o Medio) en el caso de la pluma.",
+      "También es recomendable añadir en el mismo carrito un paquete de recambios finos (#8514 para bolígrafo u #8523/#8441 si prefieres roller fino) o el convertidor roscado #8756 si vas a estrenar la estilográfica con tintero. De este modo evitas quedarte limitado al cartucho medio negro que suele venir montado de fábrica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre el Cross Classic Century y el Cross Century II?",
+      "answer": "El diseño cónico y el clip son equivalentes, pero el Century II tiene un cuerpo más ancho (10,2 mm frente a 7,6 mm) y mayor peso (alrededor de 28 g frente a 18 g). El bolígrafo de ambos modelos comparte exactamente el mismo recambio roscado Cross."
+    },
+    {
+      "question": "¿Qué convertidor utiliza la pluma estilográfica Cross Century II?",
+      "answer": "Utiliza el convertidor de rosca propietario Cross #8756. Se enrosca directamente en la parte trasera de la boquilla para garantizar estanqueidad y evitar que se suelte con golpes o cambios de presión."
+    },
+    {
+      "question": "¿Puedo usar recambios Parker G2 en el bolígrafo Cross Century II?",
+      "answer": "No. El sistema de avance del Cross Century II gira la cola roscada del propio recambio Cross, por lo que los cartuchos Parker G2 o universales no encajan ni en longitud ni en mecanismo."
+    },
+    {
+      "question": "¿El rollerball Cross Century II admite recambios de gel o rotulador?",
+      "answer": "Sí. Al emplear el sistema Selectip de Cross, el mismo cuerpo acepta recambios de tinta líquida rollerball, tinta gel suave, rotulador poroso de fibra e incluso punta de bola jumbo de la propia marca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

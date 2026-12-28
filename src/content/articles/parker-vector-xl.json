@@ -1,0 +1,240 @@
+{
+  "id": 157,
+  "slug": "parker-vector-xl",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estilograficas-iniciacion",
+  "title": "Parker Vector XL: Análisis de la Clásica Renovada con Ventana",
+  "metaDescription": "Análisis técnico de Parker Vector XL: especificaciones, compatibilidad de cartuchos Parker Quink, pros, contras y alternativas reales en Amazon.",
+  "primaryKeyword": "parker vector xl pluma",
+  "secondaryKeywords": [
+    "parker vector xl",
+    "parker jotter",
+    "lamy safari",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Parker Vector XL en Amazon",
+  "amazonBrandsModels": [
+    "Parker Vector XL",
+    "Parker Jotter",
+    "Lamy Safari"
+  ],
+  "penSpecBadge": {
+    "category": "Estilográfica de iniciación y uso diario",
+    "fillingSystem": "Cartuchos propietarios Parker Quink y convertidor Parker (no compatible con estándar internacional)",
+    "nibOrRefill": "Plumín de acero inoxidable en puntos F y M",
+    "idealPaper": "Papel de 80–90 g/m² para apuntes diarios y oficina",
+    "compatibilityAlert": "Parker utiliza un estándar propietario de boca ancha: los cartuchos universales cortos o largos de Pelikan, Waterman o Kaweco no encajan en la Vector XL."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1467,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Parker Vector XL actualiza la clásica Vector de los años ochenta con un cuerpo metálico satinado de mayor diámetro, una sección translúcida que actúa como ventana de tinta y un agarre mucho más cómodo para sesiones largas. Resulta una compra muy sólida por debajo de los 30 euros si prefieres un agarre cilíndrico tradicional frente al perfil triangular de la Lamy Safari, siempre que asumas el uso de cartuchos o convertidores propietarios Parker Quink.",
+  "comparisonTable": {
+    "caption": "Comparativa de Parker Vector XL frente a sus alternativas directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Diámetro de agarre",
+      "Sistema de carga",
+      "Material principal",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Parker Vector XL",
+        "~10,5 mm (cilíndrico)",
+        "Cartucho / convertidor Parker Quink",
+        "Cuerpo metálico satinado y sección ABS",
+        "28 g con capuchón"
+      ],
+      [
+        "Parker Jotter Estilográfica",
+        "~8,8 mm (estrecho)",
+        "Cartucho / convertidor Parker Quink",
+        "Acero inoxidable o laca sobre latón",
+        "20 g con capuchón"
+      ],
+      [
+        "Lamy Safari",
+        "~10,2 mm (triangular)",
+        "Cartucho / convertidor Lamy T10 / Z28",
+        "Plástico ABS de alto impacto",
+        "17 g con capuchón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Parker Vector XL",
+      "badge": "Modelo analizado",
+      "bestFor": "Estudiantes y profesionales que buscan una Parker metálica cómoda y con control visual de tinta",
+      "category": "Estilográfica de iniciación mejorada",
+      "fillingSystem": "Cartuchos Parker Quink (cortos o largos) y convertidor Parker",
+      "nibOrTip": "Plumín de acero inoxidable con grabado de flecha Parker (F o M)",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Cuerpo lacado satinado con tacto metálico equilibrado",
+        "Sección de agarre translúcida para ver el nivel del cartucho",
+        "Capuchón a presión con clip de flecha clásico",
+        "Diámetro ensanchado respecto a la Vector original"
+      ],
+      "pros": [
+        "Agarre mucho más ergonómico que la Vector estrecha clásica",
+        "La ventana translúcida evita quedarse sin tinta por sorpresa",
+        "Plumín suave y fiable desde el primer trazo"
+      ],
+      "cons": [
+        "Usa cartuchos y convertidores propietarios de Parker",
+        "El plástico translúcido de la sección se marca si no se limpia tras recargar"
+      ],
+      "analysis": "Durante décadas, la Parker Vector original pecó de tener un cañón demasiado fino y un cuerpo de plástico básico que fatigaba en exámenes o jornadas largas. La Parker Vector XL corrige exactamente ese punto débil: ensancha el diámetro hasta una medida muy natural para la mano adulta, añade un cuerpo metálico satinado con peso bien repartido y convierte la propia boquilla en una ventana semitransparente que deja ver el cartucho en todo momento.",
+      "queryES": "parker vector xl pluma estilografica",
+      "queryUS": "Parker Vector XL fountain pen"
+    },
+    {
+      "name": "Parker Jotter Estilográfica",
+      "badge": "Alternativa compacta",
+      "bestFor": "Manos pequeñas o quienes buscan una pluma metálica ligera para llevar en agenda",
+      "category": "Estilográfica de bolsillo y oficina",
+      "fillingSystem": "Cartuchos Parker Quink y convertidor Parker",
+      "nibOrTip": "Plumín de acero inoxidable en trazo F o M",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Silueta clásica Jotter en acero inoxidable cepillado",
+        "Perfil fino y ligero para portaminas o libretas A6",
+        "Comparte recambios y cartuchos con toda la gama Parker"
+      ],
+      "pros": [
+        "Acabado íntegramente metálico muy duradero",
+        "Cierre firme del capuchón y clip resistente",
+        "Muy manejable para notas rápidas"
+      ],
+      "cons": [
+        "Sección más estrecha que puede cansar en escritura prolongada",
+        "No incluye ventana de tinta"
+      ],
+      "analysis": "La Parker Jotter estilográfica compite en la misma franja de precio que la Vector XL, pero apunta a otro perfil de usuario. Mientras la XL apuesta por el volumen en mano y la visibilidad de la tinta, la Jotter mantiene un cuerpo delgado de acero cepillado ideal para enganchar en cuadernos pequeños o bolsillos de camisa.",
+      "queryES": "parker jotter pluma estilografica",
+      "queryUS": "Parker Jotter fountain pen"
+    },
+    {
+      "name": "Lamy Safari",
+      "badge": "Rival directa en iniciación",
+      "bestFor": "Quienes prefieren plástico ligero indestructible y cambio rápido de plumines",
+      "category": "Estilográfica ergonómica de iniciación",
+      "fillingSystem": "Cartuchos Lamy T10 o convertidor Z28",
+      "nibOrTip": "Plumines intercambiables Lamy Z50 (EF, F, M, B, stub)",
+      "priceRange": "20–27 €",
+      "keySpecs": [
+        "Cuerpo de plástico ABS muy ligero y resistente a golpes",
+        "Sección triangular que guía la postura de los dedos",
+        "Ventana lateral alargada en el barril"
+      ],
+      "pros": [
+        "Permite cambiar de tamaño de plumín en segundos por poco dinero",
+        "Menor peso para sesiones de varias horas",
+        "Gran variedad de colores y ediciones"
+      ],
+      "cons": [
+        "El agarre triangular no gusta a quienes sujetan la pluma de forma poco convencional",
+        "Estética más juvenil y menos formal que la Vector XL"
+      ],
+      "analysis": "Frente a la Lamy Safari, la Parker Vector XL gana en presencia metálica y en libertad de agarre gracias a su sección redonda sin facetas marcadas. Sin embargo, la Safari conserva una ventaja clara para quien disfruta experimentando: sus plumines Z50 se intercambian en medio minuto sin herramientas.",
+      "queryES": "lamy safari pluma estilografica",
+      "queryUS": "Lamy Safari fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evolucion-de-la-vector-clasica-al-formato-xl",
+      "heading": "De la Vector clásica a la Parker Vector XL: qué cambia realmente",
+      "level": 2,
+      "paragraphs": [
+        "La Vector original de los años ochenta se ganó fama de pluma escolar indestructible, pero su tubo estrecho de menos de 9 milímetros obligaba a apretar demasiado los dedos. La Parker Vector XL conserva el espíritu funcional y el clip de flecha, pero rediseña por completo las proporciones para acercarse a una estilográfica moderna de tamaño estándar.",
+        "El cuerpo abandona el plástico liso en favor de un acabado metálico satinado en tonos como azul, verde, gris plata o negro mate. Ese aumento de grosor y el reparto de pesos —alrededor de 17 gramos sin capuchón y 28 gramos cerrada— permiten apoyar la pluma sin tensión en la mano, algo que se agradece a partir de la segunda página escrita."
+      ],
+      "bullets": [
+        "Diámetro de agarre cercano a 10,5 mm frente a los 8,5 mm de la Vector clásica.",
+        "Capuchón metálico a presión con clic firme y posibilidad de postearlo atrás sin desequilibrar demasiado.",
+        "Sección cilíndrica sin escalones agresivos en la rosca del barril."
+      ]
+    },
+    {
+      "id": "plumin-de-acero-flujo-y-ventana-de-tinta",
+      "heading": "Plumín de acero, flujo real y utilidad de la ventana translúcida",
+      "level": 2,
+      "paragraphs": [
+        "La Vector XL monta un plumín de acero inoxidable rígido con el grabado clásico de flecha de Parker, disponible habitualmente en puntos F (fino) y M (medio). Como suele ocurrir en la marca, el trazo tiende a ser ligeramente más ancho y húmedo que un equivalente japonés: el F europeo de Parker se comporta de maravilla para apuntes diarios en papel de 80 g/m², mientras que el M ofrece mayor suavidad y fluidez para firmas o papel satinado.",
+        "Su rasgo visual más práctico es la boquilla ahumada translúcida. Al desenroscar el barril no hace falta adivinar cuánta tinta queda en el cartucho o en el convertidor: basta un vistazo rápido al nivel del depósito antes de entrar a una reunión o a un examen."
+      ],
+      "callout": {
+        "label": "Consejo de limpieza estética",
+        "text": "Al recargar con convertidor sumergiendo el plumín en el tintero, seca bien la boquilla translúcida con papel absorbente para que no queden gotas de tinta visibles por capilaridad en la rosca."
+      }
+    },
+    {
+      "id": "compatibilidad-propietaria-cartuchos-y-convertidores-parker",
+      "heading": "Compatibilidad propietaria: qué cartuchos y convertidores acepta",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más comunes al comprar una Parker por primera vez es asumir que acepta cartuchos universales internacionales. Parker emplea un sistema propietario de boca ancha exclusivo para sus plumas.",
+        "En la Parker Vector XL solo encajan cartuchos Parker Quink (tanto en formato corto como en el clásico cartucho largo de gran capacidad) o los convertidores oficiales de la marca: el convertidor de pistón deslizante estándar o el convertidor giratorio Parker Deluxe. Cualquier cartucho universal estándar quedará suelto y provocará fugas internas."
+      ],
+      "bullets": [
+        "Cartuchos compatibles: Parker Quink cortos y largos.",
+        "Convertidores compatibles: Parker Slide (émbolo deslizante) y Parker Deluxe (rosca).",
+        "No compatible con cartuchos estándar Pelikan, Waterman, Kaweco ni Lamy."
+      ]
+    },
+    {
+      "id": "parker-vector-xl-frente-a-sus-rivales-de-iniciacion",
+      "heading": "Cómo queda frente a Lamy Safari y Parker Jotter en uso real",
+      "level": 2,
+      "paragraphs": [
+        "Si comparamos la Vector XL con la Lamy Safari, la decisión se reduce a tres factores: estética, agarre y modularidad. La Vector XL ofrece un aspecto más sobrio de oficina gracias a su cuerpo metálico satinado y un agarre redondo que admite cualquier ángulo de sujeción. La Safari gana en ligereza, resistencia extrema a caídas y facilidad para cambiar de plumín.",
+        "Frente a la Parker Jotter estilográfica, la Vector XL es claramente superior para escribir varias páginas seguidas por su mayor grosor en mano y su ventana de tinta, mientras que la Jotter sigue siendo mejor opción si priorizas una pluma fina para llevar en una agenda pequeña."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué punto elegir y qué accesorios añadir",
+    "paragraphs": [
+      "Si vas a utilizar la Parker Vector XL en folios de oficina, cuadernos universitarios o impresos normales, elige el plumín F (fino): seca rápido, controla el grosor de la letra y rinde muy bien con los cartuchos Parker Quink azul o negro. Reserva el punto M (medio) si escribes con letra grande o empleas papeles de 90–100 g/m² como Rhodia o Clairefontaine.",
+      "Dado que el paquete básico suele incluir únicamente uno o dos cartuchos Parker Quink y no trae convertidor de serie en la mayoría de ediciones, merece la pena añadir al pedido una caja de cartuchos largos Parker Quink o un convertidor Parker Deluxe si quieres usar tintas de tintero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Parker Vector XL incluye convertidor para tintero en la caja?",
+      "answer": "En la mayoría de packs estándar incluye uno o dos cartuchos Parker Quink de muestra, pero no el convertidor. Si quieres cargar tinta de tintero, conviene comprar aparte el convertidor Parker Deluxe o el de émbolo deslizante."
+    },
+    {
+      "question": "¿Sirven los cartuchos universales estándar en la Parker Vector XL?",
+      "answer": "No. Parker utiliza un formato propietario de boquilla ancha. Solo debes usar cartuchos Parker Quink o convertidores originales Parker."
+    },
+    {
+      "question": "¿Es más grande que la Parker Vector de plástico tradicional?",
+      "answer": "Sí. Aunque mantiene una longitud similar, el diámetro del cuerpo y de la sección de agarre es visiblemente más ancho (alrededor de 10,5 mm), lo que mejora mucho la ergonomía en sesiones largas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el plumín F y el M en la Parker Vector XL?",
+      "answer": "El punto F ofrece un trazo preciso de unos 0,4–0,5 mm ideal para escritura cotidiana en todo tipo de papel, mientras que el M ronda los 0,6 mm, desliza con un punto extra de suavidad y consume algo más de tinta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

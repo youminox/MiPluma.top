@@ -1,0 +1,194 @@
+{
+  "id": 84,
+  "slug": "que-es-el-sheen-en-tintas-estilograficas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "Qué es el Sheen (Brillo Metálico sin Purpurina) y Por Qué Ocurre al Secar",
+  "metaDescription": "Descubre qué es el sheen en tintas estilográficas, por qué aparece ese brillo metálico sin purpurina al secar y qué papeles y plumines lo potencian mejor.",
+  "primaryKeyword": "que es sheen tinta estilografica",
+  "secondaryKeywords": [
+    "que es sheen",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre que es sheen tinta estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Física y química de tintas estilográficas",
+    "fillingSystem": "Tintas colorantes (dye) de alta concentración sin partículas",
+    "nibOrRefill": "Se aprecia mejor en plumines M, B, Stub, Music y Zoom",
+    "idealPaper": "Papel poco absorbente / encolado (Tomoe River, Midori MD, Clairefontaine, Rhodia)",
+    "compatibilityAlert": "Las tintas con sheen extremo tardan más en secar y pueden manchar los dedos incluso días después por la humedad de la mano."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sheen es un reflejo metálico o iridiscente que aparece sobre el trazo seco de ciertas tintas estilográficas sin contener purpurina ni pigmentos sólidos. Ocurre cuando una tinta muy saturada se deposita sobre un papel poco absorbente: al evaporarse el agua en superficie en lugar de filtrarse hacia las fibras, el exceso de colorante cristaliza formando una película microscópica que refleja la luz en otro color (por ejemplo, brillo rojo sobre tinta azul).",
+  "comparisonTable": {
+    "caption": "Diferencias entre Sheen, Shimmer (purpurina) y Shading (sombreado)",
+    "headers": [
+      "Efecto",
+      "Qué se ve en el papel",
+      "Causa física",
+      "Riesgo de atasco en la pluma"
+    ],
+    "rows": [
+      [
+        "Sheen",
+        "Reflejo metálico de otro color según el ángulo de la luz",
+        "Cristalización superficial del colorante disuelto",
+        "Bajo (sin partículas sólidas, pero seca más rápido en el plumín)"
+      ],
+      [
+        "Shimmer",
+        "Chispas brillantes de mica o purpurina suspendida",
+        "Micropartículas metálicas añadidas a la tinta",
+        "Medio-alto (puede obstruir alimentadores finos)"
+      ],
+      [
+        "Shading",
+        "Degradado claro-oscuro del mismo color en cada letra",
+        "Acumulación desigual de tinta en los finales de trazo",
+        "Nulo (propio de tintas equilibradas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Diamine Polar Glow / Diamine Skull & Roses (Tintero)",
+      "badge": "Sheen espectacular",
+      "bestFor": "Conseguir un contraste azul profundo con intenso brillo rojo-magenta en papel satinado",
+      "category": "Tinta colorante de alta saturación (high sheen)",
+      "fillingSystem": "Botella de 30 ml, 50 ml o 80 ml según edición",
+      "nibOrTip": "Apta para plumines M, B y Stub; segura sin purpurina",
+      "priceRange": "10–18 €",
+      "keySpecs": [
+        "Base azul oscura altamente saturada sin partículas de mica",
+        "Genera sheen rojo cobre intenso incluso en papeles de 90 g/m² como Rhodia",
+        "Fácil de limpiar frente a las tintas con purpurina",
+        "Fabricación inglesa de pH equilibrado"
+      ],
+      "pros": [
+        "No atasca el alimentador porque el colorante está totalmente disuelto",
+        "Muestra sheen con mucha más facilidad que tintas estándar",
+        "Precio accesible para la intensidad visual que ofrece"
+      ],
+      "cons": [
+        "Puede emborronarse con el sudor de los dedos incluso tras secar",
+        "Requiere limpiar la pluma si se deja sin usar varias semanas"
+      ],
+      "analysis": "Diamine domina el segmento de tintas con alto sheen gracias a fórmulas muy concentradas que no recurren a purpurina sólida. Polar Glow (o la popular Skull & Roses) produce un azul marino rico que, en cuanto se seca sobre papel satinado, vira hacia un destello rojo metálico muy llamativo al inclinar la hoja bajo una lámpara.",
+      "queryES": "Diamine Polar Glow tinta pluma estilografica",
+      "queryUS": "Diamine Polar Glow fountain pen ink"
+    },
+    {
+      "name": "Rhodia Cuaderno A5 Webnotebook / Bloc 90 g/m²",
+      "badge": "Papel aliado del sheen",
+      "bestFor": "Evitar que el papel absorba la tinta y permitir que el colorante cristalice en superficie",
+      "category": "Cuaderno de papel Clairefontaine satinado",
+      "fillingSystem": "Papel vélin cepillado de 90 g/m² (sin recubrimiento plástico)",
+      "nibOrTip": "Compatible con todos los anchos de plumín",
+      "priceRange": "14–22 €",
+      "keySpecs": [
+        "Encolado superficial denso que frena la absorción capilar",
+        "90 g/m² de gramaje con cero traspaso (bleed-through)",
+        "Superficie muy lisa que concentra los charcos de tinta",
+        "Formato A5 cosido muy cómodo para diario o pruebas de tinta"
+      ],
+      "pros": [
+        "Multiplica el sheen y el sombreado de cualquier tinta saturada",
+        "Disponible fácilmente en todo tipo de rayados",
+        "Permite escribir por ambas caras sin problema"
+      ],
+      "cons": [
+        "El secado de tintas húmedas se alarga hasta 30–40 segundos",
+        "Algo menos extremo que Tomoe River para tintas de sheen sutil"
+      ],
+      "analysis": "De nada sirve comprar la tinta más saturada si escribes sobre papel poroso: absorberá el tinte antes de que cristalice. Un cuaderno Rhodia con papel Clairefontaine de 90 g/m² retiene la tinta en superficie el tiempo necesario para que aparezca el brillo metálico.",
+      "queryES": "Rhodia Webnotebook A5 90g cuaderno",
+      "queryUS": "Rhodia Webnotebook A5 90g notebook"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-cristalizacion-superficial",
+      "heading": "Por qué ocurre el sheen: evaporación frente a absorción",
+      "level": 2,
+      "paragraphs": [
+        "Toda tinta estilográfica colorante está formada por agua, humectantes y moléculas de tinte disueltas. Cuando el plumín deposita una gota de tinta sobre el papel, se inicia una carrera entre dos procesos físicos: la absorción capilar hacia el interior de las fibras de celulosa y la evaporación del agua hacia el aire.",
+        "Si el papel es muy poroso (como un folio de fotocopiadora), la tinta se hunde rápido entre las fibras y el color queda plano y mate. En cambio, si el papel tiene un encolado impermeable y la tinta contiene una concentración altísima de colorante, el líquido permanece en la superficie formando un charco microscópico. Al evaporarse el agua, el tinte sobrante ya no cabe en solución y cristaliza encima del papel en capas finísimas que reflejan la luz con un color complementario: ese reflejo óptico es el sheen."
+      ],
+      "bullets": [
+        "Tintas azules y turquesas suelen dar sheen rojo, magenta o cobrizo.",
+        "Tintas rojas y burdeos suelen dar sheen dorado o verdoso.",
+        "Tintas verdes oscuras suelen dar sheen rojo o púrpura."
+      ]
+    },
+    {
+      "id": "factores-que-multiplican-el-efecto",
+      "heading": "Los tres factores que determinan si verás sheen o no",
+      "level": 2,
+      "paragraphs": [
+        "Que una misma tinta muestre un brillo espectacular o se vea completamente mate depende de tres variables combinadas: la saturación de la tinta, la impermeabilidad del papel y el caudal del plumín.",
+        "Un plumín extrafino (EF) japonés seco deposita una película de tinta tan delgada que se seca casi al instante sin formar charcos, anulando el sheen incluso sobre papel Tomoe River. Por el contrario, un plumín M generoso, un B, un Stub o un Zoom acumulan suficiente volumen en los finales de letra como para disparar la cristalización superficial."
+      ],
+      "callout": {
+        "label": "Truco rápido para ver sheen",
+        "text": "Si quieres comprobar si una tinta de tu colección tiene sheen oculto, haz un trazo grueso con un bastoncillo de algodón o un plumín ancho sobre papel Midori MD o Rhodia y míralo al sol o bajo un flexo inclinando la hoja 45 grados."
+      }
+    },
+    {
+      "id": "sheen-vs-shimmer-cuidado-plumas",
+      "heading": "Por qué el sheen es más seguro para tu pluma que la purpurina (shimmer)",
+      "level": 2,
+      "paragraphs": [
+        "Es frecuente confundir ambos efectos, pero no tienen relación mecánica. Las tintas shimmer añaden polvo mineral de mica en suspensión que puede sedimentar y taponar alimentadores finos.",
+        "Las tintas con sheen no llevan sólidos: todo el colorante está disuelto. Como único cuidado, conviene aclarar el plumín con agua tibia si se forman pequeñas costras cristalizadas en los gavilanes tras días sin uso."
+      ]
+    },
+    {
+      "id": "desventajas-tintas-sheen-extremo",
+      "heading": "El lado incómodo del sheen extremo: secado lento y manchas en los dedos",
+      "level": 2,
+      "paragraphs": [
+        "Cuanto más agresivo es el sheen de una tinta (como ocurre en fórmulas extremas tipo Organics Studio Nitrogen), más incómoda resulta para la escritura diaria práctica. En papeles satinados, una página puede tardar más de un minuto en secar por completo.",
+        "Además, esa capa de colorante cristalizado que queda suelta en la superficie nunca llega a penetrar en el papel. Si pasas la palma de la mano ligeramente húmeda días después de haber escrito, puedes reactivar el tinte y manchar tanto tus dedos como la página opuesta. Para notas cotidianas son mucho más equilibradas las tintas de sheen moderado, como Waterman Serenity Blue o Pilot Iroshizuku Tsuki-yo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El sheen daña los plumines o los alimentadores de las plumas?",
+      "answer": "No daña el metal ni el plástico porque no contiene partículas abrasivas. Solo exige enjuagar la pluma con agua tibia si notas que la tinta muy saturada se espesa tras varias semanas sin uso."
+    },
+    {
+      "question": "¿Por qué no me sale sheen con una tinta que en las fotos brilla muchísimo?",
+      "answer": "Casi siempre se debe a usar papel demasiado absorbente (folios normales, Moleskine) o un plumín muy fino y seco. Prueba en papel Tomoe River, Midori MD o Rhodia con un plumín M o B."
+    },
+    {
+      "question": "¿Se puede agitar el tintero para conseguir más sheen?",
+      "answer": "No hace falta agitar una tinta de sheen porque el colorante está disuelto de manera homogénea (a diferencia de las tintas shimmer con purpurina, que sí requieren agitación)."
+    },
+    {
+      "question": "¿Existen tintas que muestren sheen incluso en papel normal?",
+      "answer": "Las fórmulas hiper-saturadas llamadas «monster sheeners» (como Diamine Polar Glow o Organics Studio Nitrogen) pueden mostrar destellos sutiles incluso en papel corriente, aunque a costa de tiempos de secado largos y riesgo de manchado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

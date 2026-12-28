@@ -1,0 +1,198 @@
+{
+  "id": 76,
+  "slug": "pauta-puntos-rayado-cuadriculado-liso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuadernos-papel-estilografica",
+  "title": "Puntos (Dot Grid) vs Rayado vs Cuadriculado vs Liso: Qué Pauta Elegir",
+  "metaDescription": "Guía práctica para elegir entre cuaderno de puntos (dot grid), rayado, cuadriculado o liso según tu plumín, tamaño de letra y uso con estilográfica.",
+  "primaryKeyword": "cuaderno puntos rayado cuadriculado liso",
+  "secondaryKeywords": [
+    "cuaderno puntos rayado",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre cuaderno puntos rayado cuadriculado liso",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Guía técnica de papelería y pautas",
+    "fillingSystem": "Apto para estilográfica, rollerball y gel",
+    "nibOrRefill": "Plumines EF, F, M, B y Stub",
+    "idealPaper": "80–100 g/m² con buen encolado (Rhodia, Midori MD, Clairefontaine)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1077,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cuaderno de puntos (dot grid de 5 mm) es la pauta más versátil porque guía la escritura y los esquemas sin recargar visualmente la página. El rayado (6–8 mm) resulta óptimo para redacción continua y diarios largos; el cuadriculado (4–5 mm) destaca en tablas, cálculo y letra pequeña con plumín EF o F; y el liso es la mejor opción para dibujo, caligrafía o cartas usando una plantilla guía inferior.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de pautas según uso, ruido visual y plumín recomendado",
+    "headers": [
+      "Pauta",
+      "Espaciado habitual",
+      "Ruido visual",
+      "Plumín ideal",
+      "Mejor uso práctico"
+    ],
+    "rows": [
+      [
+        "Puntos (Dot Grid)",
+        "5 mm x 5 mm",
+        "Muy bajo",
+        "EF, F, M",
+        "Bullet journal, notas mixtas y bocetos"
+      ],
+      [
+        "Rayado (Lined)",
+        "6 mm a 8 mm",
+        "Bajo-medio",
+        "F, M, B, Stub",
+        "Diario personal, redacción extensa y actas"
+      ],
+      [
+        "Cuadriculado (Grid)",
+        "4 mm o 5 mm",
+        "Medio-alto",
+        "EF, F (japonés o europeo)",
+        "Matemáticas, tablas, código y listas densas"
+      ],
+      [
+        "Liso (Blank)",
+        "Sin pauta",
+        "Nulo",
+        "Cualquier plumín (M, B, Flex)",
+        "Dibujo, caligrafía y correspondencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rhodia Webnotebook A5",
+      "badge": "Referencia en puntos",
+      "bestFor": "Escritura con estilográfica sin traspaso y pauta de puntos nítida",
+      "category": "Cuaderno de papel satinado",
+      "fillingSystem": "Papel Clairefontaine marfil de 90 g/m²",
+      "nibOrTip": "Disponible en puntos (dot grid), rayado y liso",
+      "priceRange": "18–24 €",
+      "keySpecs": [
+        "Papel de 90 g/m² muy satinado que realza el sombreado de la tinta",
+        "Pauta de puntos de 5 mm en gris suave no invasivo",
+        "Tapa dura en polipiel italiana con cinta marcapáginas y goma"
+      ],
+      "pros": [
+        "Resiste plumines M y B húmedos sin ramificación (feathering)",
+        "La pauta de puntos permite escribir recto o trazar diagramas al vuelo"
+      ],
+      "cons": [
+        "El satinado alto alarga unos segundos el tiempo de secado de la tinta"
+      ],
+      "analysis": "El Rhodia Webnotebook en formato A5 con pauta de puntos es uno de los estándares más fiables para probar cualquier pluma estilográfica. Su papel marfil de 90 g/m² bloquea la absorción excesiva de la tinta, permitiendo que los puntos de 5 mm sirvan de guía discreta sin competir con el contraste del trazo.",
+      "queryES": "Rhodia Webnotebook A5 puntos",
+      "queryUS": "Rhodia Webnotebook A5 dot grid"
+    },
+    {
+      "name": "Midori MD Notebook A5",
+      "badge": "Mejor apertura plana",
+      "bestFor": "Quienes buscan pautas sutiles y papel con ligera textura táctil",
+      "category": "Cuaderno japonés cosido al hilo",
+      "fillingSystem": "Papel MD Paper crema propio de 80 g/m² aprox.",
+      "nibOrTip": "Disponible en liso, rayado (7 mm) y cuadrícula especial",
+      "priceRange": "13–18 €",
+      "keySpecs": [
+        "Encuadernación cosida que abre 180 grados completamente plana",
+        "Impresión de pauta en tono gris o azul muy pálido",
+        "Ligero feedback táctil ideal para controlar plumines EF y F"
+      ],
+      "pros": [
+        "Cero resistencia en el lomo al escribir cerca del margen interior",
+        "Secado algo más rápido que los papeles europeos muy satinados"
+      ],
+      "cons": [
+        "No incluye tapa rígida ni cierre elástico de serie"
+      ],
+      "analysis": "Midori destaca por la sutileza de sus pautas: incluso en su versión cuadriculada o rayada, las líneas están diseñadas para desaparecer en segundo plano y dejar todo el protagonismo a la tinta. Su versión lisa incluye una textura equilibrada que responde muy bien cuando se combina con una hoja guía pautada debajo.",
+      "queryES": "Midori MD Notebook A5",
+      "queryUS": "Midori MD Notebook A5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pauta-de-puntos-dot-grid",
+      "heading": "Pauta de puntos (Dot Grid): equilibrio entre orden y libertad",
+      "level": 2,
+      "paragraphs": [
+        "La pauta de puntos sustituye las líneas continuas por una matriz espaciada cada 5 mm. A distancia de lectura los puntos casi desaparecen, dejando la página limpia como un cuaderno liso pero con referencias exactas.",
+        "Con estilográfica funciona muy bien al alternar texto con esquemas o tablas. Conviene revisar la intensidad de impresión: marcas como Rhodia usan puntos grises tenues, mientras que cuadernos económicos imprimen puntos negros demasiado marcados."
+      ],
+      "bullets": [
+        "Espaciado estándar de 5 mm: cómodo para plumines EF y F, o escribiendo cada dos filas (10 mm) con plumines B.",
+        "Cero interferencia visual al escanear o fotografiar apuntes.",
+        "No limita el tamaño de los dibujos o diagramas intercalados en el texto."
+      ]
+    },
+    {
+      "id": "cuaderno-rayado-vs-cuadriculado",
+      "heading": "Rayado frente a cuadriculado: altura de renglón y ruido visual",
+      "level": 2,
+      "paragraphs": [
+        "El rayado es la elección clásica para texto continuo: diarios, resúmenes o actas. Su ancho habitual de 7 mm da aire suficiente a plumines M o B.",
+        "El cuadriculado de 4 o 5 mm impone orden estricto para cálculo, tablas o código, aunque añade ruido visual y resulta estrecho si usas plumines europeos anchos con tintas fluidas."
+      ],
+      "callout": {
+        "label": "Truco de compatibilidad",
+        "text": "En cuadernos cuadriculados de 5 mm con plumines M o B, dejar un renglón en blanco entre líneas mejora drásticamente la legibilidad y evita que las ascendentes y descendentes choquen entre sí."
+      }
+    },
+    {
+      "id": "papel-liso-y-plantilla-guia",
+      "heading": "Cuándo elegir papel liso y cómo escribir recto sin pauta",
+      "level": 2,
+      "paragraphs": [
+        "El papel liso (blank) elimina cualquier límite geométrico y ofrece la experiencia más pura para apreciar el color, el sombreado y el brillo de una tinta de estilográfica. Es el formato favorito de ilustradores, calígrafos y quienes escriben correspondencia personal.",
+        "Para evitar que las líneas se inclinen al escribir textos largos en un cuaderno liso, la solución profesional consiste en colocar una hoja guía (shitajiki o plantilla impresa con líneas negras gruesas de 7 u 8 mm) justo debajo de la página en uso. En papeles de 70 a 90 g/m², la pauta inferior se transparenta lo justo para mantener la horizontalidad perfecta mientras la página terminada queda completamente limpia."
+      ]
+    },
+    {
+      "id": "interaccion-tinta-e-impresion",
+      "heading": "Cómo afecta la tinta de impresión del cuaderno al trazo de tu pluma",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle poco comentado es que las líneas o puntos impresos en fábrica pueden repeler ligeramente la tinta base agua de la estilográfica. En cuadernos económicos impresos con tintas grasas muy brillantes, notarás pequeños saltos o cortes microscópicos justo cuando el plumín cruza una línea de cuadrícula.",
+        "Para evitar este efecto, busca cuadernos fabricados pensando en plumas estilográficas donde la pauta se imprime con tintas suaves y porosas (como Clairefontaine, Rhodia, Midori o Kokuyo). Si además escribes con plumines muy finos (EF o UEF), una pauta gris pálida o azulada evitará que el trazo de tu escritura se confunda con las líneas del propio papel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pauta es mejor para empezar con pluma estilográfica?",
+      "answer": "La pauta de puntos de 5 mm o el rayado de 7 mm son las mejores opciones iniciales. Permiten alinear la escritura con naturalidad y dejan espacio suficiente para plumines F o M sin saturar la hoja."
+    },
+    {
+      "question": "¿Por qué a veces la tinta de la pluma no agarra sobre las líneas del cuaderno?",
+      "answer": "Ocurre en papeles económicos cuya pauta está impresa con tinta offset densa que actúa como capa repelente frente a la tinta líquida de base acuosa. Los cuadernos de gama media y alta diseñados para estilográfica evitan este problema."
+    },
+    {
+      "question": "¿Qué espaciado necesito si uso un plumín M o B?",
+      "answer": "Para un plumín M europeo o un B, un rayado de entre 7 mm y 8 mm es lo más cómodo. Si eliges cuadrícula o puntos de 5 mm, te conviene escribir con letra más abierta ocupando dos filas o pasar a un plumín F."
+    },
+    {
+      "question": "¿Cómo se mantiene la línea recta en un cuaderno liso?",
+      "answer": "Colocando una plantilla rayada de alto contraste debajo de la hoja que estás escribiendo. Así obtienes una guía temporal visible por transparencia sin dejar líneas impresas en el resultado final."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuadernos-papel-pluma-estilografica",
+    "rhodia-webnotebook-a5",
+    "midori-md-notebook-a5",
+    "encolado-papel-sizing-vs-gramaje",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

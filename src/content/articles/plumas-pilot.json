@@ -1,0 +1,310 @@
+{
+  "id": 239,
+  "slug": "plumas-pilot",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "estilograficas-iniciacion",
+  "title": "Mejores Plumas Estilográficas Pilot: De Kakuno a Custom 823",
+  "metaDescription": "Guía de mejores plumas Pilot estilográficas: comparamos Kakuno, Metropolitan, Prera, Custom 74, Vanishing Point y Custom 823 en Amazon con tabla técnica.",
+  "primaryKeyword": "mejores plumas pilot estilograficas",
+  "secondaryKeywords": [
+    "pilot kakuno",
+    "pilot metropolitan",
+    "pilot prera",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Guía comercial de catálogo y gamas de la marca Pilot Kakuno",
+  "amazonBrandsModels": [
+    "Pilot Kakuno",
+    "Pilot Metropolitan",
+    "Pilot Prera",
+    "Pilot Custom 74",
+    "Pilot Vanishing Point",
+    "Pilot Custom 823"
+  ],
+  "penSpecBadge": {
+    "category": "Catálogo completo Pilot (iniciación escolar a alta gama japonesa)",
+    "fillingSystem": "Cartuchos propietarios Pilot, convertidores CON-40 / CON-70 o carga por vacío (Custom 823)",
+    "nibOrRefill": "Plumines de acero japonés (EF, F, M) y oro 14K / 18K en Custom y Capless",
+    "idealPaper": "Papel de 75 a 100 g/m²; sus puntos finos brillan incluso en papel de oficina o agendas estrechas",
+    "compatibilityAlert": "Pilot utiliza cartuchos y convertidores propios. Los modelos cortos como Kakuno, Metropolitan o Prera aceptan el CON-40, mientras que la Custom 74 admite el CON-70 de gran capacidad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas entrar en el catálogo de Pilot con presupuesto ajustado, la Pilot Kakuno es la mejor pluma económica del mercado por su plumín suave y agarre ergonómico, mientras que la Pilot Metropolitan (MR en Europa) ofrece cuerpo metálico de latón ideal para oficina. Para quienes prefieren tamaño compacto con cierre clic magnético-mecánico, destaca la Pilot Prera. En gama alta con plumín de oro, la Pilot Custom 74 es la puerta de entrada clásica, la Vanishing Point (Capless) aporta mecanismo retráctil único y la Custom 823 representa la cumbre viajera con carga por vacío.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama de estilográficas Pilot en Amazon",
+    "headers": [
+      "Modelo",
+      "Segmento",
+      "Cuerpo / Material",
+      "Sistema de carga",
+      "Plumín"
+    ],
+    "rows": [
+      [
+        "Pilot Kakuno",
+        "Iniciación / Estudiantes",
+        "Resina ligera hexagonal",
+        "Cartucho Pilot / CON-40 / CON-70",
+        "Acero (EF, F, M) con cara grabada"
+      ],
+      [
+        "Pilot Metropolitan (MR)",
+        "Iniciación ejecutiva",
+        "Latón lacado con sección plástica",
+        "Cartucho Pilot (o europeo en versión MR) / CON-40",
+        "Acero (F, M)"
+      ],
+      [
+        "Pilot Prera",
+        "Bolsillo / Diario compacto",
+        "Resina brillante con cierre clic",
+        "Cartucho Pilot / CON-40",
+        "Acero (F, M, CM)"
+      ],
+      [
+        "Pilot Custom 74",
+        "Gama media-alta clásica",
+        "Resina acrílica estilo cigarro",
+        "Cartucho Pilot / CON-70 (1,1 ml)",
+        "Oro 14K #5 (EF a BB y especiales)"
+      ],
+      [
+        "Pilot Vanishing Point (Capless)",
+        "Ejecutiva retráctil",
+        "Latón lacado con mecanismo clic",
+        "Cartucho Pilot con capuchón metálico / CON-40",
+        "Oro 18K retráctil (EF, F, M, B)"
+      ],
+      [
+        "Pilot Custom 823",
+        "Alta gama y viajes",
+        "Resina acrílica translúcida",
+        "Carga por vacío (~2,2 ml)",
+        "Oro 14K #15 (F, M, B)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot Kakuno",
+      "badge": "Mejor puerta de entrada",
+      "bestFor": "Principiantes, apuntes diarios y quienes buscan un EF o F japonés fiable por menos de 20 €",
+      "category": "Estilográfica de iniciación",
+      "fillingSystem": "Cartucho Pilot o convertidores CON-40 y CON-70",
+      "nibOrTip": "Acero inoxidable japonés (EF, F, M) con diseño sonriente grabado",
+      "priceRange": "12–19 €",
+      "keySpecs": [
+        "Cuerpo hexagonal ligero de 11 gramos",
+        "Sección triangular ergonómica",
+        "Admite convertidor CON-70 (1,1 ml)",
+        "Tapa sin clip fácil de abrir"
+      ],
+      "pros": [
+        "Plumín igual de suave que gamas superiores",
+        "Muy ligera para largas jornadas",
+        "Versión transparente disponible"
+      ],
+      "cons": [
+        "Sin clip y estética juvenil",
+        "Orificios en capuchón secan antes si no se usa"
+      ],
+      "analysis": "La Pilot Kakuno demuestra que un precio bajo no implica un mal plumín. Su punto F (~0,35 mm) desliza con suavidad desde el primer trazo y admite el convertidor CON-70 de gran capacidad.",
+      "queryES": "pilot kakuno pluma estilografica",
+      "queryUS": "Pilot Kakuno fountain pen"
+    },
+    {
+      "name": "Pilot Metropolitan (Pilot MR)",
+      "badge": "Mejor calidad-precio oficina",
+      "bestFor": "Entorno laboral, regalo económico y quienes prefieren peso metálico",
+      "category": "Estilográfica metálica de entrada",
+      "fillingSystem": "Cartucho Pilot / CON-40 (versión US/Japón) o cartucho estándar europeo (versión MR Europa)",
+      "nibOrTip": "Plumín de acero inoxidable (F o M)",
+      "priceRange": "22–32 €",
+      "keySpecs": [
+        "Cuerpo de latón sólido lacado",
+        "Peso equilibrado de ~26 g",
+        "Estuche rígido de presentación",
+        "Cierre a presión firme"
+      ],
+      "pros": [
+        "Construcción metálica muy robusta",
+        "Estética discreta de oficina",
+        "Trazo fiable en papel de 80 g/m²"
+      ],
+      "cons": [
+        "Escalón marcado en la sección",
+        "No admite convertidor CON-70"
+      ],
+      "analysis": "La Pilot Metropolitan (Pilot MR en Europa) envuelve el excelente plumín de la Kakuno en un barril de latón. Revisa al comprar si es la versión MR europea (cartucho universal) o internacional (propietario Pilot).",
+      "queryES": "pilot mr metropolitan pluma estilografica",
+      "queryUS": "Pilot Metropolitan fountain pen"
+    },
+    {
+      "name": "Pilot Prera",
+      "badge": "Mejor compacta de bolsillo",
+      "bestFor": "Agenda diaria, libretas A6/B6 y amantes de un cierre de capuchón exquisito",
+      "category": "Estilográfica compacta de resina",
+      "fillingSystem": "Cartucho Pilot o convertidor CON-40",
+      "nibOrTip": "Acero inoxidable japonés (F, M o CM itálico)",
+      "priceRange": "38–55 €",
+      "keySpecs": [
+        "Longitud cerrada de solo 120 mm",
+        "Cierre a presión con amortiguación precisa",
+        "Versiones transparentes y opacas",
+        "Peso ultraligero de ~18 g"
+      ],
+      "pros": [
+        "Cierre de capuchón hermético y preciso",
+        "Buen equilibrio al postear el capuchón",
+        "Acabado de resina superior a Kakuno"
+      ],
+      "cons": [
+        "Corta sin postear en manos grandes",
+        "Solo acepta convertidor pequeño CON-40"
+      ],
+      "analysis": "La Pilot Prera elimina el escalón de la Metropolitan y ofrece un ajuste de capuchón de enorme precisión. En versión transparente (Iro-Ai) luce espectacular con tintas vivas.",
+      "queryES": "pilot prera pluma estilografica",
+      "queryUS": "Pilot Prera fountain pen"
+    },
+    {
+      "name": "Pilot Custom 74",
+      "badge": "Entrada al oro 14K",
+      "bestFor": "Primer plumín de oro 14K japonés para escritura diaria prolongada",
+      "category": "Estilográfica clásica de gama alta",
+      "fillingSystem": "Convertidor Pilot CON-70 de pulsación (1,1 ml) o cartuchos",
+      "nibOrTip": "Plumín de oro macizo 14K tamaño #5",
+      "priceRange": "135–185 €",
+      "keySpecs": [
+        "Silueta torpedo clásica",
+        "Compatible con CON-70 de gran volumen",
+        "Gran variedad de puntos (EF a BB)",
+        "Peso contenido (~22 g)"
+      ],
+      "pros": [
+        "Suavidad y ligera elasticidad en oro 14K",
+        "Gran capacidad con el CON-70",
+        "Fiabilidad mecánica duradera"
+      ],
+      "cons": [
+        "Estética clásica muy sobria",
+        "Algunas tiendas no incluyen el CON-70"
+      ],
+      "analysis": "La Pilot Custom 74 es la entrada clásica al oro de 14 quilates. Su plumín #5 ofrece suavidad inmediata y gran autonomía al combinarse con el convertidor CON-70.",
+      "queryES": "pilot custom 74 pluma estilografica oro",
+      "queryUS": "Pilot Custom 74 fountain pen 14k"
+    },
+    {
+      "name": "Pilot Vanishing Point (Capless)",
+      "badge": "Única retráctil de oro 18K",
+      "bestFor": "Toma rápida de notas en reuniones, médicos, arquitectos y uso con una sola mano",
+      "category": "Estilográfica retráctil de gama alta",
+      "fillingSystem": "Cartucho Pilot (con protector metálico) o convertidor CON-40",
+      "nibOrTip": "Unidad de plumín retráctil en oro 18K",
+      "priceRange": "175–230 €",
+      "keySpecs": [
+        "Pulsador superior con trampilla hermética",
+        "Cuerpo metálico de ~30 g",
+        "Unidad de plumín extraíble",
+        "Clip integrado en la zona de agarre"
+      ],
+      "pros": [
+        "Lista para escribir en un clic",
+        "Trampilla interna que evita evaporación",
+        "Plumín oro 18K húmedo y elástico"
+      ],
+      "cons": [
+        "El clip frontal molesta según el agarre",
+        "Capacidad limitada con el CON-40"
+      ],
+      "analysis": "Conocida como Capless en Europa, permite anotar al instante con una mano. Su unidad de oro 18K escribe más húmeda y elástica que la serie Custom estándar.",
+      "queryES": "pilot capless vanishing point pluma estilografica",
+      "queryUS": "Pilot Vanishing Point fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-destaca-pilot",
+      "heading": "Qué diferencia a Pilot de las marcas europeas",
+      "level": 2,
+      "paragraphs": [
+        "Pilot fabrica internamente desde sus cuerpos hasta el iridio de sus plumines y tintas Iroshizuku. Ese control vertical explica su alta consistencia: tanto una Kakuno como una Custom 823 suelen escribir suaves nada más salir de la caja.",
+        "Frente a marcas europeas como Lamy o Parker, sus trazos son más finos: un F de Pilot mide unos 0,35 mm y un M japonés (~0,50 mm) equivale al F europeo, ideal para agendas y letra pequeña."
+      ]
+    },
+    {
+      "id": "convertidores-pilot-con40-vs-con70",
+      "heading": "El ecosistema de carga: cartuchos Pilot, CON-40 y CON-70",
+      "level": 2,
+      "paragraphs": [
+        "Al igual que Sailor o Platinum, Pilot utiliza un formato de cartucho propietario de boca ancha. Si deseas usar tinteros, te encontrarás con dos convertidores principales en el catálogo actual: el CON-40 (de giro, con pequeñas bolas metálicas agitadoras y capacidad reducida cercana a 0,4 ml) y el CON-70 (de pulsación al vacío, con 1,1 ml de capacidad).",
+        "Un detalle práctico muy valorado por los usuarios habituales es que puedes rellenar un cartucho vacío de Pilot con una jeringuilla de punta roma utilizando tu tinta favorita: ofrece casi 0,9 ml de capacidad limpia, sin burbujas de aire y a coste cero. Por encima de estos sistemas se sitúa la Pilot Custom 823, que prescinde de convertidores gracias a su depósito integrado de vacío de 2,2 ml."
+      ],
+      "callout": {
+        "label": "Atención al comprar Pilot MR en Europa",
+        "text": "La versión vendida oficialmente en tiendas europeas como Pilot MR (Urban/Animal/Retro) viene adaptada a cartuchos internacionales estándar cortos, a diferencia de la Pilot Metropolitan americana/japonesa que usa cartuchos propietarios Pilot."
+      }
+    },
+    {
+      "id": "gama-custom-y-custom-823",
+      "heading": "Del acero al oro: Custom 74 frente a Custom 823",
+      "level": 2,
+      "paragraphs": [
+        "En la gama alta, Pilot numera sus plumines de oro por tamaño (#5, #10, #15). La Custom 74 monta el plumín #5 de 14 quilates, perfecto para manos medianas y uso diario equilibrado. Por encima aparecen modelos como la Custom 742/912 (#10) y la célebre Custom 823 (#15).",
+        "La Pilot Custom 823 es considerada por muchos coleccionistas como una de las mejores plumas de escritura pura jamás fabricadas: combina un plumín grande #15 de oro 14K extraordinariamente suave con un sistema de carga por vacío que permite cerrar la válvula trasera en vuelos sin sufrir fugas."
+      ]
+    },
+    {
+      "id": "cual-pilot-elegir",
+      "heading": "Cómo elegir tu Pilot ideal según presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Si es tu primera estilográfica o buscas ligereza para estudiar horas, empieza sin dudarlo por una Pilot Kakuno en punto F o M. Si prefieres aspecto profesional metálico por menos de 35 euros, la Pilot Metropolitan/MR cumple con nota; y si buscas una compañera compacta de bolso o libreta pequeña, la Prera ofrece mejores acabados.",
+        "Cuando decidas invertir en oro macizo, elige la Custom 74 para escritura clásica de escritorio, la Vanishing Point si necesitas clic rápido con una mano en el trabajo, o da el salto directo a la Custom 823 si buscas tu pluma definitiva de viaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar una pluma Pilot en Amazon",
+    "paragraphs": [
+      "Presta atención al grosor del plumín: si vienes de un F de Lamy o Parker, un punto M de Pilot será su equivalente más cercano. El F japonés va ideal para letra menuda y el EF para anotaciones al margen.",
+      "Comprueba también si el modelo incluye convertidor en la caja (Kakuno y Prera normalmente solo traen un cartucho negro). Si planeas usar tinteros Iroshizuku desde el inicio, añade el convertidor compatible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Pilot Kakuno y la Pilot Metropolitan usan el mismo plumín?",
+      "answer": "Sí, comparten exactamente la misma geometría de plumín de acero y el mismo alimentador, cambiando únicamente el grabado exterior (carita sonriente en la Kakuno frente a grabado clásico en la Metropolitan)."
+    },
+    {
+      "question": "¿Qué tamaño de plumín Pilot equivale a un F europeo?",
+      "answer": "Un punto M (Medio) de Pilot suele equivaler en grosor real sobre papel (~0,50 mm) a un punto F (Fino) de marcas europeas como Lamy, Parker o Pelikan."
+    },
+    {
+      "question": "¿Por qué la Pilot Vanishing Point tiene el clip en la parte delantera?",
+      "answer": "Porque el plumín sale por ese extremo al pulsar el botón trasero; colocar el clip arriba hace que al guardar la pluma en el bolsillo de la camisa el plumín mire hacia arriba evitando fugas."
+    },
+    {
+      "question": "¿Cabe el convertidor CON-70 en la Pilot Metropolitan o en la Prera?",
+      "answer": "No. Por longitud y diámetro interno, el CON-70 solo cabe en la Kakuno (entre las económicas) y en la serie Custom (como la Custom 74). Metropolitan y Prera requieren el CON-40 o cartuchos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

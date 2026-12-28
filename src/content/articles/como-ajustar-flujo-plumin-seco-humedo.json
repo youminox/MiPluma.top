@@ -1,0 +1,197 @@
+{
+  "id": 236,
+  "slug": "como-ajustar-flujo-plumin-seco-humedo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Cómo Aumentar o Reducir el Flujo de un Plumín de Forma Segura con Lámina de Latón",
+  "metaDescription": "Guía práctica sobre cómo hacer escribir más húmeda una pluma o reducir exceso de tinta usando lámina de latón de 0,05 mm sin dañar el iridio.",
+  "primaryKeyword": "como hacer escribir mas humeda una pluma",
+  "secondaryKeywords": [
+    "como hacer escribir",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como hacer escribir mas humeda una pluma",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento y calibración mecánica de plumines",
+    "fillingSystem": "Válido para plumines de acero y oro en estilográficas de cartucho, convertidor, émbolo o vacío",
+    "nibOrRefill": "Lámina de latón (brass shim) de 0,05 mm (0.002\") y lupa de 10x",
+    "idealPaper": "Papel de prueba de 80–100 g/m² para comprobar flujo antes y después del ajuste",
+    "compatibilityAlert": "Nunca fuerces un plumín contra una superficie dura para abrir los gavilanes; podrías doblar el metal de forma irreversible o separar el plumín del alimentador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1099,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer escribir más húmeda una pluma sin riesgo, primero debes limpiarla a fondo con agua y una gota de jabón neutro para descartar obstrucciones en el alimentador; si sigue seca, pasa con suavidad una lámina de latón de 0,05 mm entre los gavilanes desde el orificio de ventilación hacia la punta para despejar residuos y dar una mínima holgura capilar. Para reducir un flujo excesivo, se acercan ligeramente los gavilanes cruzándolos con presión controlada con los dedos sin herramientas metálicas.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido y método seguro según el problema de flujo del plumín",
+    "headers": [
+      "Síntoma observado",
+      "Causa probable",
+      "Solución segura recomendada",
+      "Riesgo si se hace mal"
+    ],
+    "rows": [
+      [
+        "Trazo pálido y cortes al escribir rápido",
+        "Gavilanes demasiado juntos o fibra de papel atrapada",
+        "Limpieza con pera de goma + pasada de lámina de latón 0,05 mm",
+        "Abrir en exceso y provocar goteo"
+      ],
+      [
+        "La tinta tarda en arrancar tras pausas",
+        "Restos secos en el canal del alimentador",
+        "Remojo en agua templada con líquido limpiador o jabón neutro",
+        "Alineación alterada si se desmonta a la fuerza"
+      ],
+      [
+        "Charcos de tinta y traspaso excesivo",
+        "Gavilanes demasiado separados en la punta",
+        "Cruce suave manual de cada gavilán hacia el centro",
+        "Desalinear la altura entre puntas (baby's bottom o escalón)"
+      ],
+      [
+        "Raspa solo hacia un lado (izq. o der.)",
+        "Gavilanes desalineados en altura",
+        "Revisión con lupa 10x y empuje mínimo del gavilán bajo",
+        "Partir el iridio o crear asimetría mayor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Láminas de Latón para Limpieza de Plumines (0,05 mm / 0.002\")",
+      "badge": "Herramienta imprescindible",
+      "bestFor": "Despejar fibras de papel y recuperar el flujo capilar entre gavilanes",
+      "category": "Accesorio de mantenimiento para estilográficas",
+      "fillingSystem": "Compatible con cualquier plumín de acero, titanio u oro",
+      "nibOrTip": "Espesor calibrado de 0,05 mm (más blando que el acero del plumín)",
+      "priceRange": "6–14 €",
+      "keySpecs": [
+        "Latón blando que no raya acero ni oro",
+        "Grosor calibrado de 0,05 mm",
+        "Reutilizable decenas de veces"
+      ],
+      "pros": [
+        "Elimina pelusa y tinta seca en segundos",
+        "Más blando que el iridio de la punta",
+        "Coste muy bajo para cualquier colección"
+      ],
+      "cons": [
+        "Se dobla si se empuja en ángulo incorrecto",
+        "No sustituye un lavado interno completo"
+      ],
+      "analysis": "La lámina de latón de 0,05 mm es el estándar de los nibmeisters para mantenimiento básico: desliza por la hendidura central limpiando suciedad sin desgastar el metal.",
+      "queryES": "laminas de laton limpiar plumin estilografica",
+      "queryUS": "brass shim fountain pen nib cleaning"
+    },
+    {
+      "name": "Lupa de Joyero 10x con Luz LED",
+      "badge": "Control de precisión",
+      "bestFor": "Verificar la alineación de los gavilanes antes y después de tocar el plumín",
+      "category": "Óptica de inspección para plumines",
+      "fillingSystem": "No aplica (herramienta de diagnóstico)",
+      "nibOrTip": "Aumento 10x–20x con iluminación lateral",
+      "priceRange": "8–18 €",
+      "keySpecs": [
+        "Lente triplete acromática sin distorsión",
+        "Luz LED integrada para ver entre gavilanes",
+        "Tamaño plegable de bolsillo"
+      ],
+      "pros": [
+        "Evita ajustar a ciegas un plumín sucio",
+        "Distingue problemas de flujo y alineación"
+      ],
+      "cons": [
+        "Requiere acercar bastante el ojo para enfocar"
+      ],
+      "analysis": "Ajustar el flujo sin ver la separación real de la punta es trabajar a ciegas. Con una lupa 10x a contraluz compruebas al instante si los gavilanes forman un triángulo cerrado o tienen escalón vertical.",
+      "queryES": "lupa joyero 10x luz led",
+      "queryUS": "10x jeweler loupe led"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-escribe-seca-una-pluma",
+      "heading": "Por qué una pluma escribe demasiado seca (y cuándo no es el plumín)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar el metal de un plumín, recuerda que una estilográfica funciona por equilibrio entre aire que entra y tinta que baja por capilaridad. En más de la mitad de los casos, una pluma seca solo arrastra aceites de fabricación, restos de tinta seca o fibras de papel en la punta.",
+        "También influye la tinta: fórmulas secas como Pelikan 4001 pueden hacer que un punto fino parezca áspero, mientras que una tinta lubricada (Pilot Iroshizuku o Waterman Serenity Blue) resuelve el problema sin herramientas."
+      ]
+    },
+    {
+      "id": "como-aumentar-flujo-lamina-laton",
+      "heading": "Cómo hacer escribir más húmeda una pluma paso a paso con lámina de latón",
+      "level": 2,
+      "paragraphs": [
+        "Si tras limpiar el conjunto y probar tinta fluida la pluma sigue seca, inspecciona la hendidura con lupa 10x. La ranura debe estrecharse desde el orificio hasta casi tocarse en el iridio; si los gavilanes están pegados en la punta, la capilaridad se bloquea.",
+        "Inserta una esquina de la lámina de latón de 0,05 mm por el orificio de ventilación (nunca clavándola de frente contra el iridio), realiza una o dos pasadas suaves hacia adelante y prueba sobre papel."
+      ],
+      "bullets": [
+        "Paso 1: Limpia y seca el plumín antes de empezar para no empujar suciedad hacia el alimentador.",
+        "Paso 2: Introduce la lámina de 0,05 mm desde el orificio redondo hacia la punta con movimientos rectos.",
+        "Paso 3: Si necesitas abrir ligeramente el canal, deja la lámina insertada 10 segundos y muévela un milímetro lateralmente, sin doblar el plumín hacia arriba.",
+        "Paso 4: Revisa con lupa 10x que ambos gavilanes sigan exactamente a la misma altura."
+      ],
+      "callout": {
+        "label": "Precaución crítica con plumines de oro",
+        "text": "El oro de 14K o 18K es mucho más maleable que el acero inoxidable. Con plumines de oro basta una sola pasada suave; forzar una lámina gruesa (0,10 mm o más) puede dejar los gavilanes permanentemente abiertos."
+      }
+    },
+    {
+      "id": "como-reducir-flujo-excesivo",
+      "heading": "Cómo reducir el flujo si la pluma suelta demasiada tinta",
+      "level": 2,
+      "paragraphs": [
+        "El caso opuesto —un plumín que empapa el papel, ensancha demasiado el trazo o gotea al menor movimiento— suele deberse a unos gavilanes demasiado separados en la punta o a un plumín mal asentado sobre el alimentador. Para corregirlo nunca uses alicates ni pinzas metálicas.",
+        "Sujeta la sección con firmeza y, con las yemas de los dedos índices y pulgares, cruza suavemente un gavilán por encima del otro durante dos segundos, ejerciendo una presión mínima hacia el centro, y repite en sentido inverso con el otro gavilán. De este modo ambos vuelven a juntarse sin perder la alineación vertical. Comprueba siempre el resultado con la lupa 10x tras cada intento."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-el-plumin",
+      "heading": "Errores habituales que dañan el plumín de forma irreversible",
+      "level": 2,
+      "paragraphs": [
+        "El método más peligroso consiste en presionar el plumín hacia abajo sobre la uña o la mesa para abrir los gavilanes: casi siempre despega el plumín del alimentador, creando un hueco que corta la tinta.",
+        "Tampoco uses cuchillas de afeitar, lija ni tarjetas gruesas entre los gavilanes, ya que el acero templado raya la hendidura y crea rebabas que atrapan fibras de papel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué grosor de lámina de latón es el adecuado?",
+      "answer": "El grosor estándar seguro es de 0,05 mm (0.002 pulgadas). Las láminas de 0,10 mm solo deben usarse en casos extremos de plumines muy rígidos y nunca como primera opción."
+    },
+    {
+      "question": "¿Puedo usar una lámina de latón si el plumín está nuevo de fábrica?",
+      "answer": "Sí, es muy habitual pasar una lámina de 0,05 mm suavemente para retirar restos de pulimento de fábrica cuando un plumín nuevo escribe seco, aunque siempre conviene lavarlo antes con agua y una gota de detergente neutro."
+    },
+    {
+      "question": "¿Por qué la pluma raspa después de intentar abrir el flujo?",
+      "answer": "Porque al deslizar la lámina de forma asimétrica uno de los gavilanes quedó ligeramente más alto que el otro. Obsérvalo de frente con una lupa 10x y empuja con la uña el gavilán más alto hacia abajo muy despacio hasta igualarlos."
+    },
+    {
+      "question": "¿Aumentar el flujo hace que la tinta se seque más rápido en el capuchón?",
+      "answer": "No directamente. La evaporación depende del sellado del capuchón, no del ancho de la hendidura entre gavilanes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

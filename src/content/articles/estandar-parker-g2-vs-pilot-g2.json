@@ -1,0 +1,199 @@
+{
+  "id": 214,
+  "slug": "estandar-parker-g2-vs-pilot-g2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Parker G2 (ISO 12757-2) vs Pilot G2: Por Qué NO Son Compatibles",
+  "metaDescription": "Diferencia entre recambios Parker G2 (ISO 12757-2) y Pilot G2: medidas exactas en milímetros, geometría del tope, compatibilidad real y mejores sustitutos.",
+  "primaryKeyword": "diferencia parker g2 y pilot g2 recambios",
+  "secondaryKeywords": [
+    "diferencia parker g2",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre diferencia parker g2 y pilot g2 recambios",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Estándares de recambios para bolígrafos y rollerballs",
+    "fillingSystem": "Recambios presurizados/pasta (Parker G2) frente a gel/rollerball formato Euro (Pilot G2)",
+    "nibOrRefill": "Parker G2: 98,0 mm de largo × 5,8 mm | Pilot G2: 110,8 mm de largo × 6,2 mm",
+    "idealPaper": "Papel de 70 a 100 g/m² según tinta elegida (pasta híbrida o gel)",
+    "compatibilityAlert": "Pese a compartir las siglas 'G2', un recambio Pilot G2 es 12,8 mm más largo que un Parker G2 y carece de la corona dentada trasera: NO encaja en bolígrafos Parker ni viceversa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1141,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A pesar de compartir el nombre 'G2', el estándar Parker G2 (norma internacional ISO 12757-2) y el recambio Pilot G2 NO son compatibles ni intercambiables. Un recambio Parker G2 mide 98 mm de longitud, tiene un tubo de unos 5,8 mm de diámetro y termina en una corona plástica estriada para el mecanismo de giro o clic; el Pilot G2 mide casi 111 mm, es más grueso (~6,2 mm), posee un resalte delantero para el muelle y su extremo trasero es plano.",
+  "comparisonTable": {
+    "caption": "Medidas y especificaciones exactas: Parker G2 (ISO 12757-2) vs Pilot G2",
+    "headers": [
+      "Especificación",
+      "Estándar Parker G2 (ISO 12757-2)",
+      "Pilot G2 (formato gel largo)"
+    ],
+    "rows": [
+      [
+        "Longitud total",
+        "98,0 mm",
+        "110,8 mm"
+      ],
+      [
+        "Diámetro del cuerpo",
+        "5,8 mm (5,9 mm máx.)",
+        "6,2 mm"
+      ],
+      [
+        "Diámetro de la punta metálica",
+        "2,5 mm",
+        "2,3 mm"
+      ],
+      [
+        "Extremo trasero",
+        "Corona dentada de plástico (engranaje)",
+        "Tubo liso con tapón trasero abierto/plano"
+      ],
+      [
+        "Tipo de tinta habitual",
+        "Pasta aceite, híbrida (EasyFlow) o gel corto",
+        "Tinta gel acuosa de flujo alto"
+      ],
+      [
+        "Compatibilidad cruzada",
+        "Compatible con cientos de bolígrafos (Jotter, Pelikan, Rotring, Tactile Turn)",
+        "Compatible con Pilot G2, G2 Pro, G2 Limited y muchos rollerballs Euro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Schmidt EasyFlow 9000 (Recambio compatible Parker G2)",
+      "badge": "Mejor recambio Parker G2",
+      "bestFor": "Mejorar drásticamente cualquier bolígrafo compatible con estándar Parker G2",
+      "category": "Recambio de tinta híbrida de baja viscosidad",
+      "fillingSystem": "Estándar ISO 12757-2 (Parker G2 de 98 mm)",
+      "nibOrTip": "Punta media (M) o fina (F) en acero inoxidable",
+      "priceRange": "10–15 € (pack)",
+      "keySpecs": [
+        "Tinta híbrida que combina la suavidad del gel con el secado rápido del bolígrafo",
+        "Medidas exactas ISO 12757-2 con corona trasera universal",
+        "Arranque instantáneo sin necesidad de calentar la bola"
+      ],
+      "pros": [
+        "Transforma la sensación de escritura de un Parker Jotter, IM o Sonnet",
+        "Flujo muy denso con mínima presión en la mano",
+        "Compatible con la gran mayoría de bolígrafos EDC y ejecutivos"
+      ],
+      "cons": [
+        "Dura algo menos que un recambio de pasta tradicional de alta viscosidad",
+        "No sirve para bolígrafos Pilot G2 ni rollerballs largos"
+      ],
+      "analysis": "Si tu bolígrafo utiliza el estándar Parker G2, el Schmidt EasyFlow 9000 es una de las mejoras más rentables que existen. Mantiene al milímetro la geometría ISO 12757-2 para que el mecanismo de clic o giro funcione con precisión, pero sustituye la pasta dura por tinta híbrida ultrarrápida.",
+      "queryES": "Schmidt EasyFlow 9000 recambio Parker G2",
+      "queryUS": "Schmidt EasyFlow 9000 Parker G2 refill"
+    },
+    {
+      "name": "Pilot G2 BLS-G2-7 (Recambio original 0.7 mm)",
+      "badge": "Recambio original Pilot G2",
+      "bestFor": "Reponer bolígrafos Pilot G2, Pilot MR Rollerball y cuerpos mecanizados para formato largo",
+      "category": "Recambio de tinta gel de 110,8 mm",
+      "fillingSystem": "Formato propietario Pilot G2 (110,8 mm)",
+      "nibOrTip": "Bola de carburo de tungsteno de 0,7 mm (disponible también en 0,5 y 1,0 mm)",
+      "priceRange": "8–12 € (pack)",
+      "keySpecs": [
+        "Tinta gel pigmentada de color intenso y trazo continuo",
+        "Cuerpo translúcido para controlar el consumo restante",
+        "Compatible con toda la familia Pilot G2, B2P y Metropolitan Rollerball"
+      ],
+      "pros": [
+        "Trazo muy vivo y sin saltos sobre papel de cuaderno",
+        "Recambio económico y fácil de localizar en cualquier papelería",
+        "Acepta intercambio directo con algunos recambios Euro-style (como Pentel EnerGel)"
+      ],
+      "cons": [
+        "Demasiado largo y ancho para cualquier bolígrafo estándar Parker G2",
+        "En calibre 0.7 o 1.0 tarda unos segundos en secar sobre papel satinado"
+      ],
+      "analysis": "El recambio Pilot G2 es el rey indiscutible de los bolígrafos de gel económicos y de muchos bolígrafos EDC mecanizados en titanio diseñados específicamente para su longitud de 111 mm. Conocer su cota exacta evita errores frecuentes al comprar repuestos en línea.",
+      "queryES": "Pilot G2 recambio BLS-G2-7",
+      "queryUS": "Pilot G2 gel ink refill 0.7mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-confusion-nombre-g2",
+      "heading": "El origen de la confusión: dos 'G2' que no tienen relación",
+      "level": 2,
+      "paragraphs": [
+        "En papelería técnica, la coincidencia de siglas provoca devoluciones constantes. Por un lado, 'Parker G2' es la denominación comercial e industrial de la norma ISO 12757-2, creada tras el lanzamiento del Parker Jotter en 1954. Aquí 'G2' identifica un formato de recambio metálico corto de 98 mm que hoy usan cientos de marcas: Parker, Pelikan, Rotring, Kaweco (modelos Sport bolígrafo), Faber-Castell o Monteverde.",
+        "Por otro lado, Pilot lanzó su célebre bolígrafo de tinta gel retráctil bajo el nombre comercial 'G2' (abreviatura de Gel 2ª generación). Su recambio mide casi 111 mm y sigue la familia dimensional japonesa/Euro-rollerball. No comparten ni longitud, ni diámetro, ni geometría de tope."
+      ],
+      "callout": {
+        "label": "Regla visual infalible",
+        "text": "Si el recambio tiene una rueda o corona dentada de plástico en la parte trasera y mide algo menos de 10 cm, es Parker G2. Si es un tubo translúcido liso de más de 11 cm con un escalón metálico o plástico cerca de la punta, es formato Pilot G2."
+      }
+    },
+    {
+      "id": "diferencias-fisicas-impiden-encaje",
+      "heading": "Cuatro diferencias físicas que impiden el intercambio",
+      "level": 2,
+      "paragraphs": [
+        "Incluso intentando forzar el montaje, hay cuatro barreras mecánicas que bloquean la compatibilidad entre ambos formatos:"
+      ],
+      "bullets": [
+        "Longitud (12,8 mm de diferencia): un Pilot G2 sobresale más de un centímetro por detrás en un bolígrafo Parker y no permite enroscar el cuerpo.",
+        "Diámetro del tubo: los 6,2 mm del Pilot G2 no entran en conductos internos mecanizados a 5,9 mm para Parker G2.",
+        "Corona trasera: el mecanismo de giro o clic de muchos bolígrafos Parker engrana directamente con los dientes traseros del recambio para hacerlo rotar un cuarto de vuelta en cada pulsación; un Pilot G2 liso no rotaría ni encajaría.",
+        "Tope del muelle: el resalte frontal del Pilot G2 tiene una distancia y anchura específicas respecto a la punta; en un bolígrafo Parker, la punta ni siquiera saldría por la boquilla o quedaría atascada."
+      ]
+    },
+    {
+      "id": "se-puede-recortar-un-pilot-g2",
+      "heading": "¿Se puede recortar un recambio Pilot G2 para que entre en un Parker?",
+      "level": 2,
+      "paragraphs": [
+        "Algunos usuarios recortan con cúter el extremo trasero de recambios tipo Pilot G2 o Pentel EnerGel para adaptarlos a bolígrafos tácticos de titanio pensados para Parker G2. Sin embargo, en bolígrafos clásicos como el Parker Jotter o el Sonnet, esa modificación suele fallar: el grosor del tubo (6,2 mm) roza en el cono interior y la ausencia de tope trasero hace que el muelle no retorne bien.",
+        "Si tienes un bolígrafo Parker G2 y buscas la sensación fluida del gel, la solución limpia es comprar un recambio gel o híbrido fabricado directamente en formato ISO 12757-2, como el Parker Gel, el Schmidt EasyFlow 9000 o el Monteverde Capless Ceramic Gel."
+      ]
+    },
+    {
+      "id": "que-recambios-si-son-compatibles",
+      "heading": "Alternativas reales compatibles con cada estándar",
+      "level": 2,
+      "paragraphs": [
+        "Para cuerpos diseñados para Parker G2 (98 mm), puedes elegir sin problemas entre Parker QuinkFlow, Schmidt EasyFlow 9000, Schmidt P900, Pelikan 337 Giant, Faber-Castell Ballpoint o Itoya Aquaroller (formato Parker). Todos respetan la norma ISO 12757-2.",
+        "Si tu bolígrafo utiliza formato Pilot G2 (110,8 mm), además de los recambios oficiales Pilot en 0,38, 0,5, 0,7 y 1,0 mm, muchos cuerpos admiten con gran facilidad los Pentel EnerGel (LR7), Zebra Sarasa (JF) o Uni-ball Signo 207/307, aunque conviene comprobar el diámetro exacto de la boca de salida de la punta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El recambio Parker G2 sirve para un bolígrafo Pilot G2?",
+      "answer": "No. Al medir solo 98 mm frente a los 110,8 mm del Pilot G2, el recambio Parker queda corto dentro del cuerpo y el mecanismo retráctil no alcanza a empujar la punta hacia fuera."
+    },
+    {
+      "question": "¿Por qué se llama 'G2' el recambio de Parker si no es de tinta gel?",
+      "answer": "En la nomenclatura europea de recambios de papelería (ISO 12757-2), 'G2' es simplemente el código de tamaño de gran capacidad (Grossraum), muy anterior al lanzamiento de los bolígrafos de gel de Pilot."
+    },
+    {
+      "question": "¿Qué recambio tiene el tacto más parecido al Pilot G2 en tamaño Parker?",
+      "answer": "El Schmidt EasyFlow 9000 (tinta híbrida) y el Monteverde Capless Ceramic Gel (tinta gel en tubo Parker) ofrecen una fluidez y densidad de color muy próximas al Pilot G2 manteniendo las medidas exactas de 98 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

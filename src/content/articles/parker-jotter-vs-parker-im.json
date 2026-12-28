@@ -1,0 +1,272 @@
+{
+  "id": 271,
+  "slug": "parker-jotter-vs-parker-im",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "estilograficas-iniciacion",
+  "title": "Parker Jotter vs Parker IM: Comparativa en Estilográfica y Bolígrafo",
+  "metaDescription": "Comparativa Parker Jotter vs Parker IM: plumín, sistema de carga, ergonomía, recambios y precio en Amazon España y USA/Latam con veredicto claro.",
+  "primaryKeyword": "parker jotter vs parker im",
+  "secondaryKeywords": [
+    "parker jotter",
+    "parker im",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Comparativa directa de decisión entre Parker Jotter y Parker IM",
+  "amazonBrandsModels": [
+    "Parker Jotter",
+    "Parker IM"
+  ],
+  "penSpecBadge": {
+    "category": "Comparativa de gama de entrada e intermedia (Parker)",
+    "fillingSystem": "Cartucho/convertidor propietario Parker (plumas) y recambio Quinkflow G2 (bolígrafos)",
+    "nibOrRefill": "Plumines de acero F/M en ambas; bolas de 0,8 mm (F) y 1,0 mm (M) en bolígrafo",
+    "idealPaper": "Papel de 80 a 100 g/m² para estilográfica; cualquier folio estándar para Quinkflow",
+    "compatibilityAlert": "Tanto la Parker Jotter como la Parker IM estilográfica utilizan exclusivamente cartuchos y convertidores propietarios Parker; los universales no encajan."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1630,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Parker Jotter gana en ligereza, portabilidad y rapidez de uso diario gracias a su perfil delgado (~9,7 mm), su peso pluma y su icónico mecanismo de clic en bolígrafo; es ideal para llevar en agenda o bolsillo y tomar notas breves. La Parker IM vence en ergonomía para sesiones largas, presencia ejecutiva y equilibrio en mano gracias a un cuerpo más ancho (~11,5 mm) y pesado, lo que la convierte en la opción superior si escribes páginas seguidas o buscas un regalo con mayor empaque.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre Parker Jotter y Parker IM (versiones estilográfica y bolígrafo)",
+    "headers": [
+      "Especificación",
+      "Parker Jotter",
+      "Parker IM"
+    ],
+    "rows": [
+      [
+        "Diámetro máximo del cuerpo",
+        "~9,7 mm (perfil fino y cónico)",
+        "~11,5 mm (perfil cilíndrico robusto)"
+      ],
+      [
+        "Peso aproximado (bolígrafo)",
+        "~15 g (acero) / ~11 g (cuerpo plástico)",
+        "~24–28 g (latón lacado o cepillado)"
+      ],
+      [
+        "Peso aproximado (estilográfica)",
+        "~16 g completa (~11 g sin capuchón)",
+        "~29–32 g completa (~19 g sin capuchón)"
+      ],
+      [
+        "Recambio de bolígrafo",
+        "Parker Quinkflow estándar G2",
+        "Parker Quinkflow estándar G2"
+      ],
+      [
+        "Sistema de carga en pluma",
+        "Cartucho Parker corto/largo o convertidor",
+        "Cartucho Parker corto/largo o convertidor"
+      ],
+      [
+        "Sellado del capuchón (pluma)",
+        "A presión; tiende a evaporar algo más rápido",
+        "A presión con ajuste firme; algo mejor sellado"
+      ],
+      [
+        "Rango de precio habitual",
+        "12–25 € (bolígrafo) / 22–32 € (pluma)",
+        "22–38 € (bolígrafo) / 35–55 € (pluma)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Parker Jotter Bolígrafo Acero Inoxidable",
+      "badge": "Rey del bolsillo",
+      "bestFor": "Notas rápidas, agendas pequeñas y uso diario intensivo con clic mecánico fiable",
+      "category": "Bolígrafo retráctil clásico",
+      "fillingSystem": "Recambio Parker Quinkflow G2 (compatible con recambios ISO G2)",
+      "nibOrTip": "Punta media (1,0 mm) o fina (0,8 mm) según lote",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Cuerpo en acero inoxidable cepillado con clip flecha",
+        "Mecanismo de pulsador metálico de alta durabilidad",
+        "Longitud de 128 mm y peso cercano a 15 g"
+      ],
+      "pros": [
+        "Muy resistente y ligero para camisa o cuaderno",
+        "Compatible con recambios estándar Parker G2 (gel e híbridos)",
+        "Precio contenido para un cuerpo metálico"
+      ],
+      "cons": [
+        "Diámetro fino que fatiga en redacciones largas",
+        "Tacto algo resbaladizo si sudan las manos"
+      ],
+      "analysis": "El Jotter de acero inoxidable es la entrada más sensata al catálogo Parker. Destaca por su clic seco y preciso y por aceptar cualquier recambio ISO G2 de gel o baja viscosidad.",
+      "queryES": "parker jotter boligrafo acero inoxidable",
+      "queryUS": "Parker Jotter stainless steel ballpoint pen"
+    },
+    {
+      "name": "Parker Jotter Pluma Estilográfica",
+      "badge": "Compacta y ligera",
+      "bestFor": "Quienes aman la silueta clásica Jotter y quieren una pluma muy ligera para notas breves",
+      "category": "Pluma estilográfica de iniciación",
+      "fillingSystem": "Cartucho propietario Parker o convertidor estándar",
+      "nibOrTip": "Plumín de acero inoxidable en punto F o M",
+      "priceRange": "22–32 €",
+      "keySpecs": [
+        "Silueta cónica clásica con capuchón metálico a presión",
+        "Plumín rígido de acero con flujo moderado",
+        "Peso muy contenido (~11 g sin capuchón)"
+      ],
+      "pros": [
+        "Manejable para manos pequeñas o cuadernos A6",
+        "Estética atemporal reconocible al instante",
+        "Fácil de postear sin desequilibrar la pluma"
+      ],
+      "cons": [
+        "Sección metálica lisa y estrecha algo resbaladiza",
+        "Capuchón poco hermético si pasa semanas parada"
+      ],
+      "analysis": "En estilográfica, la Jotter mantiene la portabilidad pero muestra límites ergonómicos en sesiones largas. Su sección estrecha y flujo contenido funcionan mejor para apuntes rápidos.",
+      "queryES": "parker jotter pluma estilografica",
+      "queryUS": "Parker Jotter fountain pen"
+    },
+    {
+      "name": "Parker IM Bolígrafo",
+      "badge": "Mejor ergonomía",
+      "bestFor": "Reuniones, firmas frecuentes y usuarios que prefieren un bolígrafo con cuerpo ancho y peso sólido",
+      "category": "Bolígrafo ejecutivo de gama media",
+      "fillingSystem": "Recambio Parker Quinkflow G2",
+      "nibOrTip": "Punta media (1,0 mm) de fábrica",
+      "priceRange": "22–35 €",
+      "keySpecs": [
+        "Cuerpo de latón lacado o cepillado con adornos metálicos",
+        "Diámetro de ~11,5 mm más cómodo para la pinza",
+        "Peso equilibrado entre 24 y 28 gramos"
+      ],
+      "pros": [
+        "Mucho más cómodo que el Jotter en sesiones de más de 15 minutos",
+        "Presencia profesional superior en estuche de regalo",
+        "Comparte los mismos recambios Quinkflow que el Jotter"
+      ],
+      "cons": [
+        "Menos discreto para trabillas elásticas estrechas",
+        "Cuesta casi el doble ofreciendo la misma tinta de serie"
+      ],
+      "analysis": "El Parker IM bolígrafo justifica su precio por el chasis y la ergonomía. Comparte el recambio Quinkflow del Jotter, pero el mayor grosor del barril reduce la tensión en el pulgar.",
+      "queryES": "parker im boligrafo",
+      "queryUS": "Parker IM ballpoint pen"
+    },
+    {
+      "name": "Parker IM Pluma Estilográfica",
+      "badge": "Ganadora en pluma",
+      "bestFor": "Escritura prolongada, uso diario en despacho y regalo profesional por debajo de 60 euros",
+      "category": "Pluma estilográfica de latón",
+      "fillingSystem": "Cartucho propietario Parker o convertidor (suele incluir cartucho azul/negro)",
+      "nibOrTip": "Plumín de acero inoxidable tallado en flecha (F o M)",
+      "priceRange": "35–55 €",
+      "keySpecs": [
+        "Construcción robusta en latón con sección más ancha",
+        "Plumín de acero firme con buen arranque",
+        "Presentación habitual en estuche rígido Parker"
+      ],
+      "pros": [
+        "Ergonomía superior a la Jotter para escribir varias páginas",
+        "Peso asentado que evita apretar contra el papel",
+        "Acabados sobrios en negro mate, azul y acero"
+      ],
+      "cons": [
+        "Resulta algo cabezona si posteas el capuchón atrás",
+        "El convertidor suele venderse por separado"
+      ],
+      "analysis": "En estilográfica, la Parker IM se impone con claridad sobre la Jotter. Su sección generosa evita calambres y el peso del latón ayuda a deslizar sin presión adicional: es una pluma pensada para escritorio.",
+      "queryES": "parker im pluma estilografica",
+      "queryUS": "Parker IM fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-dimensiones-peso-mano",
+      "heading": "1. Ergonomía real: grosor del barril, peso y fatiga al escribir",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten fabricante y filosofía de diseño sobrio, la Parker Jotter y la Parker IM pertenecen a categorías ergonómicas distintas. La Jotter nació como un instrumento ágil de bolsillo: su diámetro ronda los 9,7 mm en la zona media y se estrecha hacia la punta, obligando a cerrar más la pinza entre pulgar e índice.",
+        "La Parker IM, en cambio, parte de un cuerpo cilíndrico de latón de unos 11,5 mm con un peso que prácticamente duplica al de la Jotter. Esa diferencia de 10 a 15 gramos extra y dos milímetros de grosor cambia por completo la mecánica de escritura: en la IM la mano descansa más abierta, mientras que en la Jotter predomina la agilidad para anotar rápido.",
+        "Si tienes manos medianas o grandes, o sueles redactar informes y diarios durante más de veinte minutos, la IM evita la tensión en el tendón del pulgar. Si buscas un bolígrafo que desaparezca en el bolsillo de la camisa o en la trabilla de una agenda Moleskine, la Jotter sigue siendo imbatible."
+      ]
+    },
+    {
+      "id": "plumin-vs-recambio-experiencia-escritura",
+      "heading": "2. Experiencia de escritura: estilográfica frente a bolígrafo",
+      "level": 2,
+      "paragraphs": [
+        "En versión bolígrafo, el rendimiento de escritura entre ambos modelos es idéntico de fábrica porque ambos montan el recambio Parker Quinkflow de formato G2. Se trata de una tinta de viscosidad media-baja muy fiable en papel normal, aunque menos intensa y fluida que un recambio de gel puro o híbrido japonés. La ventaja es que puedes sustituirlo en ambos modelos por alternativas compatibles como Schmidt EasyFlow 9000 o Schneider Slider.",
+        "En versión estilográfica la brecha sí se nota. La Jotter estilográfica monta un plumín pequeño en una sección estrecha y lisa; cumple bien para firmas y notas cortas, pero el capuchón tiende a dejar secar ligeramente el alimentador si pasa una semana guardada.",
+        "La IM estilográfica ofrece un plumín de acero de mayor presencia visual, con una sección más ancha que facilita mantener el ángulo correcto sobre el papel. En ambos casos los puntos europeos F y M de Parker son algo más contenidos que los de Lamy, situándose en un término medio muy apto para papel de oficina."
+      ],
+      "bullets": [
+        "En bolígrafo, el clic de la Jotter es más nítido y ligero; el de la IM tiene un recorrido más amortiguado y pesado.",
+        "En pluma, la Jotter agradece usarse posteada por su ligereza; la IM se siente mejor equilibrada sin el capuchón atrás."
+      ]
+    },
+    {
+      "id": "materiales-acabados-durabilidad",
+      "heading": "3. Materiales, acabados y durabilidad a largo plazo",
+      "level": 2,
+      "paragraphs": [
+        "La Parker Jotter ofrece versiones con barril inferior en plástico ABS y capuchón de acero (Jotter Originals/Core), y versiones íntegramente en acero inoxidable. Para durabilidad real frente a caídas y roces con llaves, la versión Steel es muy superior y resiste años sin pelarse.",
+        "La Parker IM emplea base de latón recubierta con lacas satinadas, mates o cepilladas. Esto le otorga un tacto cálido y un acabado más lujoso para regalo, pero las lacas mates negras o de color pueden marcarse con el tiempo si conviven sueltas en una mochila junto a objetos metálicos.",
+        "En cuanto a consumibles, recuerda que ambas estilográficas exigen cartuchos Parker (cortos o largos) o el convertidor propietario de la marca. Ninguna acepta cartuchos universales cortos."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-segun-uso",
+      "heading": "4. Veredicto directo: cuándo elegir Jotter y cuándo elegir IM",
+      "level": 2,
+      "paragraphs": [
+        "Elige Parker Jotter si buscas un bolígrafo compacto para llevar encima todo el día, si prefieres un instrumento ligero que no abulte en el estuche o si quieres gastar menos de 20 euros en un clásico eterno con recambios fáciles de encontrar en cualquier papelería.",
+        "Elige Parker IM si vas a comprar una pluma estilográfica de entrada con buena ergonomía, si buscas un bolígrafo con cuerpo ancho para sesiones de escritura largas o si necesitas hacer un regalo profesional con mejor presencia física y estuche más vistoso."
+      ],
+      "callout": {
+        "label": "Atajo de decisión",
+        "text": "Para bolígrafo de batalla diario: Parker Jotter Acero. Para pluma estilográfica de escritorio o regalo elegante por menos de 50 €: Parker IM."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra antes de elegir entre Parker Jotter e IM",
+    "paragraphs": [
+      "Antes de añadir cualquiera de los dos modelos al carrito en Amazon, revisa dos detalles que suelen pasar desapercibidos en las fichas de producto: el grosor de punta incluido y el formato del paquete. En los bolígrafos Parker, la mayoría de unidades vienen con recambio azul o negro en punta Media (1,0 mm); si tienes letra pequeña, añade al mismo pedido un paquete de recambios Quinkflow en punta Fina (0,8 mm).",
+      "En el caso de las estilográficas, verifica en el título si el plumín es F (Fino) o M (Medio). La Parker IM suele enviarse con punto M por defecto, muy suave pero algo generoso en folios finos. Si planeas usar tinta de tintero desde el primer día, recuerda incluir un convertidor Parker de pistón o rosca, ya que la caja estándar incluye únicamente uno o dos cartuchos desechables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Usan el mismo recambio el bolígrafo Parker Jotter y el Parker IM?",
+      "answer": "Sí. Ambos emplean el recambio estándar Parker Quinkflow tipo G2, por lo que son 100 % intercambiables entre sí y compatibles con recambios ISO G2 de otras marcas."
+    },
+    {
+      "question": "¿Se puede usar la Parker Jotter XL como alternativa intermedia?",
+      "answer": "Sí. La Parker Jotter XL aumenta aproximadamente un 7 % el diámetro y la longitud respecto a la Jotter clásica, acercándose en grosor a la IM pero manteniendo el mecanismo de clic y el diseño cónico del Jotter."
+    },
+    {
+      "question": "¿Qué plumín es mejor para empezar en la Parker IM: F o M?",
+      "answer": "El punto F es más versátil si escribes en cuadernos estándar o agendas; el punto M ofrece una sensación más sedosa y luce más la tinta si firmas documentos o escribes en papel de 90 g/m² o superior."
+    },
+    {
+      "question": "¿Aceptan cartuchos universales las estilográficas Parker?",
+      "answer": "No. Tanto la Parker Jotter como la Parker IM tienen una boquilla propietaria más ancha y solo funcionan con cartuchos o convertidores de la marca Parker."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

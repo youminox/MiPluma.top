@@ -1,0 +1,203 @@
+{
+  "id": 142,
+  "slug": "unidades-plumin-bock-vs-jowo-compatibilidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Plumines Bock vs JoWo (#5 y #6): Guía de Intercambio y Compatibilidad",
+  "metaDescription": "Guía práctica sobre plumines bock vs jowo compatibilidad: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "plumines bock vs jowo compatibilidad",
+  "secondaryKeywords": [
+    "plumines bock vs",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre plumines bock vs jowo compatibilidad",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Ingeniería de plumines e intercambio modular",
+    "fillingSystem": "Compatible con unidades roscadas #5 y #6 (Bock 060/250 y JoWo #5/#6)",
+    "nibOrRefill": "Diámetro de alimentador de 5 mm (#5) y 6 mm (#6)",
+    "idealPaper": "Papel satinado de 90 g/m² para evaluar flujo y suavidad tras el cambio",
+    "compatibilityAlert": "Aunque ambos usen alimentadores de 6 mm, las carcasas roscadas de Bock 250 y JoWo #6 NO son intercambiables entre sí: tienen distinto paso de rosca y curvatura."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1250,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las unidades roscadas completas de Bock y JoWo no son intercambiables entre sí porque emplean pasos de rosca y carcasas diferentes, incluso cuando ambas comparten diámetro #5 (5 mm) o #6 (6 mm). Sin embargo, en muchas plumas puedes extraer solo el plumín metálico desnudo del alimentador, aunque JoWo tiene una curvatura más plana y algo más de longitud expuesta que Bock, lo que exige comprobar el ajuste con cuidado.",
+  "comparisonTable": {
+    "caption": "Especificaciones técnicas de las familias más comunes de Bock y JoWo",
+    "headers": [
+      "Fabricante y Serie",
+      "Diámetro alimentador",
+      "Rosca carcasa",
+      "Marcas representativas",
+      "Carácter del trazo"
+    ],
+    "rows": [
+      [
+        "Bock 060 (#5 corto)",
+        "5,0 mm",
+        "M6,4 × 0,5",
+        "Kaweco Sport (AL/Brass/Steel), Lilliput",
+        "Elástico y ligeramente húmedo"
+      ],
+      [
+        "Bock 250 (#6 estándar)",
+        "6,0 mm",
+        "M7,9 × 0,6",
+        "Karas Kustoms, Visconti (algunas), Gravitas",
+        "Suave, con ligera amortiguación"
+      ],
+      [
+        "JoWo #5",
+        "5,0 mm",
+        "M6,5 × 0,5",
+        "TWSBI (algunos modelos adaptados), Faber-Castell (e-motion)",
+        "Rígido, preciso y consistente"
+      ],
+      [
+        "JoWo #6",
+        "6,0 mm",
+        "M7,4 × 0,5",
+        "Opus 88 (Omar/Demo), Esterbrook Estie, Franklin-Christoph",
+        "Firme, fiable y muy uniforme"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plumín de recambio Kaweco Bock 060 (Acero o Negro)",
+      "badge": "Estándar Bock #5",
+      "bestFor": "Cambiar el grosor en Kaweco AL Sport, Brass Sport, Steel Sport o Supra",
+      "category": "Unidad roscada completa Bock 060",
+      "fillingSystem": "Unidad completa con carcasa, alimentador y plumín",
+      "nibOrTip": "Acero inoxidable (EF, F, M, B, BB)",
+      "priceRange": "13–18 €",
+      "keySpecs": [
+        "Unidad roscada lista para desenroscar y sustituir en segundos",
+        "Compatible con modelos metálicos Kaweco y Supra (no Classic Sport pegado)",
+        "Alimentador plástico de 5 mm con canal capilar equilibrado"
+      ],
+      "pros": [
+        "Cambio limpio sin tirar del plumín ni arriesgar las aletas",
+        "Gran variedad de puntos desde EF hasta BB",
+        "Precio contenido para experimentar con trazos anchos"
+      ],
+      "cons": [
+        "No encaja en plumas con rosca JoWo #5",
+        "En la Kaweco Classic Sport de plástico el conjunto suele ir a presión sin rosca"
+      ],
+      "analysis": "La unidad Bock 060 que monta Kaweco en sus modelos metálicos es la puerta de entrada más sencilla al mundo de los plumines intercambiables. Basta con desenroscar la unidad vieja sujetando suavemente los laterales del plumín y enroscar la nueva, sin herramientas ni ajustes complejos.",
+      "queryES": "plumin recambio Kaweco Sport",
+      "queryUS": "Kaweco replacement nib unit Bock 060"
+    },
+    {
+      "name": "Lupa de joyero 10x / 20x con luz LED para ajuste de plumines",
+      "badge": "Herramienta de verificación",
+      "bestFor": "Comprobar la alineación de los gavilanes tras intercambiar un plumín",
+      "category": "Óptica de inspección para estilográficas",
+      "fillingSystem": "No aplica (diagnóstico visual del punto de iridio)",
+      "nibOrTip": "Aumento 10x triplete acromático",
+      "priceRange": "10–18 €",
+      "keySpecs": [
+        "Lente de vidrio óptico sin distorsión en los bordes",
+        "Iluminación LED integrada para ver el corte entre gavilanes",
+        "Cuerpo metálico plegable de bolsillo"
+      ],
+      "pros": [
+        "Detecta al instante si un gavilán ha quedado más alto tras un cambio",
+        "Imprescindible antes de intentar pulir o ajustar cualquier plumín",
+        "Útil para inspeccionar grietas en alimentadores o carcasas"
+      ],
+      "cons": [
+        "Los modelos de 30x o 40x tienen distancia focal muy incómoda",
+        "Requiere algo de práctica para enfocar sin tocar la tinta"
+      ],
+      "analysis": "Cada vez que extraes un plumín desnudo de su alimentador para probar compatibilidades entre fabricantes, es habitual que los gavilanes se desalineen unas décimas de milímetro. Una lupa 10x te permite verificar al segundo que el punto de iridio apoya plano sobre el papel antes de dar por fallido el intercambio.",
+      "queryES": "lupa joyero 10x led pluma estilografica",
+      "queryUS": "10x jeweler loupe LED fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-carcasa-roscada-vs-plumin-desnudo",
+      "heading": "Unidad roscada completa frente a plumín desnudo: la regla de oro",
+      "level": 2,
+      "paragraphs": [
+        "Peter Bock y JoWo son los dos grandes fabricantes alemanes que suministran plumines a la mayoría de marcas independientes y boutique del mundo. Cuando hablamos de compatibilidad, conviene separar dos conceptos que suelen mezclarse: la unidad completa (carcasa roscada + alimentador + plumín) y el plumín metálico suelto.",
+        "A nivel de unidad completa, Bock y JoWo son incompatibles por diseño. Una carcasa Bock 250 (#6) tiene una rosca M7,9 × 0,6 que jamás enroscará en una boquilla fresada para JoWo #6 (M7,4 × 0,5). Forzar una rosca en la otra dañará de forma irreversible el interior de la boquilla de resina o metal."
+      ],
+      "callout": {
+        "label": "Regla práctica de taller",
+        "text": "Nunca fuerces una unidad roscada si notas resistencia en la primera vuelta. Si tu pluma acepta JoWo #6, solo puedes enroscar carcasas JoWo #6 o adaptadores específicos como los de Flexible Nib Factory."
+      }
+    },
+    {
+      "id": "intercambio-plumin-suelto-curvatura",
+      "heading": "Qué ocurre al intercambiar solo el plumín metálico (#5 y #6)",
+      "level": 2,
+      "paragraphs": [
+        "Si en lugar de enroscar la carcasa extraes únicamente la lámina metálica del plumín tirando en recto junto al alimentador, las posibilidades aumentan, pero no son universales. Muchos usuarios colocan un plumín JoWo #6 sobre un alimentador Bock 250 o viceversa, aunque el ajuste rara vez es idéntico al de fábrica.",
+        "Ten en cuenta estas diferencias geométricas:"
+      ],
+      "bullets": [
+        "Curvatura de la base: los plumines JoWo #6 tienen una curvatura ligeramente más plana y unos hombros algo más estrechos en la zona oculta que los Bock 250.",
+        "Longitud total: un JoWo #6 mide aproximadamente 35 mm de largo frente a los 34–35 mm del Bock 250, pero la posición del respiradero y la caída hacia la punta cambian la altura dentro del capuchón.",
+        "Grosor de la chapa: en carcasas muy ajustadas, meter un plumín décimas más grueso puede apretar en exceso el alimentador e impedir que suba la tinta."
+      ]
+    },
+    {
+      "id": "marcas-que-usan-bock-o-jowo",
+      "heading": "Qué marcas montan Bock y cuáles utilizan JoWo de serie",
+      "level": 2,
+      "paragraphs": [
+        "Identificar qué fabricante equipa tu estilográfica te ahorra devoluciones innecesarias al comprar recambios. En el ecosistema JoWo #6 se sitúan marcas como Opus 88 (en sus modelos Omar y Demonstrator), Esterbrook (Estie), Franklin-Christoph, Conklin, Monteverde, Edison Pen Co. y Goulet. En JoWo #5 destacan Opus 88 Koloro o Faber-Castell (con carcasas personalizadas).",
+        "Por su parte, Bock 060 (#5) es el estándar de Kaweco en todas sus Sport metálicas, Student y Dia2, mientras que Bock 250 (#6) aparece en Karas Kustoms, Ranga, Gravitas, Namisu y algunas ediciones de Visconti o Leonardo (aunque Leonardo migró gran parte de su catálogo reciente a JoWo #6)."
+      ]
+    },
+    {
+      "id": "como-desmontar-y-probar-sin-danar",
+      "heading": "Cómo desmontar y verificar un cambio de plumín con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar nada, limpia y seca por completo la boquilla para evitar que la tinta resbale en tus dedos. Si tu pluma usa unidad roscada, sujeta el plumín y el alimentador entre el pulgar y el índice formando una pinza plana —nunca aprietes por los lados finos de las aletas del alimentador— y gira suavemente en sentido antihorario.",
+        "Si necesitas extraer el plumín desnudo de su carcasa, usa una banda de goma o un trozo de cámara de bicicleta para mejorar el agarre y tira siempre en línea recta, sin balancear hacia arriba o abajo. Al montar el nuevo conjunto, comprueba con una lupa 10x que la hendidura del plumín quede centrada sobre el canal central del alimentador y verifica que el capuchón cierra sin golpear la punta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un plumín JoWo #6 suelto en una pluma con alimentador Bock 250?",
+      "answer": "En muchos casos encaja físicamente al compartir diámetro de 6 mm, pero depende de la tolerancia de la carcasa. Si queda demasiado apretado puede estrangular el flujo, y si queda holgado puede gotear; es una adaptación experimental que requiere ajuste."
+    },
+    {
+      "question": "¿Cómo sé si mi pluma lleva plumín #5 o #6 sin desmontarla?",
+      "answer": "Mide con una regla o calibre el ancho de la base del alimentador justo donde entra en la boquilla: si mide alrededor de 5 mm es un #5; si mide alrededor de 6 mm es un #6. La longitud expuesta del plumín también orienta: ~18–20 mm en #5 frente a ~23–24 mm en #6."
+    },
+    {
+      "question": "¿Qué diferencia de sensación al escribir hay entre Bock y JoWo?",
+      "answer": "En términos generales, los plumines de acero Bock ofrecen una sensación ligeramente más elástica o amortiguada y un flujo algo más generoso, mientras que JoWo destaca por un control de calidad muy uniforme, tacto más firme y trazos muy consistentes."
+    },
+    {
+      "question": "¿Los plumines de TWSBI Eco o Lamy Safari son compatibles con Bock o JoWo?",
+      "answer": "No de forma directa. Lamy usa su propio sistema propietario Z50 deslizante sobre raíles. TWSBI utiliza plumines fabricados por JoWo, pero con medidas y curvaturas específicas (por ejemplo, el de la Eco es más cercano a un #5 corto propio, mientras que la Vac700R sí monta un #6 estándar)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

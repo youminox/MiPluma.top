@@ -1,0 +1,203 @@
+{
+  "id": 100,
+  "slug": "como-usar-tintas-shimmer-sin-atascar-pluma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "Cómo Usar Tintas Shimmer (con Partículas Brillantes) Sin Atascar el Alimentador",
+  "metaDescription": "Aprende cómo usar tintas shimmer sin atascar tu pluma estilográfica: elección del plumín, agitado correcto, papel ideal y protocolo de limpieza paso a paso.",
+  "primaryKeyword": "como usar tintas shimmer sin atascar pluma",
+  "secondaryKeywords": [
+    "como usar tintas",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como usar tintas shimmer sin atascar pluma",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Tintas con partículas de mica en suspensión",
+    "fillingSystem": "Convertidor desmontable o émbolo transparente (evitar sacos de látex)",
+    "nibOrRefill": "Plumín M generoso, B, BB o Stub 1.1 mm con alimentador húmedo",
+    "idealPaper": "Papel satinado de baja absorción (Tomoe River, Rhodia 80 g/m², Midori MD)",
+    "compatibilityAlert": "No cargues tintas shimmer en plumas vintage, plumines EF japoneses ni sistemas con saco de goma opaco difíciles de enjuagar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1334,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar tintas shimmer sin atascar el alimentador, combina tres factores: un plumín ancho y húmedo (M generoso, B o Stub 1.1 mm), una pluma fácil de desmontar (como una TWSBI ECO o una con convertidor estándar) y agitar suavemente tanto el tintero antes de cargar como la propia pluma cada dos o tres líneas escritas. Si dejas la pluma sin uso más de una semana o usas un punto EF seco, la mica precipitará y bloqueará los canales capilares.",
+  "comparisonTable": {
+    "caption": "Comportamiento de las tintas shimmer según el tipo de plumín y alimentador",
+    "headers": [
+      "Punto de plumín",
+      "Riesgo de atasco",
+      "Visibilidad del brillo",
+      "Recomendación de uso"
+    ],
+    "rows": [
+      [
+        "EF / F japonés",
+        "Muy alto",
+        "Mínima (apenas pasa mica)",
+        "Evitar salvo tintas muy fluidas y uso diario"
+      ],
+      [
+        "F europeo / M seco",
+        "Medio-alto",
+        "Discreta e irregular",
+        "Solo con agitado constante y limpieza semanal"
+      ],
+      [
+        "M húmedo / B (Broad)",
+        "Bajo",
+        "Alta y uniforme",
+        "Equilibrio ideal para correspondencia y diarios"
+      ],
+      [
+        "Stub 1.1 mm / 1.5 mm",
+        "Muy bajo",
+        "Máxima (charco amplio)",
+        "Mejor opción para exhibir mica y sombreado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jacques Herbin 1670 Emerald of Chivor",
+      "badge": "Referencia clásica",
+      "bestFor": "Lograr brillo dorado intenso junto a un sombreado verde petróleo con reflejo rojo",
+      "category": "Tinta shimmer de alta saturación en tintero de 50 ml",
+      "fillingSystem": "Compatible con plumas estilográficas de flujo medio a húmedo",
+      "nibOrTip": "Recomendada para puntos M, B y Stub 1.1 mm",
+      "priceRange": "22–28 €",
+      "keySpecs": [
+        "Frasco de cristal pesado de 50 ml con boca ancha",
+        "Partículas doradas muy finas en suspensión",
+        "Base cromática compleja con sheen rojizo en papel satinado"
+      ],
+      "pros": [
+        "Partícula de mica más fina y homogénea que la media del mercado",
+        "Flujo generoso que ayuda a arrastrar el brillo sin resecarse rápido",
+        "Tintero elegante con tapón sellado en cera"
+      ],
+      "cons": [
+        "La boca del frasco puede manchar los dedos si baja el nivel",
+        "Requiere papel poco poroso para mostrar todo su carácter"
+      ],
+      "analysis": "La serie 1670 de Jacques Herbin demostró que una tinta cargada de mica dorada podía comportarse con nobleza dentro de una estilográfica moderna. Su secreto reside en el tamaño contenido de la partícula y en una fórmula base bastante lubricada, lo que reduce los bloqueos repentinos si la usas en un plumín amplio.",
+      "queryES": "tinta j herbin 1670 emerald of chivor",
+      "queryUS": "Jacques Herbin 1670 Emerald of Chivor fountain pen ink"
+    },
+    {
+      "name": "Pera de Limpieza (Bulb Syringe) para Estilográficas",
+      "badge": "Accesorio imprescindible",
+      "bestFor": "Expulsar partículas de mica atrapadas en los canales del alimentador en segundos",
+      "category": "Herramienta de mantenimiento y lavado a presión suave",
+      "fillingSystem": "Encaja directamente en la boquilla de cartucho o convertidor",
+      "nibOrTip": "Universal para secciones estándar e internacionales",
+      "priceRange": "6–10 €",
+      "keySpecs": [
+        "Silicona flexible de grado médico de 60 ml",
+        "Boquilla cónica recortable según el diámetro de la sección",
+        "Permite generar flujo continuo de agua tibia sin dañar las aletas"
+      ],
+      "pros": [
+        "Ahorra decenas de ciclos lentos de carga y descarga con el convertidor",
+        "Limpia a fondo el canal interior donde se acumula la mica",
+        "Coste mínimo y vida útil prácticamente indefinida"
+      ],
+      "cons": [
+        "No sirve para plumas de émbolo integrado sin desmontar el conjunto del plumín"
+      ],
+      "analysis": "Cuando trabajas con tintas shimmer, el enjuague pasivo bajo el grifo no basta porque las laminillas de mica se adhieren a las paredes microscópicas del alimentador. Una pera de limpieza aplica una columna constante de agua a baja presión que arrastra esos sedimentos en menos de un minuto.",
+      "queryES": "pera limpieza oidos goma mantenimiento pluma estilografica",
+      "queryUS": "ear bulb syringe fountain pen cleaning"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-atascan-tintas-shimmer",
+      "heading": "Por qué se atascan las tintas shimmer en el alimentador",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los colorantes disueltos de una tinta convencional, las tintas shimmer incorporan pigmentos sólidos en suspensión, habitualmente mica recubierta de óxidos metálicos. Estas laminillas microscópicas no se disuelven en el agua: flotan temporalmente y, por gravedad, tienden a depositarse en el fondo del depósito o en los recodos del alimentador.",
+        "El alimentador de una estilográfica funciona por capilaridad a través de hendiduras muy estrechas (a menudo de entre 0,1 y 0,2 mm) y aletas laterales que regulan el intercambio de aire y tinta. Cuando dejas la pluma en reposo horizontal o vertical, la mica sedimenta formando un tapón físico en la entrada del canal o entre los gavilanes del plumín."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Una tinta shimmer no es lo mismo que una tinta con sheen (reflejo metálico por exceso de colorante disuelto). El sheen nunca atasca físicamente el alimentador; el shimmer sí puede hacerlo si la partícula no circula."
+      }
+    },
+    {
+      "id": "elegir-pluma-y-plumin-adecuados",
+      "heading": "Qué pluma y qué plumín elegir antes de cargar brillo",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente consiste en cargar una tinta brillante en una estilográfica de trazo extrafino o en una pieza difícil de limpiar. Cuanto más estrecha es la abertura entre gavilanes y más seco el flujo, antes se acumularán las partículas detrás de la punta de iridio.",
+        "Lo más sensato es reservar estas tintas para plumas económicas o de gama media con cuerpo transparente (demonstrator) y alimentador de plástico desmontable por fricción, o bien modelos con convertidor estándar. Así puedes vigilar cuánta mica queda en suspensión y desarmar la sección si hace falta."
+      ],
+      "bullets": [
+        "Plumines recomendados: M europeo generoso, Broad (B), Double Broad (BB) y Stub 1.1 mm.",
+        "Alimentadores ideales: canales amplios y flujo húmedo (por ejemplo TWSBI ECO, Kaweco Perkeo o Lamy Safari con plumín B/1.1).",
+        "Plumas a evitar: modelos vintage con saco de látex, sistemas de vacío complejos o plumines con alimentador de ebonita muy ajustado que no quieras desmontar."
+      ]
+    },
+    {
+      "id": "tecnica-carga-y-escritura-sin-sedimentos",
+      "heading": "Técnica de carga y escritura para mantener la mica en suspensión",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir el tintero, agita el frasco suavemente con movimientos circulares o inviértelo un par de veces hasta que no quede capa metálica adherida al cristal inferior. Nunca lo sacudas con violencia como una coctelera, porque llenarás el cuello de burbujas que falsean la carga del convertidor.",
+        "Una vez cargada la pluma, el secreto durante la sesión de escritura es rotarla con suavidad entre los dedos (un par de giros suaves en horizontal, sin sacudir hacia abajo para no salpicar tinta dentro del capuchón) cada dos o tres líneas. Si notas que el brillo desaparece y el trazo sale plano, significa que la mica se ha quedado atrás en el depósito; basta con voltear la pluma un segundo para redistribuirla."
+      ],
+      "bullets": [
+        "Guarda la pluma en posición horizontal si vas a retomarla al día siguiente.",
+        "Si la vas a dejar parada más de cinco días, vacíala: no dejes tinta shimmer evaporándose dentro del alimentador.",
+        "Si un trazo se interrumpe de golpe, pasa una lámina de latón muy fina (0,05 mm) o un trozo de papel absorbente limpio por la hendidura del plumín antes de forzar la escritura."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-profunda",
+      "heading": "Protocolo de limpieza tras usar tinta con partículas",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar una carga de tinta shimmer, el agua corriente del grifo rara vez elimina el 100 % de los destellos. Es habitual cargar después una tinta azul limpia y seguir viendo partículas doradas durante las dos primeras páginas si no se realiza un lavado metódico.",
+        "Empieza expulsando la tinta sobrante con el convertidor y enjuagando con agua tibia (nunca caliente, para no deformar alimentadores de plástico ni ablandar pegamentos). Después, acopla una pera de limpieza con agua y una gota mínima de detergente lavavajillas neutro por cada vaso de agua, y haz pasar el líquido a presión suave desde la parte trasera de la sección hasta que salga totalmente cristalino."
+      ],
+      "bullets": [
+        "Si tu pluma permite extraer plumín y alimentador por fricción (como TWSBI o Lamy), lávalos bajo un chorro suave frotando las aletas con un cepillo de dientes blando dedicado solo a esto.",
+        "Aclara siempre con agua limpia final y deja secar las piezas sobre papel absorbente durante al menos 12 horas.",
+        "No uses alcohol, acetona ni limpiadores con amoníaco sobre cuerpos de resina, acrílico o alimentadores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las tintas shimmer pueden estropear de forma permanente una pluma estilográfica?",
+      "answer": "No dañan químicamente el acero, el oro ni el plástico de las plumas modernas, porque sus partículas de mica son inertes. El único problema real es el atasco mecánico si dejas que la tinta se seque por completo durante meses dentro de un alimentador que no se puede desmontar."
+    },
+    {
+      "question": "¿Sirve una tinta shimmer para escribir todos los días en la oficina o en clase?",
+      "answer": "Resulta poco práctica para tomar apuntes rápidos o firmar documentos formales, ya que requiere puntos anchos, papel de cierta calidad para no traspasar y agitado periódico. Brilla mucho más en correspondencia personal, diarios, títulos o tarjetas."
+    },
+    {
+      "question": "¿Qué hago si mi pluma se ha atascado por completo con tinta shimmer?",
+      "answer": "Desmonta el convertidor y deja la sección sumergida en un vaso con agua tibia y una gota de jabón líquido durante 2 o 3 horas. Luego enjuaga con una pera de limpieza y, si la pluma lo permite, extrae el alimentador para limpiar el canal central con un cepillo suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

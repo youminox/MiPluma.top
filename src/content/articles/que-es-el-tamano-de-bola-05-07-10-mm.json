@@ -1,0 +1,205 @@
+{
+  "id": 274,
+  "slug": "que-es-el-tamano-de-bola-05-07-10-mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Grosor de Punta en Bolígrafos (0.38, 0.5, 0.7 y 1.0 mm): Cuál Elegir",
+  "metaDescription": "Guía práctica sobre grosor punta boligrafo 0.5 0.7 1.0 mm: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "grosor punta boligrafo 0.5 0.7 1.0 mm",
+  "secondaryKeywords": [
+    "grosor punta boligrafo",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre grosor punta boligrafo 0.5 0.7 1.0 mm",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Calibres de bola en bolígrafos, híbridos, gel y rollerballs",
+    "fillingSystem": "Recambios presurizados, estándar ISO G2, tipo Euro-style y gel japonés",
+    "nibOrRefill": "Bolas de carburo de tungsteno de 0,38 mm, 0,5 mm, 0,7 mm y 1,0 mm",
+    "idealPaper": "Papel de 70–80 g/m² para 0,38/0,5 mm; 90 g/m² o superior para gel/roller de 0,7–1,0 mm",
+    "compatibilityAlert": "El diámetro de la bola (0,7 mm) no equivale al ancho real de la línea en papel: un bolígrafo clásico de 1,0 mm deja un trazo más fino (~0,45 mm) que un gel o rollerball de 0,7 mm (~0,55 mm)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño 0.38, 0.5, 0.7 y 1.0 mm indica el diámetro físico de la esfera metálica alojada en la punta, no el ancho exacto de la tinta sobre el papel. En tinta de aceite tradicional o híbrida, 0.7 mm (F/M) es el punto más equilibrado para uso diario y 1.0 mm (M/B) ofrece máxima suavidad para firmar; en tinta gel o rollerball líquido, 0.5 mm ya produce un trazo limpio equivalente a un 0.7–0.8 mm de bolígrafo clásico, siendo 0.38 mm la opción técnica para letra minúscula y cuadrículas estrechas.",
+  "comparisonTable": {
+    "caption": "Relación entre diámetro de bola, trazo real aproximado y tipo de tinta",
+    "headers": [
+      "Diámetro de bola",
+      "Trazo real (aceite/híbrida)",
+      "Trazo real (gel/rollerball)",
+      "Sensación al deslizar",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "0.38 mm (EF)",
+        "~0,22 – 0,28 mm",
+        "~0,30 – 0,35 mm",
+        "Algo áspera; exige buen ángulo",
+        "Agendas de bolsillo, kanjis, tablas densas"
+      ],
+      [
+        "0.5 mm (F)",
+        "~0,30 – 0,35 mm",
+        "~0,38 – 0,45 mm",
+        "Precisa, con ligera resistencia",
+        "Apuntes universitarios, letra pequeña, oficina"
+      ],
+      [
+        "0.7 mm (M)",
+        "~0,38 – 0,45 mm",
+        "~0,50 – 0,58 mm",
+        "Suave y fluida sin excesos",
+        "Uso diario polivalente, formularios, notas"
+      ],
+      [
+        "1.0 mm (B)",
+        "~0,45 – 0,55 mm",
+        "~0,65 – 0,80 mm",
+        "Muy sedosa, cero arrastre",
+        "Firmas, escritura rápida, letra grande"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Uni-ball Jetstream SXN-150 / RT (0.5, 0.7 y 1.0 mm)",
+      "badge": "Referencia híbrida",
+      "bestFor": "Comparar con precisión cómo cambia el flujo en tinta híbrida de baja viscosidad y secado rápido",
+      "category": "Bolígrafo de tinta híbrida",
+      "fillingSystem": "Recambio Uni SXR-5 / SXR-7 / SXR-10",
+      "nibOrTip": "Bola de 0,5 mm, 0,7 mm o 1,0 mm según versión",
+      "priceRange": "12–18 € (pack múltiple)",
+      "keySpecs": [
+        "Tinta pigmentada de baja viscosidad y secado instantáneo",
+        "Disponible en 0,5, 0,7 y 1,0 mm con idéntico chasis",
+        "Mecanismo retráctil con agarre engomado"
+      ],
+      "pros": [
+        "El 0,7 mm desliza suave pero seca rápido para zurdos",
+        "El 0,5 mm ofrece nitidez excelente en papel normal",
+        "Sin grumos ni manchas de la tinta de aceite barata"
+      ],
+      "cons": [
+        "Los recambios de 1,0 mm duran bastante menos",
+        "Cuerpo plástico utilitario, no metálico"
+      ],
+      "analysis": "La serie Uni-ball Jetstream permite comparar 0.5, 0.7 y 1.0 mm con la misma ergonomía. Su tinta híbrida fluye con poca presión, haciendo del 0.7 mm el favorito de oficina y del 0.5 mm el estándar de estudio.",
+      "queryES": "uni ball jetstream 0.7 0.5",
+      "queryUS": "Uni-ball Jetstream 0.7 0.5 pen"
+    },
+    {
+      "name": "Pilot G2 (0.38, 0.5, 0.7 y 1.0 mm)",
+      "badge": "Estándar en gel",
+      "bestFor": "Quienes prefieren tinta gel intensa y quieren ver el salto de ancho entre calibres finos y gruesos",
+      "category": "Bolígrafo roller de tinta gel",
+      "fillingSystem": "Recambio Pilot BLS-G2",
+      "nibOrTip": "Punta cónica en 0,38 / 0,5 / 0,7 / 1,0 mm",
+      "priceRange": "12–20 € (pack)",
+      "keySpecs": [
+        "Tinta gel de alta saturación y trazo visible",
+        "Gama completa desde 0,38 hasta 1,0 mm",
+        "Recambio compatible con muchos cuerpos metálicos"
+      ],
+      "pros": [
+        "Negro y azul mucho más densos que la tinta de aceite",
+        "El 0,5 mm rinde muy bien en apuntes largos",
+        "Amplia disponibilidad de recambios"
+      ],
+      "cons": [
+        "En 0,7 y 1,0 mm tarda en secar sobre papel satinado",
+        "El 0,38 mm rasca algo en papeles reciclados"
+      ],
+      "analysis": "El Pilot G2 demuestra por qué la tinta importa tanto como la bola: un G2 de 0,7 mm deposita más tinta que un bolígrafo de aceite de 1,0 mm, por lo que al pasar a gel conviene bajar a 0,5 mm.",
+      "queryES": "pilot g2 0.5 0.7",
+      "queryUS": "Pilot G2 0.5 0.7 gel pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-exactamente-calibre-bola",
+      "heading": "1. Qué mide exactamente 0.38, 0.5, 0.7 y 1.0 mm",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un envase indica 0.7 mm o 1.0 mm, señala el diámetro de la esfera de carburo de tungsteno alojada en la punta, no el ancho exacto de la línea en el folio.",
+        "El trazo real depende de la viscosidad de la tinta y de la absorción del papel. Una bola de 1,0 mm con tinta pastosa de aceite deja una línea de ~0,45–0,50 mm, mientras que una de 0,7 mm con tinta gel o líquida alcanza 0,55 mm.",
+        "Entender esta diferencia evita comprar puntas demasiado anchas al pasar de bolígrafo clásico a gel o rollerball."
+      ]
+    },
+    {
+      "id": "comparativa-practica-038-05-07-10",
+      "heading": "2. Cómo se comporta cada calibre en la escritura diaria",
+      "level": 2,
+      "paragraphs": [
+        "El calibre 0.38 mm (Ultra Fine) sirve para anotaciones minúsculas en márgenes, cuadrículas de 3,5 mm o agendas compactas; exige escribir vertical sobre papel liso.",
+        "El 0.5 mm (Fine) es el estándar en estudiantes y usuarios de gel o rollerball: define bien letras cerradas y seca rápido.",
+        "El 0.7 mm (Medium) ofrece el equilibrio universal en tintas híbridas y de aceite, mientras que el 1.0 mm (Broad) prioriza suavidad sin fricción para firmar o escribir con letra amplia."
+      ],
+      "bullets": [
+        "Si vienes de un BIC Cristal clásico (bola de 1,0 mm, trazo ~0,4 mm) y pasas a gel, elige 0,5 mm para mantener un grosor similar.",
+        "En recambios tipo Parker Quinkflow, el punto F monta bola de 0,8 mm y el punto M monta bola de 1,0 mm."
+      ]
+    },
+    {
+      "id": "velocidad-secado-zurdos-tipo-papel",
+      "heading": "3. Velocidad de secado, zurdos y traspaso en papel",
+      "level": 2,
+      "paragraphs": [
+        "A mayor diámetro de bola, mayor caudal de tinta depositado, lo que afecta al manchado lateral y al traspaso al reverso.",
+        "Los zurdos sufren especialmente con gel de 0,7 y 1,0 mm; su mejor opción es un 0,5 mm en tinta híbrida (Jetstream) o un bolígrafo de aceite de 0,7 mm.",
+        "En papeles porosos de 70–80 g/m², un rollerball de 1,0 mm puede transparentar; para folios económicos conviene mantenerse en 0,5 mm."
+      ],
+      "callout": {
+        "label": "Regla para zurdos",
+        "text": "Si manchas la hoja al escribir, antes de abandonar los trazos suaves prueba bajar de 0,7 mm a 0,5 mm con tinta híbrida de secado rápido: mantienes el deslizamiento pero reduces a la mitad el tiempo de secado."
+      }
+    },
+    {
+      "id": "equivalencia-con-plumines-estilografica",
+      "heading": "4. Equivalencia orientativa con plumines de estilográfica",
+      "level": 2,
+      "paragraphs": [
+        "Quienes alternan bolígrafos con plumas estilográficas suelen buscar qué calibre equivale a su plumín favorito. Aunque la capilaridad de un plumín depende mucho del papel y de la tinta, existe una correspondencia práctica útil.",
+        "Un bolígrafo de gel de 0,38 mm se asemeja a un EF japonés; un 0,5 mm en gel o un 0,7 mm híbrido equivale aproximadamente a un punto F europeo (o M japonés); y un 0,7 mm en gel o un 1,0 mm en tinta híbrida reproduce un trazo similar al punto M europeo de una estilográfica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para tomar apuntes rápidos: 0.5 mm o 0.7 mm?",
+      "answer": "Si usas tinta de gel o rollerball líquido, 0.5 mm es mejor porque seca antes y mantiene las letras definidas. Si usas bolígrafo clásico de aceite o tinta híbrida, 0.7 mm desliza con menos esfuerzo."
+    },
+    {
+      "question": "¿Por qué un bolígrafo de 1.0 mm de aceite escribe más fino que un gel de 0.7 mm?",
+      "answer": "Porque la tinta de aceite es mucho más pastosa y solo cubre una pequeña parte de la bola al rodar, mientras que la tinta gel es más líquida y se extiende más sobre las fibras del papel."
+    },
+    {
+      "question": "¿Se gasta antes un recambio de 1.0 mm que uno de 0.5 mm?",
+      "answer": "Sí. Al depositar un caudal mayor de tinta en cada trazo, un recambio de 1.0 mm suele durar bastante menos páginas escritas que su equivalente de 0.5 mm."
+    },
+    {
+      "question": "¿Qué tamaño de bola usan los bolígrafos Parker F y M?",
+      "answer": "En los recambios Parker Quinkflow estándar, el punto F (Fine) utiliza una bola de aproximadamente 0,8 mm y el punto M (Medium) una bola de 1,0 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

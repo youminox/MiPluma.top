@@ -1,0 +1,235 @@
+{
+  "id": 105,
+  "slug": "kaweco-liliput",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Kaweco Liliput: Análisis de la Estilográfica Metálica Ultracompacta",
+  "metaDescription": "Análisis técnico de la Kaweco Liliput: dimensiones, materiales (latón, cobre, acero, aluminio), compatibilidad de cartuchos y comparativa con Kaweco Brass Sport y Pilot E95s.",
+  "primaryKeyword": "kaweco liliput analisis",
+  "secondaryKeywords": [
+    "kaweco liliput",
+    "kaweco brass sport",
+    "pilot e95s",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Kaweco Liliput en Amazon",
+  "amazonBrandsModels": [
+    "Kaweco Liliput",
+    "Kaweco Brass Sport",
+    "Pilot E95s"
+  ],
+  "penSpecBadge": {
+    "category": "Estilográfica de bolsillo ultracompacta metálica",
+    "fillingSystem": "Cartucho estándar internacional corto (solo cortos)",
+    "nibOrRefill": "Plumín de acero Bock 060 roscado (EF, F, M, B, BB)",
+    "idealPaper": "Rhodia 80 g/m², Midori MD o cuadernos de bolsillo Field Notes",
+    "compatibilityAlert": "NO admite cartuchos largos ni convertidores estándar de pistón por la longitud del barril. Tampoco debe convertirse a cuentagotas (eyedropper) en versiones metálicas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1623,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Kaweco Liliput es una de las estilográficas metálicas más compactas del mercado: cerrada mide apenas 97 mm y cabe en el bolsillo monedero de un vaquero, pero al enroscar el capuchón en la parte trasera alcanza 125 mm y ofrece una longitud de escritura cómoda y sin holguras. Destaca por su mecanizado impecable en aluminio, latón, cobre o acero inoxidable y por montar plumines Bock 060 intercambiables. Su única limitación real es la capacidad: solo acepta cartuchos estándar internacionales cortos.",
+  "comparisonTable": {
+    "caption": "Kaweco Liliput frente a Kaweco Brass Sport y Pilot E95s en Amazon",
+    "headers": [
+      "Modelo",
+      "Longitud cerrada / posteada",
+      "Peso aprox.",
+      "Sistema de carga",
+      "Plumín de serie"
+    ],
+    "rows": [
+      [
+        "Kaweco Liliput (Latón / Acero)",
+        "97 mm / 125 mm (roscado)",
+        "24–25 g (9 g aluminio)",
+        "Solo cartucho internacional corto",
+        "Acero Bock 060 (EF–BB)"
+      ],
+      [
+        "Kaweco Brass Sport",
+        "105 mm / 130 mm (a presión)",
+        "44 g",
+        "Cartucho corto o mini convertidor",
+        "Acero Bock 060 (EF–BB)"
+      ],
+      [
+        "Pilot E95s (Elite)",
+        "119 mm / 147 mm (a presión)",
+        "17 g",
+        "Cartucho Pilot o convertidor CON-40",
+        "Oro 14k integrado (EF, F, M)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kaweco Liliput",
+      "badge": "Ultracompacta de rosca trasera",
+      "bestFor": "Escritura EDC (Every Day Carry) en bolsillo pequeño y amantes de la pátina metálica",
+      "category": "Estilográfica de bolsillo cilíndrica",
+      "fillingSystem": "Cartucho estándar internacional corto",
+      "nibOrTip": "Plumín de acero inoxidable Bock 060 (EF, F, M, B, BB)",
+      "priceRange": "48–95 € (según material: aluminio, latón, cobre, acero o Fireblue)",
+      "keySpecs": [
+        "Cuerpo cilíndrico de 9,7 mm de diámetro y 97 mm cerrada",
+        "Capuchón con rosca trasera para postear con firmeza absoluta",
+        "Unidad de plumín y alimentador desmontable a rosca",
+        "Disponible en aluminio anodizado, latón crudo, cobre, acero y acero Fireblue"
+      ],
+      "pros": [
+        "Tamaño mínimo real: desaparece en cualquier bolsillo o funda de libreta A6",
+        "El posteado a rosca elimina cualquier cabeceo o vibración del capuchón",
+        "Mecanizado alemán con tolerancias muy precisas y sin piezas plásticas externas"
+      ],
+      "cons": [
+        "El clip se vende por separado y no incluye cartucho de repuesto más allá del inicial",
+        "Diámetro estrecho (9,7 mm) que puede fatigar manos grandes si se escribe sin postear"
+      ],
+      "analysis": "La Kaweco Liliput recupera un diseño histórico de principios del siglo XX y lo ejecuta con tornillería CNC moderna. A diferencia de otras plumas de bolsillo que simplemente encajan el capuchón a presión en el culote, la Liliput incorpora una rosca fina en el extremo posterior del barril. Enroscar el capuchón lleva apenas dos segundos y transforma un cilindro minúsculo en una pluma equilibrada de 125 mm. La versión en latón (Brass) y la de cobre desarrollan una pátina única con el sudor de los dedos, mientras que la de aluminio negro mate pesa solo 9 gramos.",
+      "queryES": "Kaweco Liliput pluma estilografica",
+      "queryUS": "Kaweco Liliput fountain pen"
+    },
+    {
+      "name": "Kaweco Brass Sport",
+      "badge": "Alternativa octogonal más gruesa",
+      "bestFor": "Quienes buscan más grosor de agarre, peso contundente y compatibilidad con mini convertidor",
+      "category": "Estilográfica de bolsillo octogonal",
+      "fillingSystem": "Cartucho corto o mini convertidor Kaweco",
+      "nibOrTip": "Plumín de acero Bock 060 intercambiable",
+      "priceRange": "65–85 €",
+      "keySpecs": [
+        "Capuchón octogonal característico que impide que ruede sobre la mesa",
+        "Cuerpo de latón macizo de 44 gramos sin lacar",
+        "Sección de agarre más ancha (unos 11 mm) que la Liliput",
+        "Permite usar el mini convertidor de émbolo Kaweco"
+      ],
+      "pros": [
+        "Agarre notablemente más grueso y cómodo para sesiones largas",
+        "No rueda por el escritorio gracias al capuchón de ocho caras"
+      ],
+      "cons": [
+        "Sus 44 gramos resultan pesados para llevar en el bolsillo de una camisa",
+        "El capuchón se postea a presión y puede aflojarse si no se encaja con firmeza"
+      ],
+      "analysis": "La Kaweco Brass Sport comparte el mismo plumín Bock 060 que la Liliput, pero ofrece una ergonomía muy distinta. Al ser más ancha y casi el doble de pesada, se siente más sólida en la mano y admite el mini convertidor Kaweco. Si priorizas agarre frente a tamaño mínimo, es la opción lógica.",
+      "queryES": "Kaweco Brass Sport pluma estilografica",
+      "queryUS": "Kaweco Brass Sport fountain pen"
+    },
+    {
+      "name": "Pilot E95s (Elite 95S)",
+      "badge": "Salto a plumín de oro 14k",
+      "bestFor": "Escritores exigentes que quieren una pluma de bolsillo con plumín de oro elástico y tacto clásico",
+      "category": "Estilográfica de bolsillo japonesa",
+      "fillingSystem": "Cartucho propietario Pilot o convertidor CON-40",
+      "nibOrTip": "Plumín integrado (inlaid) de oro de 14 quilates",
+      "priceRange": "135–175 €",
+      "keySpecs": [
+        "Plumín de oro de 14k con ligera elasticidad y flujo muy afinado",
+        "Capuchón largo de aluminio anodizado con cierre deslizante suave",
+        "Peso ultraligero de 17 gramos en resina y metal",
+        "Longitud posteada de 147 mm, equivalente a una pluma de tamaño completo"
+      ],
+      "pros": [
+        "Calidad de escritura superior gracias al plumín japonés de oro de 14 quilates",
+        "Cierre rápido sin roscas y sección de agarre muy ergonómica"
+      ],
+      "cons": [
+        "Precio aproximadamente doble o triple respecto a la Kaweco Liliput",
+        "Solo acepta cartuchos Pilot o el pequeño convertidor CON-40"
+      ],
+      "analysis": "La Pilot E95s representa el escalón superior entre las plumas de bolsillo. Cerrada es compacta, pero abierta ofrece dimensiones de pluma ejecutiva tradicional. Frente a la resistencia de la Kaweco Liliput en metal macizo, la E95s es más delicada y cara, pero su plumín de oro 14k desliza con suavidad superior.",
+      "queryES": "Pilot E95s pluma estilografica",
+      "queryUS": "Pilot E95s fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dimensiones-y-sistema-roscado",
+      "heading": "Dimensiones ultracompactas y la ventaja del posteado a rosca",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, la Kaweco Liliput parece demasiado pequeña para escribir con seriedad: cerrada mide 97 mm y abierta sin capuchón apenas supera los 87 mm. Sin embargo, su ingeniería gira en torno al posteado obligatorio mediante rosca trasera. Al desenroscar el capuchón de la boquilla y enroscarlo en el culote, la pluma pasa a medir 125 mm y el centro de gravedad se reparte de forma natural entre el pulgar y el índice.",
+        "Este detalle mecánico marca la diferencia frente a otras plumas compactas de cierre a presión. Con el uso diario, los capuchones a presión pueden marcar el acabado del barril o soltarse al girar la muñeca. En la Liliput, la rosca metálica asegura un conjunto rígido de una sola pieza, aunque exige dos segundos extra cada vez que la abres para tomar una nota rápida."
+      ],
+      "bullets": [
+        "Cerrada: 97 mm de largo por 9,7 mm de diámetro en el barril.",
+        "Abierta sin postear: 87 mm (útil solo para una firma puntual).",
+        "Posteada con capuchón roscado: 125 mm, muy similar a una Pelikan M200 sin capuchón."
+      ]
+    },
+    {
+      "id": "materiales-peso-y-patina",
+      "heading": "Aluminio, latón, cobre o acero: qué material elegir",
+      "level": 2,
+      "paragraphs": [
+        "Kaweco comercializa la Liliput en cinco acabados principales que cambian radicalmente el peso y el mantenimiento estético de la pluma. El aluminio anodizado (negro o plata) ronda los 9–10 gramos y es perfecto si buscas ligereza extrema en el bolsillo de la camisa, aunque las aristas pueden mostrar pequeñas marcas si convive con llaves.",
+        "El latón crudo (Brass, unos 24 g) y el cobre (Copper, unos 26 g) son los favoritos del público EDC. Al carecer de laca protectora, ambos metales se oscurecen en cuestión de semanas formando una pátina orgánica irrepetible, aunque dejan un ligero olor metálico en los dedos. Si prefieres un peso sólido sin oxidación ni olores, el acero inoxidable cepillado (25 g) y la edición Fireblue (acero templado al soplete con tonos azulados y cobrizos) mantienen su aspecto inalterado durante décadas."
+      ]
+    },
+    {
+      "id": "plumin-bock-060-y-cartuchos",
+      "heading": "Plumín Bock 060 y compatibilidad estricta de cartuchos",
+      "level": 2,
+      "paragraphs": [
+        "La Liliput monta el conocido plumín alemán Bock 060 de acero inoxidable en grosores EF, F, M, B y BB. Es un plumín pequeño pero rígido y fiable, fácil de sustituir desenroscando el conjunto completo de plumín y alimentador (o extrayendo la unidad en las versiones más recientes según el material). En punto F o M ofrece un flujo equilibrado que funciona bien incluso en papeles de libreta corrientes.",
+        "En el apartado de carga hay que ser muy claro: el interior del barril es tan estrecho y corto que solo admite un único cartucho estándar internacional corto (como los de Kaweco, Pelikan 4001 cortos o Diamine). No cabe un cartucho largo europeo y tampoco cabe el convertidor estándar de Kaweco. Quien quiera usar tinta de tintero deberá rellenar cartuchos vacíos con una jeringa de punta roma o recurrir al diminuto convertidor plegable de Kaweco, cuya capacidad de tinta es muy reducida."
+      ],
+      "callout": {
+        "label": "Advertencia sobre conversión eyedropper",
+        "text": "Nunca conviertas una Kaweco Liliput de aluminio, latón o cobre en estilográfica cuentagotas (eyedropper) echando tinta directamente en el barril. La tinta de estilográfica es base agua y corroe estos metales desde dentro, provocando fugas y atascando el alimentador con sedimentos metálicos."
+      }
+    },
+    {
+      "id": "clip-y-transporte-diario",
+      "heading": "El problema de rodar y el clip opcional de Kaweco",
+      "level": 2,
+      "paragraphs": [
+        "Al ser un cilindro completamente liso y simétrico, la Kaweco Liliput rueda con facilidad sobre cualquier mesa ligeramente inclinada si la dejas sin el clip. Kaweco vende por separado dos clips deslizantes específicos para el diámetro de la Liliput: uno liso y otro con estética vintage de bronce envejecido.",
+        "El clip encaja a presión sobre el capuchón y cumple bien su función para sujetar la pluma en una funda de cuero o agenda, pero conviene saber que al deslizarlo deja una marca circular sutil sobre acabados blandos como el aluminio anodizado o el cobre pulido. Si la llevas siempre dentro de un estuche individual o en el bolsillo pequeño del pantalón, prescindir del clip conserva intacta su silueta minimalista."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué configuración de Kaweco Liliput pedir en Amazon",
+    "paragraphs": [
+      "Antes de comprar la Kaweco Liliput en Amazon, decide el grosor de plumín: para agendas pequeñas y papel normal de oficina, el punto F (Fino) es el más versátil; para trazos jugosos en papel Rhodia o Midori, elige el M (Medio). La pluma llega en su caja metálica con un único cartucho azul real.",
+      "Conviene añadir al pedido una caja de 6 cartuchos Kaweco o una jeringa de punta roma si prefieres reutilizar el cartucho con tintas de tintero. Si dudas entre materiales, el latón ofrece el mejor equilibrio entre peso, durabilidad y precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué cartuchos usa la Kaweco Liliput?",
+      "answer": "Utiliza exclusivamente cartuchos estándar internacionales cortos (como Kaweco, Pelikan 4001 cortos, J. Herbin o Diamine). No admite cartuchos largos ni los de marcas propietarias como Lamy, Pilot o Parker."
+    },
+    {
+      "question": "¿Cabe algún convertidor dentro de la Kaweco Liliput?",
+      "answer": "El convertidor estándar de pistón Kaweco no cabe por longitud. Solo entra el mini convertidor plegable de saco de Kaweco, aunque tiene menor capacidad que un cartucho corto; muchos usuarios prefieren rellenar cartuchos vacíos con jeringa."
+    },
+    {
+      "question": "¿Es demasiado fina la Kaweco Liliput para manos grandes?",
+      "answer": "Con 9,7 mm de grosor es similar a un lápiz tradicional algo ancho. Si tienes manos grandes y escribes varias páginas seguidas, la Kaweco Brass Sport (11 mm en la boquilla) te resultará más descansada."
+    },
+    {
+      "question": "¿La Kaweco Liliput viene con clip incluido?",
+      "answer": "No, de fábrica se entrega sin clip en una caja metálica. Si necesitas sujetarla en el bolsillo o en una libreta, debes comprar aparte el clip específico para Kaweco Liliput."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

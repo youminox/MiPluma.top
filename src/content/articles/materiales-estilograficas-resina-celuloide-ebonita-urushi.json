@@ -1,0 +1,202 @@
+{
+  "id": 224,
+  "slug": "materiales-estilograficas-resina-celuloide-ebonita-urushi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Materiales en Alta Escritura: Resina PMMA, Celuloide, Ebonita y Laca Urushi",
+  "metaDescription": "Guía práctica sobre materiales plumas estilograficas celuloide urushi: explicación directa, tabla técnica, errores habituales y consejos de escritura.",
+  "primaryKeyword": "materiales plumas estilograficas celuloide urushi",
+  "secondaryKeywords": [
+    "materiales plumas estilograficas",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre materiales plumas estilograficas celuloide urushi",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Materiales nobles y técnicos en cuerpos de estilográficas",
+    "fillingSystem": "Compatible con todos los sistemas (cuidado especial en ebonita/celuloide para carga por inmersión)",
+    "nibOrRefill": "Aplica a secciones de agarre y barriles de alta escritura",
+    "idealPaper": "Papel de 90–100 g/m² para acompañar piezas de colección",
+    "compatibilityAlert": "Nunca sumerjas cuerpos de ebonita ni celuloide vintage en agua tibia o limpiadores ultrasónicos, ni los expongas al sol directo: el celuloide puede deformarse y la ebonita se oxida a tonos pardos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cuatro materiales clave de la alta escritura ofrecen sensaciones y requisitos opuestos: la resina PMMA ('resina preciosa') es ligera, estable y resistente a la humedad; el celuloide destaca por su profundidad óptica tridimensional pero es sensible al calor y al agua; la ebonita (caucho vulcanizado) proporciona el tacto más cálido y adherente pero se decolora con la luz UV; y la laca urushi aplicada sobre ebonita combina ligereza, durabilidad impermeable y un brillo orgánico artesanal inigualable.",
+  "comparisonTable": {
+    "caption": "Propiedades físicas y cuidados de los cuatro grandes materiales de alta escritura",
+    "headers": [
+      "Material",
+      "Tacto térmico en mano",
+      "Profundidad visual",
+      "Sensibilidad a agua/UV",
+      "Mantenimiento clave"
+    ],
+    "rows": [
+      [
+        "Resina PMMA",
+        "Cálida, ligera y lisa",
+        "Media (colores sólidos o translúcidos)",
+        "Muy baja (muy estable)",
+        "Paño seco y lavado normal con agua"
+      ],
+      [
+        "Celuloide (nitrato/acetato)",
+        "Muy cálida, tacto sedoso",
+        "Extrema (efecto 3D único)",
+        "Alta a calor, agua y alcohol",
+        "Limpiar solo con paño seco; evitar humedad"
+      ],
+      [
+        "Ebonita (caucho vulcanizado)",
+        "La más cálida y adherente",
+        "Baja (acabado mate o veteado)",
+        "Alta a luz UV y agua prolongada",
+        "Guardar en estuche oscuro tras su uso"
+      ],
+      [
+        "Laca Urushi (sobre ebonita)",
+        "Cálida, suave y no resbaladiza",
+        "Alta (brillo húmedo profundo)",
+        "Resistente a agua, sensible a UV fuerte",
+        "Proteger del sol directo; limpiar con paño suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Platinum #3776 Century (Resina AS/PMMA)",
+      "badge": "Referencia en resina",
+      "bestFor": "Comprobar la estabilidad, ligereza y sellado de una estilográfica moderna de resina",
+      "category": "Estilográfica clásica en resina de precisión",
+      "fillingSystem": "Cartucho o convertidor Platinum",
+      "nibOrTip": "Plumín de oro 14k de gran formato",
+      "priceRange": "140–210 €",
+      "keySpecs": [
+        "Resina translúcida de alta densidad en acabados Bourgogne y Chartres Blue",
+        "Mecanismo Slip & Seal integrado en el capuchón",
+        "Peso ligero de ~20 gramos ideal para sesiones largas"
+      ],
+      "pros": [
+        "Cero preocupaciones frente a lavados con agua o cambios de temperatura",
+        "Roscas precisas y excelente resistencia al desgaste diario",
+        "Tacto cálido inmediato sin sudoración en los dedos"
+      ],
+      "cons": [
+        "La resina pulida muestra microarañazos superficiales con el uso sin funda",
+        "Sensación muy ligera para quienes asocian lujo con peso elevado"
+      ],
+      "analysis": "La Platinum #3776 Century ejemplifica por qué las grandes marcas siguen apostando por la resina acrílica frente al metal: permite acabados translúcidos profundos, mantiene el peso en torno a 20 gramos y tolera limpiezas frecuentes sin riesgo de oxidación ni deformación.",
+      "queryES": "platinum 3776 century pluma estilografica",
+      "queryUS": "Platinum 3776 Century fountain pen"
+    },
+    {
+      "name": "Pilot Custom 845 Urushi",
+      "badge": "Referencia Urushi sobre ebonita",
+      "bestFor": "Experimentar la combinación tradicional japonesa de cuerpo en ebonita y laca natural urushi",
+      "category": "Estilográfica de colección en ebonita y urushi",
+      "fillingSystem": "Convertidor Pilot CON-70 o cartucho",
+      "nibOrTip": "Plumín #15 de oro 18k bicolor",
+      "priceRange": "550–750 €",
+      "keySpecs": [
+        "Núcleo torneado en ebonita negra cubierto con múltiples capas de laca urushi",
+        "Peso equilibrado de ~28 gramos",
+        "Acabado impermeable que protege la ebonita subyacente"
+      ],
+      "pros": [
+        "Tacto orgánico único que se vuelve más brillante con el roce de la mano",
+        "La laca sella la ebonita frente a la humedad de los dedos y el aire",
+        "Plumín de oro 18k #15 excepcionalmente suave"
+      ],
+      "cons": [
+        "Precio elevado propio de procesos artesanales de curado lento",
+        "Conviene guardarla en funda para evitar golpes contra objetos metálicos"
+      ],
+      "analysis": "La Pilot Custom 845 resuelve la principal debilidad de la ebonita desnuda —su oxidación ante la luz y la humedad— recubriéndola con laca urushi natural curada en cámara húmeda. El resultado conserva la ligereza y calidez de la ebonita añadiendo una coraza suave y brillante.",
+      "queryES": "pilot custom 845 urushi pluma",
+      "queryUS": "Pilot Custom 845 Urushi fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resina-acrilica-pmma",
+      "heading": "Resina acrílica (PMMA): qué es realmente la 'resina preciosa'",
+      "level": 2,
+      "paragraphs": [
+        "En el sector de la escritura de lujo, términos como 'resina preciosa' suelen designar al polimetilmetacrilato (PMMA) o a resinas acrílicas formuladas de alta densidad. Aunque químicamente pertenece a la familia de los plásticos técnicos, su comportamiento en mano es muy superior al plástico ABS básico de oficina: posee mayor densidad, admite un pulido espejo profundo y adquiere la temperatura de los dedos en pocos segundos.",
+        "Su gran ventaja práctica es la estabilidad química y dimensional. Una estilográfica de resina PMMA no se oxida, no absorbe humedad y soporta lavados rutinarios con agua tibia sin alterarse, razón por la que domina catálogos como los de Montblanc, Sailor o Platinum."
+      ]
+    },
+    {
+      "id": "celuloide-profundidad-optica-cuidados",
+      "heading": "Celuloide: profundidad óptica, aroma a alcanfor y cuidados críticos",
+      "level": 2,
+      "paragraphs": [
+        "El celuloide (nitrato de celulosa plastificado con alcanfor, o acetato de celulosa en formulaciones modernas como las de Pelikan) fue el material rey de la edad de oro de la estilográfica entre 1920 y 1950. Al fabricarse en bloques laminados o torneados, genera vetas perladas y efectos tridimensionales que ninguna resina inyectada logra imitar con exactitud.",
+        "Sin embargo, el celuloide vintage de nitrato es un material delicado: es inflamable, desprende un sutil olor a alcanfor al frotarlo y puede encoger, deformarse o blanquearse si se sumerge en agua caliente o se limpia con alcohol. En piezas antiguas o de marcas artesanales italianas, limpia siempre el exterior en seco y guarda la pluma lejos de radiadores."
+      ],
+      "bullets": [
+        "Nunca sumerjas el cuerpo de una pluma de celuloide antiguo para lavarla; limpia solo el plumín y la boquilla.",
+        "Evita los limpiadores ultrasónicos en cuerpos o capuchones de celuloide."
+      ]
+    },
+    {
+      "id": "ebonita-caucho-vulcanizado",
+      "heading": "Ebonita (caucho vulcanizado): calidez extrema y sensibilidad UV",
+      "level": 2,
+      "paragraphs": [
+        "La ebonita es caucho natural vulcanizado con un alto porcentaje de azufre (entre el 25 % y el 40 %). Antes de la llegada del celuloide y los plásticos modernos, era el material estándar tanto para los barriles como para los alimentadores. Su conductividad térmica es bajísima: resulta tibia nada más cogerla y ofrece una ligera adherencia natural incluso si te sudan las manos.",
+        "Su punto débil reside en el azufre de su composición. Cuando la ebonita desnuda queda expuesta de forma prolongada a la luz solar ultravioleta o se deja en remojo en agua, la superficie se oxida y vira del negro profundo a un tono marrón oliváceo apagado. Por ello, los cuerpos de ebonita deben descansar siempre en un estuche cerrado."
+      ]
+    },
+    {
+      "id": "laca-urushi-artesania-japonesa",
+      "heading": "Laca Urushi: artesanía japonesa sobre ebonita y evolución con el uso",
+      "level": 2,
+      "paragraphs": [
+        "La laca urushi se extrae de la savia del árbol Toxicodendron vernicifluum y se aplica en sucesivas capas ultrafinas sobre un núcleo de ebonita (o metal en algunos modelos). No seca por evaporación, sino que polimeriza mediante una reacción enzimática dentro de cámaras con humedad y temperatura controladas, creando una película durísima, impermeable y resistente a ácidos suaves.",
+        "Sobre la ebonita, el urushi aporta lo mejor de ambos mundos: mantiene la ligereza cálida del caucho vulcanizado pero lo aísla completamente del agua y del sudor. Además, en técnicas como el Aka-tamenuri, las capas translúcidas revelan con los años matices más vivos en los bordes."
+      ],
+      "callout": {
+        "label": "Precaución frente al sol",
+        "text": "Aunque el urushi es resistente al agua, la radiación ultravioleta intensa degrada el brillo de la laca natural con los años. Guarda siempre las piezas lacadas en funda o caja oscura cuando no las uses."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la 'resina preciosa' de marcas caras se siente diferente al plástico barato?",
+      "answer": "Se debe al grosor de las paredes, la densidad del PMMA frente al poliestireno o ABS ligero, y el proceso de pulido final. Además, el PMMA transmite mejor la calidez de la mano y ofrece mayor rigidez estructural sin crujidos."
+    },
+    {
+      "question": "¿Cómo puedo saber si una pluma es de ebonita o de resina negra?",
+      "answer": "Frota suavemente el barril con el pulgar durante unos segundos para calentarlo y acércalo a la nariz: la ebonita desprende un olor característico a goma o azufre, mientras que la resina PMMA es inodora."
+    },
+    {
+      "question": "¿Se puede lavar con agua una pluma de laca urushi?",
+      "answer": "El lavado de la sección y el plumín con agua fría o tibia es seguro porque el urushi curado es totalmente impermeable. Aun así, seca siempre el cuerpo tras la carga con un paño suave de microfibra y nunca uses alcohol ni disolventes."
+    },
+    {
+      "question": "¿Qué material es mejor para escribir durante varias horas seguidas?",
+      "answer": "Tanto la ebonita como la laca urushi sobre ebonita ofrecen el mejor agarre térmico y antideslizante para sesiones largas, seguidas de cerca por la resina PMMA ligera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

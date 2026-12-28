@@ -1,0 +1,204 @@
+{
+  "id": 162,
+  "slug": "cuanto-dura-un-tintero-frente-a-cartuchos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "Cuánto Dura un Tintero de 50 ml Frente a Cartuchos: Cálculo Real por Mililitro",
+  "metaDescription": "Guía práctica sobre cuanto dura un tintero pluma estilografica: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "cuanto dura un tintero pluma estilografica",
+  "secondaryKeywords": [
+    "cuanto dura un",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre cuanto dura un tintero pluma estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Rendimiento y economía de tintas estilográficas",
+    "fillingSystem": "Comparativa entre tintero (convertidor/émbolo) y cartucho desechable",
+    "nibOrRefill": "Consumo variable según grosor de plumín (EF, F, M, B) y flujo del alimentador",
+    "idealPaper": "Papel satinado de 80–90 g/m² reduce la absorción frente a papel poroso",
+    "compatibilityAlert": "Un cartucho internacional corto contiene ~0,75 ml útiles; un tintero de 50 ml equivale a unas 66 cargas de cartucho corto y reduce drásticamente el coste por página."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1126,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un tintero estándar de 50 ml equivale aproximadamente a 66 cartuchos internacionales cortos (0,75 ml) o a unas 35 cargas de cartucho largo. En uso real con un plumín fino (F) o medio (M) escribiendo entre 3 y 5 páginas A4 al día, un tintero de 50 ml dura entre 14 y 24 meses, con un coste por mililitro entre tres y seis veces inferior al de los cartuchos desechables.",
+  "comparisonTable": {
+    "caption": "Equivalencia real entre tintero de 50 ml, convertidores y cartuchos (estimación por trazo)",
+    "headers": [
+      "Formato de tinta",
+      "Capacidad útil aprox.",
+      "Equivalencia en un tintero de 50 ml",
+      "Páginas A4 estimadas (plumín F/M)"
+    ],
+    "rows": [
+      [
+        "Cartucho internacional corto",
+        "0,75 ml",
+        "~66 cartuchos",
+        "12–18 páginas por cartucho"
+      ],
+      [
+        "Cartucho largo (Lamy / Pelikan largo)",
+        "1,25–1,40 ml",
+        "~35–40 cartuchos",
+        "22–32 páginas por cartucho"
+      ],
+      [
+        "Convertidor estándar (ej. Schmidt K5)",
+        "0,70–0,85 ml",
+        "~60–70 cargas completas",
+        "12–20 páginas por carga"
+      ],
+      [
+        "Estilográfica de émbolo (TWSBI Eco / Pelikan)",
+        "1,40–1,80 ml",
+        "~28–35 cargas completas",
+        "28–45 páginas por carga"
+      ],
+      [
+        "Tintero completo de 50 ml",
+        "50 ml",
+        "1 tintero",
+        "900–1.300 páginas A4 totales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot Iroshizuku 50 ml",
+      "badge": "Tintero de referencia",
+      "bestFor": "Comprobar el rendimiento de un tintero de 50 ml con diseño de fondo cónico para apurar hasta la última gota",
+      "category": "Tinta japonesa de gama alta en frasco de vidrio",
+      "fillingSystem": "Apta para convertidores, émbolos y relleno de cartuchos con jeringa",
+      "nibOrTip": "Flujo húmedo y lubricado apto para todo tipo de plumines",
+      "priceRange": "24–32 €",
+      "keySpecs": [
+        "Frasco de vidrio grueso de 50 ml con hueco inferior para sumergir el plumín",
+        "Colores icónicos como Kon-Peki, Asa-Gao o Take-Sumi",
+        "Secado equilibrado y limpieza sencilla del alimentador"
+      ],
+      "pros": [
+        "El rebaje en la base del frasco permite aprovechar los últimos mililitros sin inclinarlo",
+        "Flujo muy constante que evita interrupciones en plumines finos",
+        "Duración de más de un año en uso diario estándar"
+      ],
+      "cons": [
+        "Precio por mililitro superior al de tintas escolares o Diamine",
+        "No es tinta resistente al agua para archivo legal"
+      ],
+      "analysis": "Más allá de la calidad cromática de Pilot Iroshizuku, su frasco de 50 ml resuelve el problema habitual de los tinteros altos: incluye un pequeño pozo cónico en la base que concentra la tinta restante cuando queda menos de un cuarto del envase.",
+      "queryES": "Pilot Iroshizuku tintero 50 ml",
+      "queryUS": "Pilot Iroshizuku 50ml fountain pen ink"
+    },
+    {
+      "name": "Diamine Tintero 30 ml o 80 ml",
+      "badge": "Mejor coste por ml",
+      "bestFor": "Maximizar el ahorro frente a cartuchos con más de 100 tonos disponibles",
+      "category": "Tinta británica tradicional para estilográfica",
+      "fillingSystem": "Frasco estándar de plástico (30 ml) o vidrio (80 ml)",
+      "nibOrTip": "Compatible con cualquier estilográfica moderna o vintage",
+      "priceRange": "5–15 €",
+      "keySpecs": [
+        "Formato económico de 30 ml (~40 cartuchos) o 80 ml (~106 cartuchos)",
+        "Fórmula de pH equilibrado fácil de limpiar",
+        "Coste aproximado de 0,15 € a 0,22 € por mililitro"
+      ],
+      "pros": [
+        "Ahorro enorme frente a cajas de 6 cartuchos",
+        "Permite probar varios colores en formato 30 ml sin acumular litros",
+        "Seguro para alimentadores de ebonita y plástico"
+      ],
+      "cons": [
+        "La boca del frasco de 30 ml es estrecha para plumines grandes (#6 o #8)",
+        "Los envases de 30 ml son de plástico y algo inestables si se golpean"
+      ],
+      "analysis": "Si tu objetivo al pasar de cartuchos a tintero es económico, Diamine ofrece una de las mejores relaciones coste-mililitro del mercado. Incluso su frasco pequeño de 30 ml rinde como casi siete cajas de cartuchos internacionales cortos.",
+      "queryES": "Diamine tinta estilografica tintero",
+      "queryUS": "Diamine fountain pen ink bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-por-mililitro-y-coste-real",
+      "heading": "El cálculo real: cuánto cuesta cada mililitro en tintero vs. cartucho",
+      "level": 2,
+      "paragraphs": [
+        "Una caja estándar de 6 cartuchos internacionales cortos suele costar entre 2,50 y 4,50 € y aporta apenas 4,5 ml de tinta útil en total. Eso sitúa el precio real entre 0,55 € y 1,00 € por mililitro, sin contar el residuo plástico que se desecha cada semana.",
+        "En contraste, un tintero clásico de 50 ml de marcas como Waterman, Pelikan 4001 o Parker Quink ronda los 10–15 €, es decir, entre 0,20 € y 0,30 € por mililitro. Incluso en tintas premium de 28 € el frasco de 50 ml, el coste por mililitro sigue siendo competitivo frente a los cartuchos propietarios de marca."
+      ]
+    },
+    {
+      "id": "factores-que-disparan-o-reducen-el-consumo",
+      "heading": "Por qué un mismo tintero dura 6 meses a una persona y 3 años a otra",
+      "level": 2,
+      "paragraphs": [
+        "El volumen del frasco es fijo, pero la velocidad a la que baja el nivel depende directamente de tres variables físicas de tu equipo de escritura: el ancho del punto, la humedad del alimentador y la porosidad del papel.",
+        "Un plumín ancho (B), Stub o flexible deposita entre dos y tres veces más tinta por centímetro lineal que un punto extrafino japonés (EF). Del mismo modo, escribir en papel de oficina absorbente de 80 g/m² hace que la fibra succione más líquido del plumín en cada trazo."
+      ],
+      "bullets": [
+        "Plumín EF/F + papel satinado (90 g/m²): ~20–25 páginas A4 por cada 1 ml de tinta.",
+        "Plumín M europeo estándar: ~14–18 páginas A4 por cada 1 ml de tinta.",
+        "Plumín B / 1.1 Stub / Flex: ~7–10 páginas A4 por cada 1 ml de tinta."
+      ]
+    },
+    {
+      "id": "evaporacion-y-caducidad-del-tintero",
+      "heading": "¿Se seca o caduca un tintero si tardo dos años en gastarlo?",
+      "level": 2,
+      "paragraphs": [
+        "Si cierras bien el tapón tras cada carga y guardas el frasco en un cajón o estantería alejada de la luz solar directa y de fuentes de calor, una tinta convencional dura muchos años sin perder propiedades. La evaporación dentro de un frasco de vidrio bien sellado es mínima.",
+        "El único riesgo real a largo plazo es la contaminación por hongos o moho si introduces plumines sucios de otras tintas sin limpiar o dejas el frasco abierto. Ante cualquier olor agrio o filamentos gelatinosos flotando, descarta el tintero para no contaminar el alimentador de la pluma."
+      ],
+      "callout": {
+        "label": "Truco para apurar el fondo",
+        "text": "Cuando el nivel baje tanto que el plumín ya no alcance la tinta al cargar con convertidor, utiliza una jeringa de punta roma para transferir los últimos 3 o 4 mililitros directamente al convertidor o a un cartucho limpio reutilizado."
+      }
+    },
+    {
+      "id": "cuando-siguen-teniendo-sentido-los-cartuchos",
+      "heading": "Cuándo conviene llevar cartuchos pese al sobrecoste",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el tintero gana por goleada en precio, variedad de colores y sostenibilidad, los cartuchos conservan una ventaja práctica innegable en movilidad: viajes en avión, exámenes largos o jornadas fuera de casa donde no quieres transportar un frasco de vidrio.",
+        "La estrategia híbrida más habitual consiste en usar tintero y convertidor en el escritorio, y rellenar dos cartuchos vacíos con jeringa (sellándolos con una gota de silicona caliente o tapón) o llevar un paquete de cartuchos comerciales únicamente en la mochila de viaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas páginas se escriben con un solo cartucho corto estándar?",
+      "answer": "Con un plumín fino (F) o medio (M), un cartucho corto de 0,75 ml rinde entre 12 y 18 páginas A4; con un punto ancho (B) baja a 7–10 páginas."
+    },
+    {
+      "question": "¿Un convertidor carga menos tinta que un cartucho?",
+      "answer": "Carga una cantidad similar a un cartucho corto (0,6–0,85 ml) y menos que un cartucho largo. Modelos como el Pilot CON-70 o las plumas de émbolo superan el mililitro."
+    },
+    {
+      "question": "¿Puedo mezclar dos tinteros distintos para aprovechar restos?",
+      "answer": "Solo es seguro mezclar tintas de la misma gama y fabricante (por ejemplo, dos Pilot Iroshizuku o dos Diamine estándar). Mezclar tintas de marcas diferentes puede provocar reacciones químicas que espesen la tinta o generen sedimentos dentro del alimentador."
+    },
+    {
+      "question": "¿Se puede usar tinta de tintero rellenando cartuchos vacíos?",
+      "answer": "Sí. Es una práctica muy extendida mediante una jeringa de aguja roma: permite aprovechar el mayor volumen de un cartucho largo con la variedad y economía de cualquier tintero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

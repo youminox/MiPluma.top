@@ -1,0 +1,219 @@
+{
+  "id": 134,
+  "slug": "compatibilidad-cartuchos-convertidores-sailor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Guía de Compatibilidad Sailor: Convertidor Estándar vs Mini para Pro Gear Slim Mini",
+  "metaDescription": "Guía completa de compatibilidad de cartuchos y convertidores Sailor: estándar frente a convertidor mini para Pro Gear Slim Mini, modelos Realo de émbolo y King of Pen.",
+  "primaryKeyword": "compatibilidad cartuchos convertidores sailor",
+  "secondaryKeywords": [
+    "compatibilidad cartuchos convertidores",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre compatibilidad cartuchos convertidores sailor",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Guía de compatibilidad Sailor",
+    "fillingSystem": "Cartucho propietario Sailor, Convertidor Estándar, Convertidor Mini o Émbolo Realo",
+    "nibOrRefill": "Boca propietaria ancha Sailor (~3,4 mm)",
+    "idealPaper": "80–100 g/m² satinado para plumines japoneses MF, F y EF",
+    "compatibilityAlert": "Sailor es 100 % propietario: NO admite cartuchos estándar internacionales ni Pilot o Platinum. La Pro Gear Slim Mini requiere obligatoriamente el convertidor corto (Mini)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1200,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todas las estilográficas Sailor de carga modular utilizan el cartucho propietario Sailor (de boca ancha, incompatible con el estándar internacional). Para usar tintero, la inmensa mayoría de modelos (1911S, 1911L, Pro Gear, Pro Gear Slim, Compass y King of Pen) emplean el convertidor estándar Sailor, mientras que la compacta Pro Gear Slim Mini exige el convertidor Mini más corto; únicamente las versiones Realo llevan émbolo integrado y no admiten cartuchos.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad entre modelos Sailor, cartuchos y convertidores",
+    "headers": [
+      "Modelo Sailor",
+      "Cartucho propietario Sailor",
+      "Convertidor Estándar",
+      "Convertidor Mini",
+      "Sistema integrado"
+    ],
+    "rows": [
+      [
+        "1911 Standard (1911S) y 1911 Large (1911L)",
+        "Compatible",
+        "Recomendado",
+        "Entra, menor capacidad",
+        "No"
+      ],
+      [
+        "Pro Gear y Pro Gear Slim (Sapporo)",
+        "Compatible",
+        "Recomendado",
+        "Entra, menor capacidad",
+        "No"
+      ],
+      [
+        "Pro Gear Slim Mini (versión moderna y antigua)",
+        "Compatible",
+        "Incompatible (demasiado largo)",
+        "Obligatorio para tintero",
+        "No"
+      ],
+      [
+        "Compass 1911 / Profit Jr. / Lecoule / Shikiori Hisakata",
+        "Compatible",
+        "Recomendado",
+        "Compatible",
+        "No"
+      ],
+      [
+        "King of Pen (KOP) de cartucho/convertidor",
+        "Compatible",
+        "Recomendado",
+        "Entra, muy poca autonomía",
+        "No"
+      ],
+      [
+        "Pro Gear Realo y 1911 Realo",
+        "Incompatible",
+        "Incompatible",
+        "Incompatible",
+        "Émbolo integrado (~1,0 ml)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sailor Convertidor Estándar de Émbolo",
+      "badge": "Para la mayoría de Sailor",
+      "bestFor": "Usar tintero en Sailor 1911S, 1911L, Pro Gear, Pro Gear Slim, Compass y King of Pen",
+      "category": "Convertidor de émbolo propietario Sailor",
+      "fillingSystem": "Émbolo roscado de acción suave",
+      "nibOrTip": "Boca propietaria ancha de Sailor (capacidad útil ~0,5 ml)",
+      "priceRange": "8–12 €",
+      "keySpecs": [
+        "Cuerpo transparente para controlar el nivel de tinta",
+        "Pomo trasero negro clásico o acabados metálicos",
+        "Desmontable en modelos recientes para limpieza",
+        "Ajuste firme por fricción sobre la espiga"
+      ],
+      "pros": [
+        "Compatible con casi todo el catálogo actual de Sailor",
+        "Permite usar tintas Sailor Shikiori, Manyo y pigmentadas",
+        "Accionamiento de rosca preciso"
+      ],
+      "cons": [
+        "Capacidad justa (~0,5 ml) en plumines anchos o King of Pen",
+        "No cabe en la Pro Gear Slim Mini"
+      ],
+      "analysis": "El convertidor estándar de Sailor es imprescindible porque gamas como Compass 1911 o Profit Jr. solo incluyen cartuchos. Su boca ancha se acopla a presión sobre el conducto propietario y sella con limpieza. En unidades modernas, el collarín trasero puede desenroscarse para lavar detrás del pistón.",
+      "queryES": "Sailor convertidor pluma estilografica",
+      "queryUS": "Sailor fountain pen converter"
+    },
+    {
+      "name": "Sailor Cartuchos de Tinta Propietarios (Pack 12)",
+      "badge": "Máxima autonomía",
+      "bestFor": "Viajes, uso diario cómodo y compatibilidad universal dentro de Sailor (incluida Mini)",
+      "category": "Cartuchos propietarios de tinta Sailor",
+      "fillingSystem": "Cartucho de boca ancha (~0,95 ml de tinta)",
+      "nibOrTip": "Válido para toda la gama Sailor salvo modelos Realo",
+      "priceRange": "6–9 € (caja de 12)",
+      "keySpecs": [
+        "Casi el doble de capacidad útil que el convertidor",
+        "Disponibles en negro, azul-negro y serie Shikiori",
+        "Carcasa resistente para llevar de repuesto",
+        "Reutilizables con jeringa"
+      ],
+      "pros": [
+        "Encajan en la compacta Sailor Pro Gear Slim Mini",
+        "Autonomía superior frente al convertidor",
+        "Fáciles de lavar y rellenar"
+      ],
+      "cons": [
+        "No sirven en plumas de otras marcas"
+      ],
+      "analysis": "El cartucho propietario de Sailor es ancho y roza el mililitro de capacidad, por lo que resulta ideal para viajar o para usuarios de Pro Gear Slim Mini y King of Pen que buscan mayor autonomía.",
+      "queryES": "Sailor cartuchos tinta pluma",
+      "queryUS": "Sailor fountain pen ink cartridges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-propietario-sailor-vs-internacional",
+      "heading": "El sistema propietario de Sailor frente al cartucho internacional",
+      "level": 2,
+      "paragraphs": [
+        "Los tres grandes fabricantes japoneses (Pilot, Platinum y Sailor) utilizan conectores propietarios incompatibles tanto con el estándar internacional europeo como entre sí. En el caso de Sailor, la espiga de la boquilla tiene un diámetro interior de unos 3,4 mm, más ancho que el estándar universal (~2,4 mm) y distinto del cuello estrecho de Platinum o la boca sin borde de Pilot.",
+        "Intentar forzar un cartucho universal dentro de una pluma Sailor provocará fugas inmediatas por falta de estanqueidad, mientras que un cartucho Sailor ni siquiera entrará en el cuello de una pluma europea. Si necesitas tinta en formato desechable, debes comprar siempre cajas etiquetadas específicamente como Sailor."
+      ]
+    },
+    {
+      "id": "convertidor-estandar-vs-mini",
+      "heading": "Convertidor estándar vs. convertidor mini: cuándo necesitas cada uno",
+      "level": 2,
+      "paragraphs": [
+        "La confusión más habitual al comprar accesorios de Sailor se da entre la Pro Gear Slim (antes llamada Sapporo) y la Pro Gear Slim Mini. La Pro Gear Slim normal mide unos 124 mm cerrada y acepta sin ningún problema el convertidor estándar de Sailor. En cambio, la Pro Gear Slim Mini es una pluma de bolsillo de apenas 109 mm cerrada.",
+        "Por su barril recortado, el convertidor estándar choca contra el fondo del cuerpo en la Pro Gear Slim Mini e impide cerrar la rosca de la boquilla. Para usar tintero en la versión Mini tienes dos salidas: adquirir el Sailor Mini Converter (un convertidor telescópico/acortado diseñado específicamente para este modelo, con unos 0,35 ml de capacidad) o bien rellenar un cartucho propietario Sailor con jeringa, que sí cabe perfectamente y casi triplica la capacidad del convertidor mini."
+      ],
+      "callout": {
+        "label": "Ojo con el nombre",
+        "text": "Si tu pluma es una Pro Gear Slim estándar (sin la palabra Mini), compra el convertidor normal. El convertidor Mini también encaja en la boca de las Sailor normales, pero desperdicias espacio del barril y cargas mucha menos tinta."
+      }
+    },
+    {
+      "id": "excepciones-realo-king-of-pen",
+      "heading": "Excepciones del catálogo: modelos Realo y King of Pen",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la gama alta de Sailor existen dos detalles importantes que conviene conocer antes de encargar recambios:",
+        "En primer lugar, las ediciones denominadas Realo (tanto Pro Gear Realo como 1911 Realo) no usan ni cartuchos ni convertidores: incorporan un mecanismo de émbolo integrado en el cuerpo con una pequeña ventana de tinta, por lo que se cargan directamente desde el tintero girando el culote trasero.",
+        "En segundo lugar, la imponente Sailor King of Pen (KOP), a pesar de su gran tamaño y su plumín #9 de oro de 21k, utiliza exactamente el mismo cartucho y el mismo convertidor estándar que una 1911 o una Compass de iniciación. Al tener un plumín muy generoso y húmedo, el convertidor estándar de 0,5 ml se agota rápido en una KOP, motivo por el cual muchos usuarios prefieren reutilizar cartuchos Sailor con jeringa."
+      ]
+    },
+    {
+      "id": "capacidad-limpieza-recarga-jeringa",
+      "heading": "Capacidad real, limpieza y recarga con jeringa",
+      "level": 2,
+      "paragraphs": [
+        "Al llenar el convertidor estándar Sailor sumergiendo el plumín en el tintero, lo habitual es obtener entre 0,45 y 0,5 ml de tinta en la primera pasada. Si deseas apurar hasta el último milímetro de aire, puedes extraer el aire sobrante con la punta hacia arriba y volver a sumergir, o bien cargar directamente el convertidor con una jeringa antes de insertarlo en la sección.",
+        "Para limpiar una Sailor entre cambios de tinta, recuerda que puedes acoplar una pera de goma infantil sobre la espiga trasera del alimentador (el diámetro amplio de Sailor facilita mucho el paso del agua) y enjuagar la sección en menos de un minuto."
+      ],
+      "bullets": [
+        "No fuerces el giro del pistón al llegar al tope para no dañar la rosca plástica.",
+        "Si pasa tinta detrás del émbolo, desenrosca el collarín trasero para enjuagarlo y aplica un toque mínimo de silicona.",
+        "Guarda un cartucho Sailor vacío y lavado: es el depósito de mayor capacidad para cualquier Sailor modular."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El convertidor estándar de Sailor sirve para la Sailor Pro Gear Slim?",
+      "answer": "Sí. La Pro Gear Slim (tamaño estándar compacto, ~124 mm cerrada) admite perfectamente el convertidor estándar de Sailor. Solo la versión Pro Gear Slim Mini (~109 mm) requiere el convertidor Mini."
+    },
+    {
+      "question": "¿Puedo usar cartuchos universales en una Sailor Compass o Profit Jr.?",
+      "answer": "No. Incluso los modelos escolares o de iniciación de Sailor (Compass 1911, Profit Jr., Lecoule, HighAce Neo) usan exclusivamente el cartucho propietario de boca ancha de Sailor."
+    },
+    {
+      "question": "¿Cuánta tinta cabe en un cartucho Sailor frente al convertidor estándar?",
+      "answer": "Un cartucho propietario Sailor contiene aproximadamente 0,95 ml de tinta, prácticamente el doble que los ~0,5 ml útiles del convertidor estándar y casi el triple que el convertidor Mini (~0,35 ml)."
+    },
+    {
+      "question": "¿La Sailor King of Pen lleva un convertidor especial más grande?",
+      "answer": "No. La Sailor King of Pen utiliza el mismo convertidor estándar y los mismos cartuchos propietarios que el resto de modelos modulares de la marca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

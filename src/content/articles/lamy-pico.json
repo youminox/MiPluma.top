@@ -1,0 +1,234 @@
+{
+  "id": 135,
+  "slug": "lamy-pico",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Lamy Pico: Análisis del Bolígrafo Telescópico de Bolsillo y Recambio M22",
+  "metaDescription": "Análisis técnico de Lamy Pico: especificaciones, compatibilidad de cartuchos, pros, contras y alternativas reales en Amazon (Lamy Pico y Fisher Space.",
+  "primaryKeyword": "lamy pico boligrafo bolsillo",
+  "secondaryKeywords": [
+    "lamy pico",
+    "fisher space pen bullet",
+    "kaweco sport",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Lamy Pico en Amazon",
+  "amazonBrandsModels": [
+    "Lamy Pico",
+    "Fisher Space Pen Bullet",
+    "Kaweco Sport"
+  ],
+  "penSpecBadge": {
+    "category": "Bolígrafo telescópico de bolsillo (EDC)",
+    "fillingSystem": "Recambio propietario compacto Lamy M22 (aceite de viscosidad media)",
+    "nibOrRefill": "Bola de tungsteno en grosores F (0,5 mm), M (0,7 mm) y B (1,0 mm)",
+    "idealPaper": "Papel estándar de 70–100 g/m², libretas de bolsillo y recibos térmicos",
+    "compatibilityAlert": "NO admite recambios Parker G2 ni Lamy M16 estándar; utiliza exclusivamente el cartucho corto Lamy M22."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1639,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Lamy Pico es uno de los bolígrafos de bolsillo mejor resueltos a nivel mecánico: pasa de medir 92 mm cerrado a 123 mm abierto con una sola pulsación, ofreciendo la ergonomía de un instrumento de tamaño completo sin ocupar espacio en el pantalón. Su punto débil es la dependencia exclusiva del recambio propietario Lamy M22, aunque compensa con un mecanismo telescópico sin holguras y un tope antivuelco muy práctico.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Lamy Pico frente a sus rivales directos de bolsillo en Amazon",
+    "headers": [
+      "Modelo",
+      "Longitud cerrado / abierto",
+      "Peso aprox.",
+      "Recambio compatible",
+      "Mecanismo"
+    ],
+    "rows": [
+      [
+        "Lamy Pico",
+        "92 mm / 123 mm",
+        "22 g",
+        "Lamy M22 (propietario)",
+        "Telescópico por pulsación"
+      ],
+      [
+        "Fisher Space Pen Bullet",
+        "95 mm / 133 mm",
+        "20 g",
+        "Fisher PR presurizado (+ adapt. Parker)",
+        "Capuchón posteable"
+      ],
+      [
+        "Kaweco Skyline Sport Bolígrafo",
+        "105 mm (sin capuchón)",
+        "12 g",
+        "D1 mini multipen",
+        "Pulsador metálico superior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lamy Pico",
+      "badge": "Análisis principal",
+      "bestFor": "Quienes buscan un bolígrafo EDC elegante que se despliegue con una sola mano y alcance tamaño normal al escribir",
+      "category": "Bolígrafo telescópico metálico de bolsillo",
+      "fillingSystem": "Cartucho corto Lamy M22 de tinta al aceite",
+      "nibOrTip": "Punta M (media) de serie; disponible en F y B por separado",
+      "priceRange": "42–58 €",
+      "keySpecs": [
+        "Cuerpo cilíndrico de latón lacado o acabado cromado según edición",
+        "Mecanismo telescópico de doble resorte que extiende el cuerpo 31 mm",
+        "Pequeño logotipo en relieve que actúa como freno antivuelco sobre la mesa",
+        "Longitud cerrada de 92 mm y diámetro de 12 mm"
+      ],
+      "pros": [
+        "Operación instantánea con una sola mano, sin capuchones que perder",
+        "En posición abierta resulta cómodo incluso para sesiones medias de notas",
+        "Construcción sólida con peso equilibrado (22 g) y cero vibración en la punta"
+      ],
+      "cons": [
+        "Solo acepta recambios Lamy M22, más difíciles de encontrar en papelerías de barrio",
+        "Carece de clip, pensado para ir suelto en el bolsillo o en una funda",
+        "Los acabados lacados mate pueden marcarse si comparten bolsillo con llaves"
+      ],
+      "analysis": "Diseñado por Franco Clivio para Lamy, el Pico resuelve el dilema clásico de los bolígrafos diminutos: casi todos resultan incómodos si no tienen capuchón posteable. Aquí, una pulsación firme en la base desbloquea el cilindro interior y saca la punta a la vez. El deslizamiento es suave, con un clic mecánico preciso, y sus 12 mm de grosor evitan la fatiga.",
+      "queryES": "lamy pico boligrafo",
+      "queryUS": "Lamy Pico ballpoint pen"
+    },
+    {
+      "name": "Fisher Space Pen Bullet",
+      "badge": "Alternativa todo terreno",
+      "bestFor": "Escribir en cualquier ángulo, bajo lluvia, sobre papel graso o en temperaturas extremas",
+      "category": "Bolígrafo compacto de latón con recambio presurizado",
+      "fillingSystem": "Cartucho presurizado Fisher PR4",
+      "nibOrTip": "Punta media con tinta tixotrópica sellada por nitrógeno",
+      "priceRange": "28–40 €",
+      "keySpecs": [
+        "Cuerpo de latón macizo cromado o lacado negro mate",
+        "Longitud cerrada de 95 mm; posteado llega a 133 mm",
+        "Escribe boca arriba, en humedad y entre -35 °C y +120 °C",
+        "Opcionalmente disponible con clip desmontable"
+      ],
+      "pros": [
+        "Fiabilidad absoluta tras años guardado en una mochila o guantera",
+        "Al postear el capuchón ofrece una palanca excelente de 133 mm",
+        "El recambio Fisher PR incluye adaptador para usarse en bolígrafos Parker"
+      ],
+      "cons": [
+        "Requiere dos manos para quitar el capuchón y encajarlo detrás",
+        "La tinta presurizada puede dejar pequeños grumos en el trazo inicial"
+      ],
+      "analysis": "El Fisher Space Pen Bullet es el rival histórico del Lamy Pico. Si priorizas la rapidez de desenfundado para apuntar un número con una mano, el Lamy Pico gana por su pulsador telescópico. Si necesitas un instrumento indestructible para trabajo de campo o viajes, el cartucho presurizado del Fisher no tiene rival.",
+      "queryES": "fisher space pen bullet boligrafo",
+      "queryUS": "Fisher Space Pen Bullet 400"
+    },
+    {
+      "name": "Kaweco Sport",
+      "badge": "Alternativa con clip y G2/D1",
+      "bestFor": "Amantes del diseño octogonal clásico que prefieren un cuerpo ligero de resina o aluminio",
+      "category": "Bolígrafo compacto octogonal",
+      "fillingSystem": "Recambio estándar D1 (versión Sport estándar) o G2 en modelos específicos",
+      "nibOrTip": "Punta M de serie con amplia compatibilidad de tintas híbridas D1",
+      "priceRange": "22–35 € (resina) / 65–85 € (AL Sport)",
+      "keySpecs": [
+        "Cuerpo octogonal de 105 mm que impide que ruede por el escritorio",
+        "Admite clip octogonal deslizable de acero en varios acabados",
+        "Disponible en resina ABS ligera (12 g) o aluminio mecanizado",
+        "Mecanismo de pulsador silencioso de latón"
+      ],
+      "pros": [
+        "Compatible con recambios D1 de terceros como Jetstream SXR-200 o Schmidt",
+        "Geometría ergonómica que guía los dedos de forma natural",
+        "Muy fácil de combinar con estuches y fundas de cuero Kaweco"
+      ],
+      "cons": [
+        "No se alarga al escribir: sus 105 mm pueden quedarse cortos para manos grandes",
+        "Los recambios D1 tienen menor capacidad de tinta que un M22"
+      ],
+      "analysis": "La versión bolígrafo del Kaweco Sport aporta lo que le falta al Lamy Pico: libertad total para elegir recambio. Al aceptar cartuchos universales D1, puedes instalar tinta híbrida (como Uni Jetstream) para lograr un trazo más fluido que la tinta de aceite de Lamy, aunque sus 105 mm fijos resultan menos cómodos en textos largos.",
+      "queryES": "kaweco sport boligrafo",
+      "queryUS": "Kaweco Classic Sport ballpoint pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-telescopica-franco-clivio",
+      "heading": "Cómo funciona el mecanismo telescópico del Lamy Pico",
+      "paragraphs": [
+        "El atractivo principal del Lamy Pico no es estético, sino cinemático. Cuando el bolígrafo está cerrado mide apenas 92 milímetros, una longitud similar a la de un mechero pequeño o una llave de coche. Al presionar el extremo trasero con el pulgar, un sistema interno de leva y doble muelle empuja el cuerpo exterior hacia atrás mientras proyecta la punta del recambio hacia delante.",
+        "En menos de medio segundo el instrumento gana 31 milímetros reales de longitud, alcanzando los 123 milímetros. A diferencia de otros bolígrafos telescópicos baratos donde el tramo móvil baila al apoyarlo sobre el papel, la tolerancia de mecanizado del Pico bloquea ambas mitades con firmeza. Para cerrarlo basta otra pulsación idéntica en la base: todo vuelve a su cápsula protectora sin dejar la punta expuesta a manchar la tela del bolsillo."
+      ],
+      "callout": {
+        "label": "Detalle de ingeniería",
+        "text": "El logotipo cromado de Lamy que sobresale ligeramente en el lateral actúa como tope antivuelco para evitar que ruede."
+      }
+    },
+    {
+      "id": "recambio-lamy-m22-rendimiento",
+      "heading": "El recambio Lamy M22: tinta, duración y compatibilidad",
+      "paragraphs": [
+        "Para lograr que un bolígrafo de 92 mm alcance 123 mm al abrirse, Lamy tuvo que diseñar un cartucho más corto que el M16 convencional. El resultado es el Lamy M22, un recambio metálico compacto de tinta tradicional a base de aceite. Se fabrica en azul, negro y rojo, y en tres anchos de bola: F (fino), M (medio) y B (grueso).",
+        "En escritura diaria, el M22 ofrece un trazo constante y seco al instante, aunque exige algo más de presión vertical que un bolígrafo de gel o de tinta híbrida como el Pilot Acroball o el Uni Jetstream. Si estás acostumbrado al deslizamiento casi sin fricción de una estilográfica o un rollerball, notarás esa resistencia característica de la pasta oleosa. A cambio, no traspasa el papel fino de las agendas y resiste la humedad sin emborronarse."
+      ],
+      "bullets": [
+        "Compatibilidad estricta: el Lamy M22 NO es intercambiable con el estándar internacional Parker G2 ni con el formato corto D1.",
+        "Cebado inicial: al estrenar un recambio nuevo, conviene trazar un par de círculos sobre papel reciclado para activar el flujo de la bola.",
+        "Compra inteligente: al pedir el Lamy Pico en Amazon, merece la pena añadir un par de recambios M22 de repuesto en el mismo carrito para ahorrar envíos."
+      ]
+    },
+    {
+      "id": "acabados-y-resistencia-en-el-bolsillo",
+      "heading": "Acabados disponibles y desgaste real en uso diario (EDC)",
+      "paragraphs": [
+        "Lamy comercializa el Pico en múltiples acabados sobre base de latón: cromo brillante, laca negra mate, azul imperial, blanco, rojo o acero cepillado. El peso ronda los 22 gramos, lo bastante denso para transmitir solidez sin pesar en el bolsillo.",
+        "Conviene valorar la durabilidad superficial antes de elegir color. El cromo espejo marca las huellas, pero resiste roces leves. Las versiones lacadas lucen bien al principio, aunque junto a llaves acaban mostrando desconchados en los bordes. El negro mate y el acero cepillado son los más sufridos."
+      ]
+    },
+    {
+      "id": "ergonomia-y-escenarios-de-uso",
+      "heading": "Ergonomía en mano: para quién es (y para quién no) el Lamy Pico",
+      "paragraphs": [
+        "Con sus 12 milímetros de diámetro, el Lamy Pico es sorprendentemente cómodo para manos medianas y grandes. La transición entre el cuerpo principal y la pieza delantera es continua, sin escalones ni roscas que claven los dedos al sujetar el bolígrafo cerca de la punta. Eso lo sitúa muy por delante de bolígrafos metálicos finos como el Cross Classic Century en sesiones de diez o quince minutos.",
+        "Sin embargo, su diseño liso carece de zona de agarre texturizada y de clip. Si sudas de las manos con facilidad o necesitas sujetar el bolígrafo en el bolsillo de una camisa o en la cubierta de un cuaderno, echarás en falta un clip tradicional. En ese escenario, un Kaweco Sport con clip o un Parker Jotter resultan más prácticos, aunque pierdan el factor sorpresa y la compacidad extrema del Pico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu Lamy Pico y no equivocarte con el acabado ni el recambio",
+    "paragraphs": [
+      "Si vas a comprar el Lamy Pico como bolígrafo personal para llevar a diario en el bolsillo del pantalón o en una funda pequeña junto a la cartera, elige el acabado negro mate o el cromado cepillado: envejecen mucho mejor que la laca brillante. Si buscas un regalo de diseño industrial que sorprenda al abrir la caja, los colores vivos como el rojo o el azul imperial destacan al instante.",
+      "Antes de cerrar el pedido en Amazon, revisa qué punto incluye el vendedor (casi siempre M negro o azul) y añade un recambio Lamy M22 en grosor F si tienes letra pequeña o escribes en agendas A6. Si prefieres un bolígrafo que escriba bajo la lluvia o sobre superficies difíciles, quédate con el Fisher Space Pen Bullet; si quieres libertad total de tintas híbridas y clip para la libreta, opta por el Kaweco Sport."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué recambio usa exactamente el Lamy Pico?",
+      "answer": "Utiliza exclusivamente el recambio compacto Lamy M22, disponible en tinta negra, azul y roja y en grosores F, M y B. No es compatible con recambios Parker G2, Lamy M16 ni D1."
+    },
+    {
+      "question": "¿Se abre accidentalmente el Lamy Pico dentro del bolsillo?",
+      "answer": "Es muy raro que ocurra. El botón trasero requiere una pulsación decidida y un recorrido completo hasta el clic de bloqueo; la presión habitual al sentarse con el pantalón no suele activar el mecanismo."
+    },
+    {
+      "question": "¿El Lamy Pico incluye clip o funda en la caja?",
+      "answer": "No incluye clip, ya que su cilindro liso está pensado para deslizarse en el bolsillo y frenar sobre la mesa gracias al logotipo en relieve. Algunos vendedores incluyen una pequeña caja de cartón Lamy, pero normalmente sin funda de cuero."
+    },
+    {
+      "question": "¿Es mejor el Lamy Pico o el Fisher Space Pen Bullet para llevar a diario?",
+      "answer": "El Lamy Pico es más rápido y cómodo para notas rápidas con una sola mano porque se despliega al pulsar. El Fisher Space Pen Bullet requiere dos manos para quitar y postear el capuchón, pero su tinta presurizada escribe en condiciones extremas donde un bolígrafo normal falla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": 116,
+  "slug": "ph-de-las-tintas-estilograficas-alcalinas-acidas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "El pH de las Tintas Estilográficas: Tintas Japonesas Alcalinas vs Europeas",
+  "metaDescription": "Guía práctica sobre ph tintas pluma estilografica vintage: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "ph tintas pluma estilografica vintage",
+  "secondaryKeywords": [
+    "ph tintas pluma",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre ph tintas pluma estilografica vintage",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Química y mantenimiento de tintas estilográficas",
+    "fillingSystem": "Aplica especialmente a sacos de látex, diafragmas Vacumatic y celuloide vintage",
+    "nibOrRefill": "Plumines de oro (inertes al pH) vs acero chapado (sensible a acidez extrema)",
+    "idealPaper": "Papel encolado de 80–100 g/m² para evitar reacciones de saturación",
+    "compatibilityAlert": "Nunca mezcles una tinta alcalina japonesa con una tinta ácida europea en la misma pluma sin un lavado completo previo: pueden precipitar grumos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1358,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pH de una tinta estilográfica mide su grado de acidez o alcalinidad en una escala de 0 a 14 (7 es neutro). Mientras la mayoría de las tintas japonesas modernas (Pilot Iroshizuku, Sailor) son alcalinas (pH 8,0–9,5) para maximizar la fluidez, muchas tintas europeas clásicas (Waterman, Pelikan, Herbin o ferrogálicas) son neutras o ácidas (pH 2,0–7,0). En plumas modernas de resina y pistón ambas son seguras, pero en plumas vintage con saco de látex conviene evitar tintas muy alcalinas.",
+  "comparisonTable": {
+    "caption": "Rango aproximado de pH por familia de tintas y compatibilidad",
+    "headers": [
+      "Familia / Marca de tinta",
+      "Rango de pH aprox.",
+      "Carácter químico",
+      "Segura en pluma vintage (látex)",
+      "Segura en pluma moderna"
+    ],
+    "rows": [
+      [
+        "Waterman / Parker Quink",
+        "6,0 – 7,2",
+        "Ligeramente ácida a neutra",
+        "Sí (estándar de referencia)",
+        "Sí"
+      ],
+      [
+        "Pelikan 4001 (colores estándar)",
+        "4,5 – 6,8",
+        "Ácida suave a neutra",
+        "Sí, con limpieza regular",
+        "Sí"
+      ],
+      [
+        "Pilot Iroshizuku / Sailor",
+        "8,2 – 9,5",
+        "Alcalina",
+        "No recomendada en sacos de látex",
+        "Sí"
+      ],
+      [
+        "Ferrogálicas modernas (R&K Salix, Platinum Classic)",
+        "2,0 – 3,5",
+        "Fuertemente ácida",
+        "Solo con plumín de oro y lavado frecuente",
+        "Sí (evitar acero barato sin uso)"
+      ],
+      [
+        "Herbin / Diamine estándar",
+        "5,5 – 7,5",
+        "Neutra o suave",
+        "Sí (salvo colores muy saturados)",
+        "Sí"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Waterman Serenity Blue (Azul Serenidad)",
+      "badge": "Segura para vintage",
+      "bestFor": "Probar y usar plumas antiguas con saco de látex, celuloide o sistemas delicados",
+      "category": "Tinta equilibrada de pH suave",
+      "fillingSystem": "Tintero de 50 ml apto para cualquier sistema de carga",
+      "nibOrTip": "Flujo medio ideal para todo tipo de plumines",
+      "priceRange": "9–13 €",
+      "keySpecs": [
+        "Fórmula clásica europea con pH próximo a la neutralidad",
+        "No contiene partículas sólidas ni pigmentos insolubles",
+        "Fácil de limpiar con agua templada en pocos enjuagues"
+      ],
+      "pros": [
+        "Considerada por restauradores la tinta más segura para plumas vintage",
+        "No tiñe ni ataca goma laca, celuloide ni sacos de caucho"
+      ],
+      "cons": [
+        "No es resistente al agua",
+        "Color azul clásico sin efectos llamativos"
+      ],
+      "analysis": "Cuando un restaurador entrega una Parker 51, una Sheaffer Snorkel o una Waterman de los años treinta recién reparada, casi siempre recomienda empezar con Waterman Serenity Blue. Su química estable, sin exceso de tensioactivos ni alcalinidad agresiva, permite evaluar el flujo real del alimentador de ebonita sin poner en riesgo los sellos internos.",
+      "queryES": "tinta Waterman Serenity Blue tintero",
+      "queryUS": "Waterman Serenity Blue fountain pen ink"
+    },
+    {
+      "name": "Pilot Iroshizuku Kon-Peki",
+      "badge": "Alcalina de alto flujo",
+      "bestFor": "Plumas modernas con trazos finos o secos que necesitan máxima lubricación",
+      "category": "Tinta japonesa alcalina de lujo",
+      "fillingSystem": "Tintero de vidrio de 50 ml con base cóncava",
+      "nibOrTip": "Fluidez alta para plumines EF, F, M y B",
+      "priceRange": "24–32 €",
+      "keySpecs": [
+        "Formulación alcalina (pH ~9) que aporta suavidad inmediata al trazo",
+        "Color azul cerúleo vibrante con ligero brillo rojizo en papel satinado",
+        "Botella pesada con depósito inferior para apurar las últimas cargas"
+      ],
+      "pros": [
+        "Mejora al instante el deslizamiento de plumines secos o japoneses EF",
+        "Secado limpio sin formar costras en el alimentador"
+      ],
+      "cons": [
+        "No debe usarse de forma continuada en plumas vintage con saco de látex",
+        "Precio elevado por mililitro frente a tintas europeas"
+      ],
+      "analysis": "La gama Pilot Iroshizuku ilustra perfectamente por qué los fabricantes japoneses optan por fórmulas alcalinas. Un pH por encima de 8,5 mantiene los colorantes disueltos con mayor soltura y reduce la tensión superficial sobre el alimentador de plástico ABS. En una pluma moderna de pistón o convertidor de silicona funciona de maravilla, pero esa misma alcalinidad puede acelerar el reblandecimiento de sacos de látex antiguos.",
+      "queryES": "tinta Pilot Iroshizuku Kon-Peki",
+      "queryUS": "Pilot Iroshizuku Kon-Peki ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tintas-japonesas-son-alcalinas-y-europeas-acidas",
+      "heading": "Por qué muchas tintas japonesas son alcalinas y las europeas ácidas o neutras",
+      "level": 2,
+      "paragraphs": [
+        "El pH de una tinta no es un accidente de fabricación, sino una decisión química pensada para equilibrar fluidez, conservación en el tintero y compatibilidad con los materiales de cada marca. En Japón, casas como Pilot y Sailor diseñan sus plumines con puntos muy finos (EF y F) que exigen un paso de tinta constante por canales estrechos. Formular la tinta en un entorno alcalino (entre pH 8,2 y 9,5) ayuda a mantener el flujo vivo, lubrica el contacto del iridio con el papel y evita que el colorante precipite.",
+        "En Europa, la tradición parte de tintas históricas pensadas para plumines más anchos y depósitos con piezas de goma natural o metales sensibles. Marcas como Waterman, Parker o Pelikan suelen moverse en un pH ligeramente ácido o cercano al neutro (entre 4,5 y 7,2). Un entorno moderadamente ácido frena de forma natural la proliferación de hongos y bacterias dentro del tintero sin necesidad de biocidas agresivos, y en el caso extremo de las tintas ferrogálicas (pH 2,0–3,5) es imprescindible para mantener el hierro disuelto hasta que reacciona con el oxígeno sobre el papel."
+      ]
+    },
+    {
+      "id": "impacto-del-ph-en-plumas-vintage-y-materiales",
+      "heading": "Cómo afecta el pH a las plumas vintage: látex, celuloide y goma laca",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas únicamente estilográficas modernas fabricadas con resina acrílica, policarbonato, convertidores de polipropileno y juntas de silicona, el pH de cualquier tinta comercial estándar apenas supondrá un problema. Los plásticos actuales son prácticamente inmunes tanto a la alcalinidad de una Iroshizuku como a la acidez suave de una Pelikan 4001.",
+        "La situación cambia por completo en estilográficas vintage anteriores a 1960. Muchas cargas de palanca, botón o sistema Vacumatic emplean sacos de látex natural o diafragmas flexibles fijados con goma laca (shellac). Las tintas fuertemente alcalinas atacan progresivamente el látex, volviéndolo pegajoso y quebradizo en cuestión de meses, y pueden debilitar la goma laca o decolorar ciertos celuloides delicados. Por el lado opuesto, las tintas ferrogálicas muy ácidas son seguras para los sacos y el oro de 14 quilates, pero si se dejan secar durante semanas pueden picar los plumines de acero antiguos o los anillos chapados en contacto con la sección."
+      ],
+      "bullets": [
+        "Sacos de látex y diafragmas Vacumatic: usa tintas neutras o suaves (Waterman, Parker Quink, J. Herbin clásica).",
+        "Sacos modernos de silicona: toleran bien las tintas alcalinas, aunque la silicona deja pasar aire más rápido y evapora agua.",
+        "Plumines de oro de 14k o 18k: resisten sin problema cualquier pH comercial, incluido el ferrogálico.",
+        "Plumines de acero vintage o chapados: evita dejar tintas ferrogálicas cargadas durante meses sin escribir."
+      ]
+    },
+    {
+      "id": "peligro-mezclar-tintas-alcalinas-y-acidas",
+      "heading": "Qué ocurre si mezclas una tinta alcalina con una tinta ácida",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más habituales que terminan atascando el alimentador no viene de usar una tinta concreta, sino de cambiar de marca sin lavar la pluma a fondo. Si dentro del alimentador quedan restos de una tinta japonesa alcalina (pH 9) y recargas encima una tinta europea ácida (pH 4) —o viceversa—, se produce una reacción ácido-base en miniatura justo en los microcanales del colector.",
+        "Ese cambio brusco de pH altera la solubilidad de los colorantes y puede generar precipitados sólidos, flóculos o una pasta densa imposible de deshacer con un simple enjuague rápido. Si vas a pasar de una Sailor o Pilot Iroshizuku a una Pelikan o Diamine, vacía por completo la pluma y circula agua limpia (o agua destilada con una gota mínima de detergente neutro) hasta que salga totalmente transparente."
+      ],
+      "callout": {
+        "label": "Regla de taller",
+        "text": "Nunca mezcles tintas de distintas marcas en un vial para crear colores propios sin probar primero la mezcla en un tubo de ensayo transparente y dejarla reposar 48 horas en busca de sedimentos."
+      }
+    },
+    {
+      "id": "guia-practica-elegir-tinta-segun-tu-pluma",
+      "heading": "Guía rápida para elegir tinta según el tipo de estilográfica",
+      "level": 2,
+      "paragraphs": [
+        "Para no complicarte con tiras reactivas, basta con seguir tres criterios prácticos. Primero, en plumas antiguas restauradas con saco de látex, quédate con colores clásicos de Waterman, Parker Quink o Pelikan 4001 (evitando los rojos, púrpuras muy saturados y gamas alcalinas japonesas). Segundo, en plumas modernas con plumines secos o trazos ultrafinos que rascan ligeramente, una tinta alcalina como Pilot Iroshizuku o Sailor aporta un extra de lubricación inmediata.",
+        "Tercero, si necesitas resistencia documental al agua mediante tintas ferrogálicas ácidas, úsalas preferiblemente en plumas modernas con plumín de oro o acero inoxidable de buena calidad y buen sellado de capuchón, programando una limpieza con agua cada cuatro o seis semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las tintas Pilot Iroshizuku dañan las plumas de marcas europeas modernas como Lamy o Pelikan?",
+      "answer": "No. Las plumas modernas como Lamy Safari, TWSBI o Pelikan Souverän utilizan plásticos técnicos, ebonita y juntas sintéticas que resisten sin problemas el pH alcalino de Pilot Iroshizuku o Sailor."
+    },
+    {
+      "question": "¿Es seguro usar tinta ferrogálica en una pluma estilográfica diaria?",
+      "answer": "Sí, siempre que sea una ferrogálica moderna formulada para estilográfica (como Rohrer & Klingner Salix o Platinum Classic) y mantengas la pluma en uso regular, lavándola con agua cada mes para evitar depósitos."
+    },
+    {
+      "question": "¿Cómo sé si una tinta es alcalina o ácida si el fabricante no lo indica en la caja?",
+      "answer": "Como norma general, las tintas japonesas basadas en colorante (Pilot Iroshizuku, Sailor Shikiori) son alcalinas, mientras que la mayoría de las tintas europeas tradicionales (Waterman, Pelikan 4001, J. Herbin) son neutras o ligeramente ácidas. También puedes comprobarlo en segundos con tiras de pH de papel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

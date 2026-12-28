@@ -1,0 +1,199 @@
+{
+  "id": 50,
+  "slug": "partes-de-una-pluma-estilografica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-iniciacion",
+  "title": "Partes de una Pluma Estilográfica: Anatomía Completa del Plumín al Barril",
+  "metaDescription": "Guía práctica sobre partes de una pluma estilografica: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en MiPluma.top.",
+  "primaryKeyword": "partes de una pluma estilografica",
+  "secondaryKeywords": [
+    "partes de una",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre partes de una pluma estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Anatomía e ingeniería de escritura",
+    "fillingSystem": "Cartucho, convertidor, émbolo o vacío",
+    "nibOrRefill": "Conjunto plumín + alimentador + collarín",
+    "idealPaper": "90 g/m² para evaluar flujo y capilaridad"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1144,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una pluma estilográfica se divide en cinco bloques funcionales: el plumín (que contacta con el papel mediante su punta de iridio), el alimentador (que dosifica tinta y aire por capilaridad), la boquilla o sección de agarre, el barril con su depósito de carga y el capuchón hermético que evita la evaporación.",
+  "comparisonTable": {
+    "caption": "Componentes principales de una estilográfica y su función hidráulica o mecánica",
+    "headers": [
+      "Componente",
+      "Material habitual",
+      "Función principal",
+      "Avería típica si falla"
+    ],
+    "rows": [
+      [
+        "Plumín e iridio",
+        "Acero, oro 14k/18k, aleación PGM",
+        "Transferir la tinta al papel con suavidad",
+        "Rasca o corta el trazo si se desalinea"
+      ],
+      [
+        "Alimentador",
+        "Plástico ABS moldeado o ebonita",
+        "Intercambiar tinta y aire por capilaridad",
+        "Goteo excesivo o flujo seco e intermitente"
+      ],
+      [
+        "Boquilla (sección)",
+        "Resina, metal o laca",
+        "Alojar el conjunto plumín-alimentador y dar agarre",
+        "Fisuras por apriete excesivo del barril"
+      ],
+      [
+        "Barril y depósito",
+        "Resina, latón, aluminio, celuloide",
+        "Contener la reserva de tinta y equilibrar la mano",
+        "Entrada de aire o fugas en juntas tóricas"
+      ],
+      [
+        "Capuchón",
+        "Resina o metal con clip y capuchón interior",
+        "Sellar herméticamente la punta en reposo",
+        "Tinta seca tras pocos días sin escribir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TWSBI Eco",
+      "badge": "Anatomía visible",
+      "bestFor": "Observar en directo el trabajo del alimentador y el émbolo",
+      "category": "Pluma demonstrator de émbolo",
+      "fillingSystem": "Émbolo integrado de gran capacidad (1,8 ml)",
+      "nibOrTip": "Acero JoWo #4/#5 (EF, F, M, B, Stub 1.1)",
+      "priceRange": "35–45 €",
+      "keySpecs": [
+        "Cuerpo y sección transparentes que muestran el canal de tinta",
+        "Capuchón roscado con junta tórica de sellado hermético",
+        "Mecanismo de émbolo desmontable con llave incluida"
+      ],
+      "pros": [
+        "Permite ver exactamente cómo se llenan las aletas del alimentador",
+        "Gran autonomía sin depender de cartuchos desechables",
+        "Sellado sobresaliente que aguanta semanas sin evaporar tinta"
+      ],
+      "cons": [
+        "No admite cartuchos si te quedas sin tintero fuera de casa",
+        "El plástico rígido requiere no forzar las roscas al cerrar"
+      ],
+      "analysis": "La TWSBI Eco es la mejor pluma para entender la anatomía de una estilográfica en funcionamiento. Su transparencia deja a la vista cómo las laminillas del alimentador retienen el excedente de tinta ante cambios de temperatura y cómo el pistón trasero crea vacío para succionar directamente desde el tintero.",
+      "queryES": "TWSBI Eco pluma estilografica",
+      "queryUS": "TWSBI Eco fountain pen"
+    },
+    {
+      "name": "Kaweco Classic Sport",
+      "badge": "Diseño modular compacto",
+      "bestFor": "Comprender el conjunto roscado de boquilla y capuchón largo",
+      "category": "Pluma de bolsillo octogonal",
+      "fillingSystem": "Cartucho internacional corto o mini convertidor Kaweco",
+      "nibOrTip": "Acero Bock 060 intercambiable",
+      "priceRange": "22–28 €",
+      "keySpecs": [
+        "Capuchón largo que cubre casi todo el barril al cerrarse",
+        "Longitud cerrada de 10,5 cm y 13,3 cm posteada",
+        "Peso ultraligero de 11 gramos en resina ABS"
+      ],
+      "pros": [
+        "Desmontaje sencillo para limpiar boquilla y alimentador",
+        "Compatible con cartuchos universales estándar económicos",
+        "Muy resistente para llevar a diario en el bolsillo"
+      ],
+      "cons": [
+        "El mini convertidor tiene capacidad reducida (unos 0,5 ml)",
+        "El clip metálico se vende como accesorio aparte"
+      ],
+      "analysis": "La Kaweco Classic Sport demuestra cómo la proporción entre capuchón y barril define la ergonomía de una pluma. Aunque su depósito es compacto, incorpora un conjunto de plumín y alimentador de tamaño completo que ofrece un flujo estable y piezas fáciles de sustituir.",
+      "queryES": "Kaweco Classic Sport pluma estilografica",
+      "queryUS": "Kaweco Classic Sport fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-plumin-y-su-geometria",
+      "heading": "El plumín: punta de iridio, gavilanes y respiradero",
+      "paragraphs": [
+        "El plumín es la pieza metálica visible en el extremo delantero, pero cada milímetro de su geometría cumple una misión física. En la punta lleva soldada una diminuta bola de aleación dura (llamada tradicionalmente iridio) encargada de resistir el roce continuo contra el papel.",
+        "Desde esa punta parte una hendidura central o corte capilar que divide el metal en dos brazos simétricos denominados gavilanes. Ese corte termina en un orificio circular llamado respiradero, cuya doble función es aliviar la tensión mecánica cuando los gavilanes flexionan y permitir que entre aire hacia el depósito."
+      ],
+      "bullets": [
+        "Hombros: los laterales anchos del plumín que determinan su rigidez estructural.",
+        "Talón o base: la parte oculta dentro de la boquilla que abraza al alimentador.",
+        "Grabados: indican la marca, el material (14K, 18K o acero) y el grosor del punto."
+      ]
+    },
+    {
+      "id": "el-alimentador-corazon-hidraulico",
+      "heading": "El alimentador: el regulador oculto de tinta y aire",
+      "paragraphs": [
+        "Justo debajo del plumín se encuentra el alimentador, una pieza habitualmente negra de plástico moldeado o ebonita (caucho vulcanizado) que constituye el verdadero motor hidráulico de la pluma. Sin un buen alimentador, toda la tinta del depósito caería de golpe por gravedad formando un manchón.",
+        "Su cara superior tiene uno o varios microcanales longitudinales que conducen la tinta por capilaridad hasta el corte del plumín, mientras un canal paralelo deja subir burbujas de aire al depósito para evitar el vacío. En la cara inferior verás unas laminillas o aletas transversales diseñadas para actuar como depósito de seguridad: si el calor de tu mano expande el aire del cartucho, el exceso de tinta queda atrapado entre esas aletas en lugar de gotear sobre el papel."
+      ]
+    },
+    {
+      "id": "boquilla-barril-y-sistemas-de-carga",
+      "heading": "Boquilla, barril y sistemas de almacenamiento",
+      "paragraphs": [
+        "El conjunto formado por plumín y alimentador se inserta (a presión o mediante un collarín roscado) dentro de la boquilla o sección de agarre. Es la zona donde apoyan tus dedos, por lo que su diámetro, textura y presencia de escalones determinan la comodidad tras media hora de escritura.",
+        "Detrás de la boquilla se enrosca el barril o cuerpo, que protege el sistema de carga. Las plumas modernas usan sobre todo cartuchos desechables, convertidores de pistón reutilizables o depósitos integrados en el propio cuerpo (émbolo, vacío o cuentagotas) que multiplican la autonomía de tinta."
+      ],
+      "callout": {
+        "label": "Precaución al limpiar",
+        "text": "Evita sacar a la fuerza el plumín y el alimentador de la boquilla tras cada cambio de tinta. El rozamiento continuo acaba agrandando el alojamiento; basta con enjuagar el conjunto montado usando agua templada y una pera de goma."
+      }
+    },
+    {
+      "id": "el-capuchon-y-el-sellado",
+      "heading": "El capuchón: mucho más que un adorno con clip",
+      "paragraphs": [
+        "Como la tinta de estilográfica es líquida y contiene un alto porcentaje de agua, dejar la punta expuesta al aire seca el canal del alimentador en cuestión de minutos. Por eso el capuchón incorpora en su interior un segundo cilindro ajustado llamado capuchón interno (inner cap) que encaja alrededor de la boquilla.",
+        "Los cierres pueden ser a presión (clic rápido ideal para notas frecuentes) o a rosca (más seguros en bolsillos y mochilas). En el exterior se montan el clip de sujeción y los anillos decorativos, que además refuerzan el borde del capuchón frente a grietas por impacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Para qué sirve exactamente el agujero redondo del plumín?",
+      "answer": "El respiradero cumple dos funciones: frena la propagación de grietas por fatiga del metal cuando los gavilanes se abren al escribir y facilita la entrada de aire hacia el canal del alimentador para equilibrar la presión."
+    },
+    {
+      "question": "¿Es mejor un alimentador de ebonita o uno de plástico ABS?",
+      "answer": "El plástico ABS ofrece tolerancias industriales muy precisas y es suficiente para casi cualquier pluma moderna. La ebonita es naturalmente más hidrófila, por lo que moja mejor y resulta muy apreciada en plumines flexibles o de trazo muy húmedo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una sección de agarre de resina y una metálica?",
+      "answer": "La resina es cálida al tacto y ligera, ideal para sesiones largas. El metal aporta peso delantero que ayuda a no apretar, aunque puede resultar algo resbaladizo si te sudan las manos."
+    },
+    {
+      "question": "¿Todas las plumas permiten desmontar el plumín para limpiarlo?",
+      "answer": "En la mayoría de marcas (Lamy, Kaweco, TWSBI, Pelikan) es posible extraer el plumín o desenroscar la unidad completa, pero en modelos japoneses de gama alta o capuchones integrados como la Lamy 2000 conviene limitarse a enjuagues con agua sin desmontar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

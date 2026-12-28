@@ -1,0 +1,242 @@
+{
+  "id": 75,
+  "slug": "lamy-nexx",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estilograficas-iniciacion",
+  "title": "Lamy Nexx: Análisis de la Estilográfica Ergonómica con Agarre Blando",
+  "metaDescription": "Análisis técnico de Lamy Nexx: ergonomía del agarre blando, compatibilidad de cartuchos T10 y Z28, plumines Z50 y comparativa frente a Lamy Safari y Pelikan Twist.",
+  "primaryKeyword": "lamy nexx pluma estilografica",
+  "secondaryKeywords": [
+    "lamy nexx",
+    "lamy safari",
+    "pelikan twist",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Lamy Nexx en Amazon",
+  "amazonBrandsModels": [
+    "Lamy Nexx",
+    "Lamy Safari",
+    "Pelikan Twist"
+  ],
+  "penSpecBadge": {
+    "category": "Pluma estilográfica escolar y de iniciación ergonómica",
+    "fillingSystem": "Cartucho propietario Lamy T10 o convertidor Lamy Z28",
+    "nibOrRefill": "Plumín de acero Lamy Z50 intercambiable (A, EF, F, M, B, LH)",
+    "idealPaper": "Papel de 80 a 100 g/m² satinado o de cuaderno escolar de buena fibra",
+    "compatibilityAlert": "NO admite cartuchos internacionales universales. Requiere exclusivamente cartuchos Lamy T10 o el convertidor Lamy Z28."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1520,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Lamy Nexx es la estilográfica ideal si buscas la fiabilidad mecánica y los plumines intercambiables de la Lamy Safari pero prefieres una sección de agarre blanda y redondeada en lugar de plástico rígido con aristas. Su cuerpo de aluminio anodizado ligero (unos 16 g) y su boquilla antideslizante de elastómero la convierten en una opción excelente para sesiones largas de apuntes, estudiantes y usuarios con dedos sensibles.",
+  "comparisonTable": {
+    "caption": "Lamy Nexx frente a Lamy Safari y Pelikan Twist en Amazon",
+    "headers": [
+      "Modelo",
+      "Material del cuerpo",
+      "Tipo de agarre",
+      "Sistema de carga",
+      "Plumines compatibles"
+    ],
+    "rows": [
+      [
+        "Lamy Nexx",
+        "Aluminio anodizado + capuchón plástico",
+        "Triangular blando (elastómero antideslizante)",
+        "Lamy T10 / Convertidor Z28",
+        "Lamy Z50 (EF, F, M, B, A, LH)"
+      ],
+      [
+        "Lamy Safari",
+        "Plástico ABS rígido",
+        "Triangular marcado con aristas definidas",
+        "Lamy T10 / Convertidor Z28",
+        "Lamy Z50 (EF, F, M, B, A, LH)"
+      ],
+      [
+        "Pelikan Twist",
+        "Resina plástica torsionada",
+        "Ergonómico blando para diestros y zurdos",
+        "Cartucho internacional corto o largo",
+        "Plumín Pelikan integrado (F o M)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lamy Nexx",
+      "badge": "Mejor agarre blando",
+      "bestFor": "Estudiantes, escritura prolongada y transición desde el bolígrafo sin fatiga",
+      "category": "Estilográfica ergonómica de aluminio",
+      "fillingSystem": "Cartucho propietario Lamy T10 o convertidor Z28",
+      "nibOrTip": "Acero Lamy Z50 (habitual en punto A para iniciación o M)",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Cuerpo de aluminio anodizado de perfil triangular suave que evita que ruede en la mesa",
+        "Sección de agarre recubierta de goma termoplástica antideslizante",
+        "Capuchón plástico a presión con versiones estándar y Nexx M (con clip metálico)",
+        "Compatible con toda la gama de plumines intercambiables Lamy Z50"
+      ],
+      "pros": [
+        "No clava aristas en los dedos aunque aprietes al escribir",
+        "Peso muy contenido que permite redactar páginas enteras sin cansancio",
+        "Misma calidad de flujo y alimentador que la gama Safari/AL-Star"
+      ],
+      "cons": [
+        "No tiene ventana lateral para vigilar el nivel de tinta",
+        "La goma del agarre puede acumular polvo o desgastarse tras años de uso intenso"
+      ],
+      "analysis": "Pensada para el entorno escolar alemán, la Lamy Nexx resuelve la principal queja frente a la Lamy Safari: los bordes duros de su boquilla triangular. Aquí el perfil guía los dedos con ángulos suavizados recubiertos de elastómero mate. El cuerpo de aluminio cepillado aporta ligereza y su forma ligeramente facetada impide que ruede en la mesa. La Nexx clásica monta capuchón plástico con ojal superior, mientras que la Nexx M añade un clip metálico convencional.",
+      "queryES": "Lamy Nexx pluma estilografica",
+      "queryUS": "Lamy Nexx fountain pen"
+    },
+    {
+      "name": "Lamy Safari",
+      "badge": "Estándar de iniciación",
+      "bestFor": "Quienes buscan máxima durabilidad, clip robusto y ventana de tinta",
+      "category": "Estilográfica de plástico ABS",
+      "fillingSystem": "Cartucho Lamy T10 o convertidor Z28",
+      "nibOrTip": "Acero Lamy Z50 (EF, F, M, B, LH)",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Construcción íntegra en plástico ABS de alta resistencia al impacto",
+        "Ventana lateral en el barril para comprobar el cartucho restante",
+        "Clip metálico de alambre con muelle muy firme",
+        "Sección de agarre triangular rígida con rebajes marcados"
+      ],
+      "pros": [
+        "Prácticamente indestructible para el transporte diario en mochila",
+        "Permite ver cuánta tinta queda sin desenroscar el cuerpo",
+        "Enorme variedad de colores y ediciones especiales"
+      ],
+      "cons": [
+        "El agarre rígido resulta incómodo si sujetas la pluma muy cerca del plumín o con rotación",
+        "El convertidor Z28 se vende por separado en la mayoría de packs"
+      ],
+      "analysis": "La Lamy Safari comparte el mismo alimentador y plumín Z50 que la Nexx. Su ventaja práctica es la ventana lateral de tinta y un clip de alambre muy firme. Sin embargo, su sección triangular de plástico duro obliga a una postura más rígida.",
+      "queryES": "Lamy Safari pluma estilografica",
+      "queryUS": "Lamy Safari fountain pen"
+    },
+    {
+      "name": "Pelikan Twist",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos ajustados y usuarios que prefieren cartuchos universales",
+      "category": "Estilográfica ergonómica torsionada",
+      "fillingSystem": "Cartucho internacional universal (corto o largo)",
+      "nibOrTip": "Acero inoxidable Pelikan en punto M o F",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Diseño retorcido en espiral adaptado a manos diestras y zurdas",
+        "Zona de agarre ligeramente engomada de tacto cálido",
+        "Admite cartuchos internacionales estándar económicos",
+        "Capuchón a presión con cierre hermético que evita la evaporación"
+      ],
+      "pros": [
+        "Precio muy accesible y recambios universales fáciles de comprar",
+        "Plumín M suave con buena tolerancia al ángulo de escritura",
+        "Ergonomía simétrica válida tanto para diestros como para zurdos"
+      ],
+      "cons": [
+        "Estética juvenil que encaja menos en entornos profesionales",
+        "El plumín no se intercambia con la facilidad del sistema Z50 de Lamy"
+      ],
+      "analysis": "La Pelikan Twist compite en iniciación ergonómica con una geometría retorcida en tres caras y cartucho universal. Su plumín de acero ofrece un trazo medio húmedo que arranca al primer contacto, aunque la Lamy Nexx transmite mayor solidez metálica y más opciones de grosor.",
+      "queryES": "Pelikan Twist pluma estilografica",
+      "queryUS": "Pelikan Twist fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-agarre-blando",
+      "heading": "Ergonomía del agarre blando frente a la sección rígida de Lamy",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo diferencial de la Lamy Nexx está en su boquilla. Mientras que la Safari emplea planos rebajados en plástico duro, la Nexx recubre esa zona con un elastómero suave y redondeado.",
+        "En notas rápidas la diferencia apenas se percibe, pero al redactar apuntes durante horas el agarre blando reduce la presión de pinza y evita que los dedos resbalen."
+      ],
+      "bullets": [
+        "Guía postural sin rigidez: mantiene el concepto triangular para alinear el plumín, pero sin bordes cortantes.",
+        "Diámetro ligeramente más generoso en la zona de apoyo, lo que relaja la musculatura de la mano.",
+        "Ideal para quienes alternan entre agarre trípode clásico y agarre de cuatro dedos."
+      ],
+      "callout": {
+        "label": "Detalle de diseño",
+        "text": "Aunque el cuerpo de la Lamy Nexx es de aluminio anodizado, el capuchón es de plástico resistente. En la versión estándar carece de clip tradicional y lleva una pequeña asa superior; si necesitas clip metálico para el bolsillo, busca específicamente la versión Lamy Nexx M."
+      }
+    },
+    {
+      "id": "plumines-z50-y-punto-a",
+      "heading": "Plumines Lamy Z50: qué significa el punto A y cómo cambiarlo",
+      "level": 2,
+      "paragraphs": [
+        "Muchas unidades de Lamy Nexx se venden de serie con el plumín marcado con la letra A (de Anfänger, principiante en alemán) o con el punto M convencional. El plumín A tiene una bola de iridio ligeramente más redondeada y tolerante que un F o un EF, pensada para que la tinta fluya sin rascar incluso si el usuario gira un poco la muñeca.",
+        "La gran ventaja de la plataforma Lamy es que la Nexx utiliza exactamente los mismos plumines Z50 que la Safari, la AL-Star o la Studio. Si con el tiempo prefieres un trazo fino (F) o extrafino (EF) para cuadrículas de 5 mm, no necesitas comprar otra pluma: basta con extraer el plumín actual tirando con un trozo de cinta adhesiva o papel y deslizar el nuevo sobre las guías del alimentador."
+      ],
+      "bullets": [
+        "Punto A / M: trazo medio fluido (~0,55 mm), perfecto para papel de 80–90 g/m² y aprendizaje.",
+        "Punto F / EF: recomendados si escribes con letra pequeña o usas agendas con papel fino.",
+        "Punto LH (Left-Handed): geometría biselada pensada para zurdos que empujan el plumín."
+      ]
+    },
+    {
+      "id": "cartuchos-t10-y-convertidor-z28",
+      "heading": "Compatibilidad de tinta: cartuchos Lamy T10 y convertidor Z28",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprar una Lamy Nexx es adquirir cajas de cartuchos universales estándar pensando que servirán. Lamy utiliza un sistema propietario: la boca de entrada del alimentador es más ancha y el cartucho T10 tiene una capacidad generosa de aproximadamente 1,15 ml, superior a un cartucho corto europeo.",
+        "Si quieres usar tintas embotelladas de marcas como Pelikan, Diamine, Pilot Iroshizuku o J. Herbin, necesitarás el convertidor Lamy Z28 (el modelo rojo con dos pequeños tetones laterales que encajan en las muescas de la boquilla). El antiguo convertidor Z27 de pistón liso también encaja físicamente en la Nexx, aunque el Z28 ofrece una fijación mecánica más segura."
+      ]
+    },
+    {
+      "id": "rendimiento-en-papel-y-mantenimiento",
+      "heading": "Comportamiento sobre el papel y mantenimiento del cuerpo",
+      "level": 2,
+      "paragraphs": [
+        "El alimentador de la Lamy Nexx ofrece un flujo equilibrado: ni demasiado seco ni excesivamente húmedo. Con tinta Lamy Azul estándar o Negro en cartucho T10, arranca de inmediato tras varios días cerrada gracias al buen ajuste del capuchón a presión.",
+        "En cuanto al mantenimiento, el barril de aluminio anodizado aguanta muy bien los roces con llaves o estuches, pero el agarre blando requiere una limpieza ocasional con un paño húmedo si se mancha de tinta al recargar desde tintero. Nunca sumerjas la sección engomada en alcohol o disolventes agresivos, ya que podrían resecar el elastómero con el tiempo; agua tibia con una gota mínima de lavavajillas neutro es suficiente para limpiar el conjunto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir tu configuración de Lamy Nexx",
+    "paragraphs": [
+      "Antes de comprar la Lamy Nexx en Amazon, revisa la variante del capuchón y el grosor del plumín. La Nexx estándar sin clip suele ser más económica para estuches escolares, mientras que la Nexx M con clip metálico encaja mejor en libretas de trabajo o bolsillos.",
+      "El punto A o M viene montado por defecto y ofrece suavidad inmediata. Si tu letra es compacta o escribes en papel de oficina de 80 g/m², añade un plumín Lamy Z50 F y un convertidor Lamy Z28 para usar tinta de tintero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre la Lamy Nexx y la Lamy Nexx M?",
+      "answer": "Comparten exactamente el mismo cuerpo de aluminio, agarre blando y plumín Z50. La diferencia está en el capuchón: la Nexx clásica lleva capuchón plástico sin clip (con un pequeño ojal superior), mientras que la Nexx M incluye un clip metálico funcional y acabados más sobrios."
+    },
+    {
+      "question": "¿Sirve el convertidor Lamy Z28 para la Lamy Nexx?",
+      "answer": "Sí, el Lamy Z28 (el de émbolo rojo con pestañas laterales) es el convertidor oficial compatible con la Lamy Nexx, además de la Safari y la AL-Star."
+    },
+    {
+      "question": "¿Qué es el plumín A que trae muchas veces la Lamy Nexx?",
+      "answer": "La letra A corresponde a Anfänger (principiante). Tiene un grosor similar a un punto M (medio), pero con la punta de iridio pulida de forma más redondeada para perdonar ligeras rotaciones de la mano al escribir."
+    },
+    {
+      "question": "¿Es mejor la Lamy Nexx o la Lamy Safari para empezar?",
+      "answer": "Si te molesta notar aristas duras en los dedos o escribes durante muchas horas seguidas, la Lamy Nexx es más cómoda gracias a su agarre blando. Si valoras más tener ventana para ver el nivel de tinta y un clip muy robusto, la Lamy Safari es mejor opción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

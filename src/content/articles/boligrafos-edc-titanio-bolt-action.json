@@ -1,0 +1,307 @@
+{
+  "id": 145,
+  "slug": "boligrafos-edc-titanio-bolt-action",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Mejores Bolígrafos EDC de Titanio y Mecanismo Bolt-Action",
+  "metaDescription": "Ranking de boligrafos edc titanio bolt action: comparamos Bastion Bolt Action y Böker Plus Rocket en Amazon España y USA/Latam con tabla técnica.",
+  "primaryKeyword": "boligrafos edc titanio bolt action",
+  "secondaryKeywords": [
+    "bastion bolt action",
+    "böker plus rocket",
+    "kaweco brass sport bolígrafo",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Selección comercial especializada para boligrafos edc titanio bolt action",
+  "amazonBrandsModels": [
+    "Bastion Bolt Action",
+    "Böker Plus Rocket",
+    "Kaweco Brass Sport Bolígrafo",
+    "Rotring 600"
+  ],
+  "penSpecBadge": {
+    "category": "Bolígrafos tácticos y EDC mecanizados",
+    "fillingSystem": "Recambios Parker G2 (ISO 12757-2) o formato corto D1/Lamy M22 según modelo",
+    "nibOrRefill": "Punta retráctil por cerrojo lateral (bolt-action) o pulsador de precisión",
+    "idealPaper": "Cualquier gramaje desde 70 g/m² en libretas de campo, papel térmico o formularios",
+    "compatibilityAlert": "El titanio grado 5 (Ti-6Al-4V) es prácticamente inmune a la corrosión, pero los recambios tipo Pilot G2 son unos milímetros más largos que el estándar Parker G2 y no encajan sin recortar el tubo plástico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1485,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas un bolígrafo EDC de titanio con mecanismo bolt-action fiable para llevar a diario en el bolsillo, el Bastion Bolt Action de titanio ofrece la mejor combinación de rigidez estructural, ranura en J sin holguras y compatibilidad universal con recambios Parker G2. Para quienes priorizan un perfil ultraligero y compacto, el Böker Plus Rocket reduce el peso a menos de 25 gramos, mientras que el Kaweco Brass Sport y el Rotring 600 sirven como alternativas mecánicas de latón y aluminio moleteado.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de bolígrafos EDC de titanio y metal mecanizado en Amazon",
+    "headers": [
+      "Modelo",
+      "Material del cuerpo",
+      "Mecanismo",
+      "Recambio compatible",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Bastion Bolt Action (Titanio)",
+        "Titanio grado 5 (Ti-6Al-4V)",
+        "Cerrojo lateral en J",
+        "Parker G2 / Schmidt P900 / EasyFlow 9000",
+        "44–48 g"
+      ],
+      [
+        "Böker Plus Rocket (Titanio)",
+        "Titanio mecanizado CNC",
+        "Cerrojo lateral compacto",
+        "Lamy M22 / formato corto",
+        "22–26 g"
+      ],
+      [
+        "Kaweco Brass Sport Bolígrafo",
+        "Latón macizo sin barniz",
+        "Pulsador metálico octogonal",
+        "Formato D1 (67 mm)",
+        "39–42 g"
+      ],
+      [
+        "Rotring 600 Bolígrafo",
+        "Latón pintado y acero",
+        "Pulsador superior hexagonal",
+        "Parker G2 (ISO 12757-2)",
+        "22–24 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bastion Bolt Action (Titanio)",
+      "badge": "Mejor Bolt-Action de titanio",
+      "bestFor": "Uso diario intensivo con sensación de herramienta maciza y recambios Parker G2",
+      "category": "Bolígrafo EDC mecanizado CNC",
+      "fillingSystem": "Estándar Parker G2 (acepta gel, tinta híbrida y presurizados)",
+      "nibOrTip": "Mecanismo de cerrojo en J con pasador roscado",
+      "priceRange": "55–75 €",
+      "keySpecs": [
+        "Aleación Ti-6Al-4V microgranallada",
+        "Ranura en J fresada sin holguras",
+        "Clip profundo con tornillos Torx",
+        "137 mm de longitud y 11 mm de diámetro"
+      ],
+      "pros": [
+        "Admite los mejores recambios Parker G2 del mercado",
+        "El cerrojo en J impide aperturas accidentales",
+        "Equilibrio sólido y alta resistencia a caídas"
+      ],
+      "cons": [
+        "Sus 46 gramos cansan en sesiones largas",
+        "Conviene fijar el tornillo del perno si se acciona mucho"
+      ],
+      "analysis": "El Bastion Bolt Action en titanio es la puerta de entrada más seria al EDC mecanizado por CNC. Frente al acero inoxidable, el titanio grado 5 recorta un tercio de masa manteniendo gran resistencia y tacto cálido. Su canal interior admite recambios Parker G2 sin apenas juego axial en la punta, clave para escribir rápido en libretas de bolsillo.",
+      "queryES": "bastion bolt action titanio boligrafo",
+      "queryUS": "bastion bolt action pen titanium"
+    },
+    {
+      "name": "Böker Plus Rocket (Titanio)",
+      "badge": "Más compacto y ligero",
+      "bestFor": "Bolsillos minimalistas, organizadores EDC y porte en quinto bolsillo del vaquero",
+      "category": "Bolígrafo táctico de bolsillo",
+      "fillingSystem": "Recambio compacto tipo Lamy M22",
+      "nibOrTip": "Cerrojo lateral corto de accionamiento con el pulgar",
+      "priceRange": "50–70 €",
+      "keySpecs": [
+        "Diseño de Darriel Caston de perfil bajo",
+        "Titanio con clip mecanizado integrado",
+        "105 mm de largo para funda o bolsillo",
+        "Peso inferior a 26 gramos"
+      ],
+      "pros": [
+        "Desaparece en el bolsillo delantero sin abultar",
+        "Mecanismo simple fácil de desmontar",
+        "Resiste roces con llaves y monedas"
+      ],
+      "cons": [
+        "El recambio Lamy M22 tiene menor autonomía",
+        "Algo corto para manos muy grandes"
+      ],
+      "analysis": "El Böker Plus Rocket demuestra que un bolt-action de titanio no necesita medir catorce centímetros para ser útil en anotaciones rápidas. Pensado para apuntar listas o firmar albaranes y volver al bolsillo, sacrifica la variedad de tintas del formato Parker G2 a cambio de una portabilidad difícil de igualar.",
+      "queryES": "boker plus rocket pen titanio",
+      "queryUS": "boker plus rocket pen titanium"
+    },
+    {
+      "name": "Kaweco Brass Sport Bolígrafo",
+      "badge": "Alternativa clásica en latón",
+      "bestFor": "Quienes prefieren pátina natural y formato octogonal de bolsillo",
+      "category": "Bolígrafo EDC metálico compacto",
+      "fillingSystem": "Recambio multipen estándar D1 de 67 mm",
+      "nibOrTip": "Pulsador trasero metálico silencioso",
+      "priceRange": "65–80 €",
+      "keySpecs": [
+        "Barril octogonal de latón macizo (105 mm)",
+        "Pulsador japonés silencioso",
+        "Admite recambios D1 (Jetstream SXR-200)",
+        "Desarrolla pátina natural con el uso"
+      ],
+      "pros": [
+        "Construcción indestructible sin piezas plásticas externas",
+        "No rueda sobre mesas inclinadas",
+        "Amplia oferta de tintas D1"
+      ],
+      "cons": [
+        "Sin bolt-action ni clip incluido de serie",
+        "Menor capacidad de tinta en formato D1"
+      ],
+      "analysis": "Aunque no emplea titanio ni cerrojo lateral, el Kaweco Brass Sport destaca en el EDC metálico por su latón sin barniz y su densidad en solo diez centímetros y medio. Con un recambio Uni Jetstream SXR-200 en formato D1 ofrece un trazo suave y fiable.",
+      "queryES": "kaweco brass sport boligrafo",
+      "queryUS": "kaweco brass sport ballpoint pen"
+    },
+    {
+      "name": "Rotring 600 Bolígrafo",
+      "badge": "Mejor agarre técnico",
+      "bestFor": "Escritura prolongada, dibujo técnico y control milimétrico de la punta",
+      "category": "Bolígrafo técnico de latón",
+      "fillingSystem": "Estándar Parker G2 (ISO 12757-2)",
+      "nibOrTip": "Pulsador superior metálico con indicador de trazo",
+      "priceRange": "28–42 €",
+      "keySpecs": [
+        "Cuerpo hexagonal de latón con agarre moleteado",
+        "Clip de acero elástico y pulsador firme",
+        "Punta escalonada de alta visibilidad",
+        "Compatible con recambios Parker G2"
+      ],
+      "pros": [
+        "Agarre antideslizante incomparable",
+        "Precio muy competitivo frente al titanio",
+        "Cero holgura bajo presión lateral"
+      ],
+      "cons": [
+        "La pintura mate se marca en las aristas con el roce",
+        "El pulsador superior puede activarse en bolsillos ceñidos"
+      ],
+      "analysis": "El Rotring 600 es la referencia para quien prioriza ergonomía técnica frente al titanio. Su sección moleteada ofrece un agarre firme y su compatibilidad con Parker G2 admite desde Schmidt EasyFlow 9000 hasta Fisher Space Pen con adaptador.",
+      "queryES": "rotring 600 boligrafo",
+      "queryUS": "rotring 600 ballpoint pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-titanio-y-bolt-action",
+      "heading": "Por qué el titanio y el mecanismo bolt-action dominan el EDC",
+      "level": 2,
+      "paragraphs": [
+        "En el equipamiento de porte diario (EDC), un bolígrafo deja de ser un consumible para convertirse en una herramienta sometida a torsión, golpes contra llaves y cambios térmicos. El titanio grado 5 (Ti-6Al-4V) resuelve el dilema entre el aluminio, blando para roscas finas, y el acero inoxidable, demasiado pesado para llevarlo ocho horas en el bolsillo.",
+        "El mecanismo bolt-action sustituye el trinquete plástico interno por una ranura fresada directamente sobre el barril en forma de J o L. Al deslizar el perno con el pulgar hacia abajo y encajarlo en el recodo lateral, la punta queda bloqueada mecánicamente sin riesgo de apertura accidental al sentarse."
+      ],
+      "bullets": [
+        "Resistencia a la corrosión: el titanio no se oxida con el sudor ni deja olor metálico en los dedos.",
+        "Fidelidad mecánica: un canal en J bien fresado permite desplegar y retraer la punta con una sola mano.",
+        "Mantenimiento mínimo: basta limpiar pelusas internas y revisar el muelle una vez al año."
+      ]
+    },
+    {
+      "id": "compatibilidad-recambios-parker-g2-vs-pilot-g2",
+      "heading": "Compatibilidad de recambios: el detalle que arruina muchas compras",
+      "level": 2,
+      "paragraphs": [
+        "Antes de fijarte en el acabado o el clip, revisa qué cartucho admite el barril. En el mercado EDC se confunden a menudo el estándar Parker G2 (98 mm, cuerpo metálico escalonado) y el Pilot G2 (110,8 mm, tubo plástico recto).",
+        "Un cuerpo mecanizado para Parker G2 admite tintas híbridas de baja viscosidad como Uni Jetstream SXR-600 o Schmidt EasyFlow 9000, además de cartuchos presurizados Fisher Space Pen con adaptador. Los modelos ultracortos como Böker Plus Rocket o Kaweco Brass Sport usan formatos Lamy M22 o D1, con menor autonomía."
+      ],
+      "callout": {
+        "label": "Regla de taller",
+        "text": "Si quieres el tacto sedoso de un rollerball sin renunciar al secado instantáneo en papel de libreta, monta un recambio Schmidt EasyFlow 9000 M o un Uni Jetstream SXR-600-07 en cualquier cuerpo compatible con Parker G2."
+      }
+    },
+    {
+      "id": "tolerancias-tip-wiggle-y-ergonomia",
+      "heading": "Tolerancias de la punta, equilibrio y grosor de agarre",
+      "level": 2,
+      "paragraphs": [
+        "El defecto más molesto en un bolígrafo metálico económico es el tip wiggle: ese microscópico traqueteo de la punta contra el cono delantero al escribir. En piezas CNC de gama media-alta, la boca de salida se ajusta a décimas de milímetro para eliminar vibraciones.",
+        "Conviene vigilar también el diámetro exterior: los cuerpos de titanio de 11 mm o más reparten mejor la presión en manos grandes, mientras que perfiles finos de 8 a 9 mm como el Rotring 600 favorecen trazos técnicos precisos."
+      ]
+    },
+    {
+      "id": "cuidado-limpieza-y-fijador-roscas",
+      "heading": "Mantenimiento del cerrojo, roscas y clip de bolsillo",
+      "level": 2,
+      "paragraphs": [
+        "El titanio contra titanio genera fricción seca (galling) si las roscas internas trabajan sucias. Mantener limpias las roscas del cono delantero evita bloqueos con el tiempo.",
+        "Un truco habitual es aplicar una pizca de lubricante seco (PTFE o grafito) en el canal del cerrojo si notas aspereza, y fijador de roscas suave en el perno lateral si lo accionas mucho."
+      ],
+      "table": {
+        "caption": "Guía rápida de recambios recomendados para bolígrafos EDC",
+        "headers": [
+          "Recambio",
+          "Formato",
+          "Tipo de tinta",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Schmidt EasyFlow 9000",
+            "Parker G2",
+            "Híbrida de baja viscosidad",
+            "Arranque inmediato y trazo muy fluido"
+          ],
+          [
+            "Uni Jetstream SXR-600",
+            "Parker G2",
+            "Híbrida resistente al agua",
+            "Secado ultrarrápido sin manchas"
+          ],
+          [
+            "Fisher Space Pen PR4",
+            "Parker G2 (con adaptador)",
+            "Tixotrópica presurizada",
+            "Escribe boca arriba, en frío o humedad"
+          ],
+          [
+            "Uni Jetstream SXR-200",
+            "D1 (67 mm)",
+            "Híbrida de precisión",
+            "Suavidad superior para cuerpos compactos"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primer bolígrafo EDC de titanio sin equivocarte",
+    "paragraphs": [
+      "Define tu entorno de uso. Para oficina o cuaderno diario, elige un modelo compatible con Parker G2 como el Bastion Bolt Action de titanio: ofrece acceso a decenas de tintas y un cuerpo muy resistente. Si buscas agarre técnico por menos dinero sin cerrojo, el Rotring 600 es imbatible.",
+      "Si llevas el bolígrafo en el bolsillo pequeño del pantalón o en una funda compacta, opta por formatos de unos 105 mm como el Böker Plus Rocket o el Kaweco Brass Sport, asumiendo recambios más cortos a cambio de máxima portabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se abre un bolígrafo bolt-action accidentalmente en el bolsillo?",
+      "answer": "Es extremadamente difícil si la ranura tiene forma de J o L pronunciada. El muelle interno empuja el perno hacia el fondo del recodo lateral, de modo que hace falta un movimiento deliberado hacia el lado y hacia arriba para liberar la punta."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el titanio grado 5 y el acero inoxidable en un bolígrafo EDC?",
+      "answer": "El titanio grado 5 (Ti-6Al-4V) pesa aproximadamente un 40 % menos que el acero inoxidable 316 con una resistencia mecánica superior, no se oxida jamás y resulta menos frío al primer contacto con los dedos."
+    },
+    {
+      "question": "¿Puedo usar recambios Pilot G2 en el Bastion Bolt Action?",
+      "answer": "La versión estándar del Bastion está mecanizada para formato Parker G2. Para instalar un recambio Pilot G2 necesitarías recortar unos milímetros del extremo trasero plástico y comprobar que el diámetro del cono delantero admite la punta, aunque lo más limpio es usar recambios Parker G2 nativos."
+    },
+    {
+      "question": "¿Cómo elimino el pequeño juego o holgura de la punta al escribir?",
+      "answer": "Si cambias de marca de recambio y notas una ligera vibración, basta con dar media vuelta de cinta adhesiva fina o cinta de PTFE justo detrás de la punta metálica del cartucho antes de introducirlo en el cono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

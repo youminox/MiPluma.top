@@ -1,0 +1,249 @@
+{
+  "id": 91,
+  "slug": "kaweco-student",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Kaweco Student: Análisis Retro de Resina Acrílica y Convertidor K5",
+  "metaDescription": "Análisis técnico de Kaweco Student: especificaciones, compatibilidad de cartuchos, pros, contras y alternativas reales en Amazon (Kaweco Student y Lamy.",
+  "primaryKeyword": "kaweco student opiniones",
+  "secondaryKeywords": [
+    "kaweco student",
+    "lamy studio",
+    "pelikan m200",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Kaweco Student en Amazon",
+  "amazonBrandsModels": [
+    "Kaweco Student",
+    "Lamy Studio",
+    "Pelikan M200"
+  ],
+  "penSpecBadge": {
+    "category": "Estilográfica de tamaño completo retro",
+    "fillingSystem": "Cartucho internacional estándar o Convertidor Kaweco Standard (K5)",
+    "nibOrRefill": "Plumín alemán Bock 060 de acero inoxidable (EF, F, M, B, BB)",
+    "idealPaper": "80–100 g/m² satinado (Rhodia, Clairefontaine, Midori MD)",
+    "compatibilityAlert": "No confundir con el mini convertidor de la Sport: la Student admite el convertidor largo estándar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1782,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Kaweco Student es una pluma estilográfica de tamaño completo inspirada en el diseño universitario de los años cincuenta, fabricada en resina acrílica torneada con sección de agarre cromada y clip metálico integrado. Equipada con el fiable plumín Bock 060 intercambiable a rosca y compatible con cartuchos internacionales largos y el convertidor estándar Kaweco K5, ofrece un equilibrio frontal muy cómodo por debajo de los 60 euros, aunque su boquilla metálica lisa puede resultar algo estrecha o resbaladiza para manos muy húmedas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Kaweco Student frente a sus rivales directos de gama media",
+    "headers": [
+      "Modelo",
+      "Material del cuerpo",
+      "Sistema de carga",
+      "Plumín",
+      "Peso sin capuchón",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Kaweco Student",
+        "Resina acrílica y sección de latón cromado",
+        "Cartucho internacional / Convertidor K5",
+        "Acero Bock 060 (EF, F, M, B, BB)",
+        "14 g (24 g cerrada)",
+        "48–62 €"
+      ],
+      [
+        "Lamy Studio",
+        "Metal lacado o acero cepillado",
+        "Cartucho Lamy T10 / Convertidor Z27",
+        "Acero Lamy Z50 intercambiable",
+        "21 g (31 g cerrada)",
+        "55–75 €"
+      ],
+      [
+        "Pelikan Classic M200",
+        "Resina preciosa de alta densidad",
+        "Émbolo diferencial integrado (1,2 ml)",
+        "Acero bañado en oro 24k",
+        "10 g (14 g cerrada)",
+        "110–145 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kaweco Student",
+      "badge": "Análisis principal",
+      "bestFor": "Escritura diaria prolongada con estética vintage y equilibrio frontal",
+      "category": "Pluma estilográfica de resina acrílica",
+      "fillingSystem": "Cartucho internacional corto/largo o Convertidor Kaweco Standard K5",
+      "nibOrTip": "Acero inoxidable Bock 060 (EF, F, M, B, BB) con rosca",
+      "priceRange": "48–62 €",
+      "keySpecs": [
+        "Cuerpo de resina acrílica pulida con detalles en cromo u oro según edición",
+        "Sección de agarre de latón cromado que desplaza el centro de gravedad hacia el plumín",
+        "Capuchón roscado de 1,5 vueltas con clip clásico de curva suave",
+        "Compatible con convertidor estándar completo (0,8 ml) y cartuchos dobles"
+      ],
+      "pros": [
+        "Equilibrio natural muy descansado sin necesidad de postear el capuchón",
+        "Admite convertidor de tamaño completo, a diferencia de la serie Kaweco Sport",
+        "Conjunto plumín-alimentador desenroscable para limpieza o cambio de punto en segundos"
+      ],
+      "cons": [
+        "La sección metálica pulida pierde agarre si te sudan los dedos",
+        "El convertidor estándar Kaweco K5 se vende por separado en la mayoría de packs",
+        "Diámetro de agarre de unos 9,5 mm, algo fino para quienes prefieren boquillas gruesas"
+      ],
+      "analysis": "La Kaweco Student resuelve la principal limitación de la icónica Kaweco Sport: el tamaño y la capacidad de tinta. Al contar con un barril estándar de 130 mm cerrada, permite alojar un convertidor de pistón completo y escribir durante horas sin tener que colocar el capuchón atrás. Su sección de latón cromado aporta un peso delantero preciso que hace que el plumín Bock deslice casi por gravedad.",
+      "queryES": "Kaweco Student pluma estilografica",
+      "queryUS": "Kaweco Student fountain pen"
+    },
+    {
+      "name": "Lamy Studio",
+      "badge": "Alternativa metálica moderna",
+      "bestFor": "Quienes buscan un diseño Bauhaus minimalista y cambio rápido de plumín",
+      "category": "Pluma estilográfica metálica de oficina",
+      "fillingSystem": "Cartucho Lamy T10 o convertidor Lamy Z27",
+      "nibOrTip": "Acero inoxidable Lamy Z50 deslizable",
+      "priceRange": "55–75 €",
+      "keySpecs": [
+        "Cuerpo cilíndrico de metal con clip en forma de hélice girada",
+        "Plumines Z50 disponibles desde EF hasta Stub 1.1 y 1.5",
+        "Versión Brushed Steel con sección engomada antideslizante"
+      ],
+      "pros": [
+        "Construcción íntegra en metal muy resistente a caídas",
+        "Cierre a presión rápido para tomar notas intermitentes",
+        "La versión de acero cepillado soluciona el agarre resbaladizo"
+      ],
+      "cons": [
+        "Usa sistema propietario Lamy en cartuchos y convertidores",
+        "El clip en hélice puede dejar marcas en el lacado si roza lateralmente"
+      ],
+      "analysis": "Si te atrae el rango de precio de la Kaweco Student pero prefieres líneas contemporáneas y cierre por clic en lugar de rosca, la Lamy Studio es su rival directo. La edición Brushed Steel añade una boquilla engomada que supera en tracción a la sección cromada de Kaweco, aunque pierdes la compatibilidad con cartuchos universales.",
+      "queryES": "Lamy Studio pluma estilografica",
+      "queryUS": "Lamy Studio fountain pen"
+    },
+    {
+      "name": "Pelikan Classic M200",
+      "badge": "Salto a émbolo integrado",
+      "bestFor": "Escritores intensivos que quieren gran autonomía de tinta en tintero",
+      "category": "Pluma estilográfica de émbolo",
+      "fillingSystem": "Émbolo diferencial integrado (sin cartuchos)",
+      "nibOrTip": "Acero bañado en oro 24k con cierta elasticidad",
+      "priceRange": "110–145 €",
+      "keySpecs": [
+        "Depósito de émbolo de ~1,2 ml con ventana translúcida de nivel",
+        "Peso pluma de solo 14 gramos cerrada",
+        "Plumín intercambiable a rosca con trazo generoso y húmedo"
+      ],
+      "pros": [
+        "Autonomía de tinta muy superior a cualquier convertidor estándar",
+        "Plumín con un rebote ligeramente más suave que el Bock 060 estándar",
+        "Ligereza extrema para sesiones de escritura de varias horas"
+      ],
+      "cons": [
+        "Cuesta más del doble que la Kaweco Student",
+        "No admite cartuchos de emergencia para viajes"
+      ],
+      "analysis": "Cuando el presupuesto permite duplicar la inversión, la Pelikan M200 ofrece el siguiente escalón lógico en estilográficas alemanas clásicas. Frente al peso metálico en la boquilla de la Kaweco Student, la Pelikan apuesta por resina ligera integral y un mecanismo de émbolo que convierte cada recarga en un ritual limpio.",
+      "queryES": "Pelikan Classic M200 pluma estilografica",
+      "queryUS": "Pelikan M200 fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-resina-acrilica-equilibrio",
+      "heading": "Diseño retro de los años 50, resina acrílica y equilibrio en mano",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la serie Sport de cuerpo facetado, la Kaweco Student adopta una silueta clásica en forma de puro suave con extremos redondeados. Su cuerpo y capuchón están mecanizados en resina acrílica de alto brillo, un material cálido al tacto que resiste bien los microarañazos superficiales y presenta un acabado profundo en colores icónicos como la serie musical (20's Jazz, 50's Rock, 60's Swing, 70's Soul) o el sobrio negro con herrajes dorados.",
+        "El elemento mecánico que define su comportamiento al escribir es la sección de agarre de latón cromado. Mientras el cuerpo pesa apenas unos gramos, esa pieza frontal concentra buena parte de los 14 gramos del conjunto sin capuchón. El resultado es un centro de gravedad bajo que descansa de forma natural sobre el papel sin obligarte a postear el capuchón en la parte trasera."
+      ],
+      "bullets": [
+        "Longitud cerrada: 130 mm; abierta sin capuchón: 118 mm; posteada: 160 mm.",
+        "Peso total: 24 gramos con capuchón, 14 gramos en mano sin capuchón.",
+        "Capuchón a rosca: sella bien frente a la evaporación si dejas la pluma varios días sin usar."
+      ]
+    },
+    {
+      "id": "plumin-bock-060-comportamiento",
+      "heading": "Rendimiento del plumín Bock 060 y elección del punto adecuado",
+      "level": 2,
+      "paragraphs": [
+        "La Kaweco Student monta el conjunto de plumín y alimentador 060 fabricado por Peter Bock en Heidelberg, exactamente la misma unidad roscada que utilizan la Liliput, la AL Sport o la Supra. Esto supone una ventaja práctica enorme: puedes desenroscar el bloque completo con los dedos para limpiarlo a fondo o cambiar de grosor de trazo en segundos por unos 12–15 euros.",
+        "En papel satinado de 80 a 100 g/m², el flujo viene calibrado de fábrica en un punto medio equilibrado (ni excesivamente seco ni encharcado). Los puntos EF y F resultan ideales para tomar apuntes diarios en cuadernos escolares o papel de oficina, mientras que los puntos M y B permiten apreciar el sombreado de tintas ricas sin perder control."
+      ],
+      "callout": {
+        "label": "Nota sobre el control de calidad",
+        "text": "Antes de entintar una Kaweco Student nueva, conviene enjuagar el conjunto plumín-alimentador con agua templada y una gota mínima de jabón neutro para eliminar restos de aceite de mecanizado y asegurar un flujo capilar continuo desde el primer trazo."
+      }
+    },
+    {
+      "id": "sistema-carga-convertidor-k5",
+      "heading": "Sistema de carga: cartuchos internacionales y convertidor Kaweco K5",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar esta pluma es añadir por error el convertidor mini plegable de la Kaweco Sport. La Kaweco Student cuenta con un barril suficientemente largo para alojar el convertidor estándar de pistón Kaweco (conocido como Standard Converter o K5), que ofrece cerca de 0,8 ml de capacidad real y un accionamiento mucho más firme y limpio.",
+        "También acepta sin problemas cartuchos universales cortos (con posibilidad de guardar uno de repuesto invertido en el fondo del barril) y cartuchos internacionales largos de marcas como Pelikan, Waterman o Graf von Faber-Castell. La rosca interna que une barril y sección es metálica en el lado de la boquilla, lo que aporta solidez al desmontarla para recargar."
+      ]
+    },
+    {
+      "id": "agarre-y-ergonomia-diaria",
+      "heading": "Ergonomía de la boquilla cromada y posibles inconvenientes",
+      "level": 2,
+      "paragraphs": [
+        "No todo es perfecto en la ergonomía de la Student. La sección metálica tiene un diámetro aproximado de 9,5 mm en su zona más estrecha y un acabado pulido a espejo. Si sueles sujetar la pluma con suavidad y tienes las manos secas, el escalón suave entre el barril y la boquilla resulta muy cómodo; sin embargo, en climas cálidos o sesiones de escritura rápida con sudoración, los dedos tienden a deslizarse hacia el plumín.",
+        "Otro detalle a considerar es la rosca del capuchón: queda ligeramente retraída respecto al contorno de la sección, de modo que no araña las yemas de los dedos al escribir. Aun así, si buscas una pluma de cierre inmediato por clic para anotaciones rápidas de pie, el giro de 1,5 vueltas del capuchón puede resultar algo más lento que en una Lamy Studio."
+      ]
+    },
+    {
+      "id": "ediciones-color-y-alternativas",
+      "heading": "Acabados disponibles y cómo se compara con sus competidoras",
+      "level": 2,
+      "paragraphs": [
+        "Kaweco comercializa la Student en acabados clásicos (negro con adornos cromados o dorados, blanco marfil y versión Transparent) y en la popular colección inspirada en décadas musicales: 20's Jazz (marrón y crema), 30's Blues (azul y crema), 50's Rock (azul oscuro y crema), 60's Swing (verde británico y crema) y 70's Soul (naranja y crema). Todas comparten exactamente la misma mecánica interna.",
+        "Frente a la Lamy Studio, la Student gana en ligereza, compatibilidad con cartuchos universales y estética clásica cálida, aunque pierde en resistencia a impactos al ser acrílica frente al cuerpo metálico de Lamy. Frente a la Pelikan M200, cuesta menos de la mitad y ofrece una sensación más firme en la mano gracias al latón de la boquilla, sacrificando la capacidad de émbolo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿merece la pena la Kaweco Student?",
+    "paragraphs": [
+      "La Kaweco Student es una compra muy acertada si te gusta la fiabilidad mecánica y el catálogo de plumines de Kaweco pero la serie Sport te resulta demasiado corta o incómoda por su mini convertidor. Es una pluma pensada para estudiantes universitarios, redactores y aficionados que escriben varias páginas seguidas sobre escritorio y valoran una estética retro con personalidad.",
+      "Antes de cerrar tu pedido en Amazon, comprueba si el vendedor incluye el convertidor estándar Kaweco K5 o únicamente un cartucho azul corto de cortesía dentro de la caja metálica. Si piensas usar tinta de tintero desde el primer día, añade el convertidor estándar y elige un punto F si escribes en papel corriente de 80 g/m², o un punto M si utilizas cuadernos satinados de gramaje medio-alto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué convertidor usa exactamente la Kaweco Student?",
+      "answer": "Utiliza el convertidor estándar de pistón Kaweco (Standard Converter / K5), de longitud convencional. No debes comprar el mini convertidor de la serie Sport, ya que aunque encaja en la boquilla tiene mucha menos capacidad y resulta menos práctico."
+    },
+    {
+      "question": "¿Se puede cambiar el plumín de la Kaweco Student fácilmente?",
+      "answer": "Sí. Monta la unidad roscada Bock 060. Solo tienes que sujetar suavemente el plumín y el alimentador con los dedos (con la pluma vacía o limpia) y girar en sentido antihorario para desenroscar todo el bloque y sustituirlo por otro punto EF, F, M, B o BB."
+    },
+    {
+      "question": "¿Es mejor la Kaweco Student o la Kaweco Classic Sport?",
+      "answer": "Depende del uso: la Classic Sport es imbatible como pluma de bolsillo ligera para llevar encima todo el día, mientras que la Student es muy superior para sesiones largas de escritura en escritorio gracias a su tamaño completo, su boquilla metálica equilibrada y la compatibilidad con cartuchos largos y convertidor estándar."
+    },
+    {
+      "question": "¿La boquilla metálica de la Kaweco Student se despinta o oxida?",
+      "answer": "No. Está fabricada en latón macizo recubierto con un baño cromado o dorado resistente al uso normal. Conviene limpiarla con un paño de microfibra suave tras recargar tinta para mantener el brillo sin usar productos abrasivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

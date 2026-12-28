@@ -1,0 +1,193 @@
+{
+  "id": 66,
+  "slug": "que-es-el-shading-en-tintas-estilograficas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "Qué es el Shading (Sombreado) en Tintas y Cómo Potenciarlo con Plumín y Papel",
+  "metaDescription": "Guía práctica sobre que es shading tinta estilografica: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "que es shading tinta estilografica",
+  "secondaryKeywords": [
+    "que es shading",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre que es shading tinta estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Propiedad visual de tintas estilográficas",
+    "fillingSystem": "Compatible con cualquier pluma (óptimo en flujo medio-generoso)",
+    "nibOrRefill": "Plumín M, B, Stub 1.1 mm o arquitectónico",
+    "idealPaper": "Papel poco absorbente y satinado (Tomoe River, Midori MD, Clairefontaine 90 g/m²)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El shading o sombreado es la variación natural de intensidad de color dentro de un mismo trazo cuando escribes con pluma estilográfica: las zonas donde se acumula más tinta líquida quedan más oscuras y saturadas al secar, mientras que el inicio o cuerpo del trazo se muestra más claro. Depende de la combinación entre una tinta no excesivamente saturada, un plumín de ancho medio o grueso y un papel poco absorbente.",
+  "comparisonTable": {
+    "caption": "Factores que determinan la intensidad del shading al escribir",
+    "headers": [
+      "Elemento",
+      "Favorece el shading",
+      "Anula el shading",
+      "Motivo físico"
+    ],
+    "rows": [
+      [
+        "Tipo de tinta",
+        "Saturación media o baja (ej. Pelikan 4001, Iroshizuku)",
+        "Tintas ultrasaturadas o pigmentadas densas",
+        "Permite distinguir capas finas frente a acumulaciones"
+      ],
+      [
+        "Punto del plumín",
+        "M europeo, B, Stub 1.1 mm o flex",
+        "EF o F japonés muy seco",
+        "Deposita mayor volumen de tinta y genera charcos al frenar"
+      ],
+      [
+        "Papel",
+        "Satinado con encolado cerrado (Clairefontaine, Tomoe River)",
+        "Papel poroso de oficina 70–80 g/m²",
+        "Retiene la tinta en la superficie para que decante al secar"
+      ],
+      [
+        "Tensión superficial",
+        "Flujo equilibrado sin exceso de surfactantes",
+        "Flujo desbordado o absorción instantánea",
+        "Evita que la gota se homogenice antes de evaporarse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot Iroshizuku Kon-peki",
+      "badge": "Sombreado equilibrado",
+      "bestFor": "Lograr degradados limpios en azul cerúleo con plumines M y B",
+      "category": "Tinta estilográfica japonesa en tintero de 50 ml",
+      "fillingSystem": "Apta para convertidores, émbolos y cuentagotas",
+      "nibOrTip": "Rinde en F, M, B y Stub",
+      "priceRange": "28–36 €",
+      "keySpecs": [
+        "Tintero de vidrio pesado de 50 ml con depresión cónica inferior",
+        "Azul cerúleo brillante con transición marcada de claro a medio-oscuro",
+        "Formulación fluida de limpieza sencilla en alimentadores finos"
+      ],
+      "pros": [
+        "Muestra shading evidente incluso en papeles satinados cotidianos",
+        "Flujo constante sin cortes ni sequedad en trazos rápidos",
+        "No obstruye plumines ni tiñe plásticos con facilidad"
+      ],
+      "cons": [
+        "Precio por mililitro superior al de tintas europeas clásicas",
+        "No es resistente al agua si se moja el cuaderno"
+      ],
+      "analysis": "Pilot Iroshizuku Kon-peki es una referencia fiable para observar sombreado sin perder legibilidad. Su equilibrio entre fluidez y colorante hace que cada trazo arranque en azul luminoso y cierre con un tono más profundo en plumines M o Stub sobre papel satinado.",
+      "queryES": "Pilot Iroshizuku Kon-peki tintero",
+      "queryUS": "Pilot Iroshizuku Kon-peki ink"
+    },
+    {
+      "name": "Clairefontaine Triomphe A4 90 g/m²",
+      "badge": "Papel clave",
+      "bestFor": "Retener la tinta en superficie y revelar sombreados ocultos",
+      "category": "Bloc de papel satinado para estilográfica",
+      "fillingSystem": "Compatible con tintas de base acuosa, sheen y shimmer",
+      "nibOrTip": "Apto desde EF hasta plumines anchos",
+      "priceRange": "7–12 €",
+      "keySpecs": [
+        "50 hojas de 90 g/m² con acabado extraliso cepillado",
+        "Encolado superficial que frena la absorción inmediata",
+        "Disponible en blanco liso, rayado o cuadrícula"
+      ],
+      "pros": [
+        "Multiplica el shading de cualquier tinta frente al papel de impresora",
+        "Elimina prácticamente el ramificado (feathering) y el traspaso",
+        "Relación calidad-precio excelente para probar tintas y plumines"
+      ],
+      "cons": [
+        "El tiempo de secado aumenta entre 15 y 30 segundos",
+        "Las tintas muy húmedas requieren papel secante al pasar de página"
+      ],
+      "analysis": "Una tinta famosa por su sombreado pierde su efecto sobre folios porosos de fotocopiadora. El Clairefontaine Triomphe de 90 g/m² frena la absorción para que la tinta repose en la superficie y el pigmento decante en los extremos de cada letra.",
+      "queryES": "Clairefontaine Triomphe A4 90g",
+      "queryUS": "Clairefontaine Triomphe A4 paper"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-fisico-del-shading",
+      "heading": "Por qué se produce el shading dentro de un mismo trazo",
+      "paragraphs": [
+        "A diferencia de un bolígrafo de pasta de aceite, que deposita una capa uniforme y densa, la pluma estilográfica libera tinta líquida de base acuosa por capilaridad. Al mover el plumín sobre la hoja, depositas una película delgada en el cuerpo de la letra, pero cada vez que cambias de dirección, levantas la punta o frenas al final de un trazo, la gravedad y la tensión superficial dejan un pequeño charco microscópico de tinta.",
+        "Mientras el agua de ese trazo se evapora, los colorantes disueltos se concentran en esas zonas de mayor volumen. El resultado visual es un degradado orgánico —del tono claro al oscuro dentro de la misma letra— que aporta relieve y carácter manuscrito sin necesidad de variar la presión como en la caligrafía flexible."
+      ],
+      "bullets": [
+        "El sombreado ocurre en el interior del trazo, no como un reflejo metálico en superficie.",
+        "No debe confundirse con el sheen (brillo iridiscente por cristalización de exceso de tinta).",
+        "Tampoco es shimmer, que depende de partículas de purpurina suspendidas en el tintero."
+      ]
+    },
+    {
+      "id": "como-elegir-plumin-y-tinta-para-sombreado",
+      "heading": "Cómo combinar plumín y tinta para potenciar el efecto",
+      "paragraphs": [
+        "El grosor del plumín marca el primer límite físico. Con un punto extrafino (EF) japonés, la línea es tan estrecha que apenas existe margen para que la tinta se acumule de forma desigual; casi todo el trazo seca al mismo tono. Al pasar a un punto Medio (M) europeo, un Broad (B) o un plumín Stub 1.1 mm, la anchura de la huella permite apreciar claramente la transición tonal entre el arranque y el remate de cada carácter.",
+        "Respecto a la tinta, las fórmulas extremadamente saturadas suelen ocultar el shading porque incluso la capa más fina ya cubre el papel con intensidad máxima. Las tintas de saturación media o ligeramente secas —como Pelikan 4001 Verde Oscuro, Waterman Inspired Blue o varias tonalidades de Pilot Iroshizuku y Sailor Manyo— ofrecen contrastes mucho más nítidos, incluso algunas variantes llamadas multishaders que separan matices secundarios (como gris y rosa o verde y azul) al secar."
+      ],
+      "callout": {
+        "label": "Prueba rápida de escritura",
+        "text": "Escribe en letra de imprenta o separando ligeramente las letras en lugar de usar cursiva continua: cada vez que levantas el plumín al terminar un trazo, dejas un punto extra de tinta que acentúa el sombreado."
+      }
+    },
+    {
+      "id": "importancia-del-papel-encolado",
+      "heading": "El papel como factor decisivo: por qué falla en folios de oficina",
+      "paragraphs": [
+        "Muchos usuarios compran una tinta recomendada por su sombreado y ven un color plano en su cuaderno. El responsable suele ser el papel: los folios de impresora de 75–80 g/m² tienen fibras abiertas que absorben el agua al instante.",
+        "Cuando el papel bebe la tinta de inmediato, el líquido no puede acumularse al final del trazo. En cambio, papeles satinados con encolado cerrado —como Tomoe River, Midori MD, Rhodia o Clairefontaine Triomphe— retienen la película líquida en superficie durante varios segundos."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-buscar-shading",
+      "heading": "Errores habituales al intentar conseguir más sombreado",
+      "paragraphs": [
+        "El fallo más común es apretar el plumín contra el papel para intentar forzar el sombreado. En un plumín de acero rígido, presionar solo abre los gavilanes o desalinea la punta; el efecto debe surgir del ancho del iridio y la fluidez natural.",
+        "Tampoco conviene mezclar tintas de marcas distintas sin comprobar compatibilidad química. Basta con elegir una tinta de saturación media, montarla en un punto M o Stub y escribir sin prisas sobre papel satinado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre shading y sheen en una tinta estilográfica?",
+      "answer": "El shading es la variación de claro a oscuro dentro del mismo color base según la cantidad de tinta acumulada. El sheen es un brillo metálico o iridiscente de otro color (por ejemplo, rojo sobre azul) que aparece cuando una tinta muy saturada cristaliza en la superficie de un papel poco absorbente."
+    },
+    {
+      "question": "¿Se puede ver shading con un plumín fino (F)?",
+      "answer": "Sí, aunque de forma más sutil. Con un F europeo de flujo generoso y papel satinado como Tomoe River o Clairefontaine se aprecia cierto contraste, pero el efecto resulta mucho más evidente a partir de un punto M, B o Stub 1.1 mm."
+    },
+    {
+      "question": "¿Las tintas negras tienen shading?",
+      "answer": "Por lo general no. El negro busca máxima opacidad y densidad uniforme, por lo que apenas muestra degradados. Las tintas grises oscuras, azul-negro o grafito sí pueden ofrecer un sombreado muy elegante."
+    },
+    {
+      "question": "¿El papel rugoso o reciclado favorece el shading?",
+      "answer": "No. El papel muy poroso o reciclado absorbe la tinta de manera instantánea e irregular, aplanando el color y provocando ramificado en los bordes del trazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

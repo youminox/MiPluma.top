@@ -1,0 +1,194 @@
+{
+  "id": 152,
+  "slug": "faux-calligraphy-falsa-caligrafia-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "caligrafia-lettering",
+  "title": "Faux Calligraphy (Falsa Caligrafía): Logra Efecto Caligráfico con Cualquier Pluma",
+  "metaDescription": "Guía práctica sobre faux calligraphy falsa caligrafia paso a paso: explicación directa, tabla técnica, errores habituales y consejos de escritura fina.",
+  "primaryKeyword": "faux calligraphy falsa caligrafia paso a paso",
+  "secondaryKeywords": [
+    "faux calligraphy falsa",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre faux calligraphy falsa caligrafia paso a paso",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Técnica de caligrafía y lettering sin plumilla flexible",
+    "fillingSystem": "Compatible con cualquier instrumento de trazo constante (estilográfica rígida, fineliner, roller o bolígrafo)",
+    "nibOrRefill": "Punta fina o extrafina (0.2–0.5 mm o estilográfica EF/F)",
+    "idealPaper": "Papel liso de 90–120 g/m² para evitar sangrado al rellenar los trazos",
+    "compatibilityAlert": "Requiere tinta de secado rápido si vas a repasar y rellenar de inmediato con la mano apoyada encima."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1144,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La faux calligraphy (o falsa caligrafía) es una técnica que imita el contraste entre trazos gruesos y finos de la caligrafía clásica utilizando cualquier bolígrafo, rotulador calibrado o pluma estilográfica rígida. Consiste en escribir una palabra en cursiva con espacio amplio entre letras, dibujar una línea paralela en cada trazo descendente y rellenar el interior con tinta para simular la presión de un pincel o una plumilla flexible.",
+  "comparisonTable": {
+    "caption": "Herramientas cotidianas más eficaces para practicar faux calligraphy",
+    "headers": [
+      "Instrumento",
+      "Grosor ideal",
+      "Ventaja principal",
+      "Precaución sobre el papel"
+    ],
+    "rows": [
+      [
+        "Fineliner calibrado (Pigma Micron)",
+        "0.3 mm – 0.5 mm (02 a 08)",
+        "Trazo constante, tinta pigmentada que no corre al borrar el lápiz",
+        "No apretar demasiado para no hundir la punta de fibra"
+      ],
+      [
+        "Pluma estilográfica rígida (EF / F)",
+        "Fino japonés o EF europeo",
+        "Flujo muy suave y gran variedad de tintas de color",
+        "Usar papel de al menos 90 g/m² para que no transparente al rellenar"
+      ],
+      [
+        "Rollerball de gel (0.5 mm)",
+        "0.38 mm – 0.5 mm",
+        "Disponible en tintas metálicas, blancas y pastel para papel oscuro",
+        "Esperar unos segundos al secado antes de pasar el dedo"
+      ],
+      [
+        "Rotulador acrílico o tiza líquida",
+        "0.7 mm – 1.0 mm",
+        "Perfecto para pizarras, cristal, madera y tarjetas de boda",
+        "Agitar bien y probar antes en un papel auxiliar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sakura Pigma Micron (Set Calibrado)",
+      "badge": "Estándar en lettering",
+      "bestFor": "Lograr contornos nítidos y rellenos limpios sin sangrado en cuadernos",
+      "category": "Rotuladores calibrados de tinta pigmentada de archivo",
+      "fillingSystem": "Desechable de depósito capilar sellado",
+      "nibOrTip": "Puntas sintéticas calibradas (005, 01, 03, 05, 08)",
+      "priceRange": "12–18 € (pack)",
+      "keySpecs": [
+        "Tinta Pigma resistente al agua y a la decoloración",
+        "Secado casi instantáneo sobre papel satinado y poroso",
+        "Permite usar un 03 para el esqueleto y un 05/08 para rellenar"
+      ],
+      "pros": [
+        "No se corre si borras las líneas guía de lápiz encima",
+        "Cero variación involuntaria de grosor al dibujar paralelas",
+        "Funciona igual de bien en tarjetas gruesas y diarios de puntos"
+      ],
+      "cons": [
+        "Las puntas muy finas (005/01) se desgastan si se presionan fuerte",
+        "No es recargable"
+      ],
+      "analysis": "Los Sakura Pigma Micron son el recurso predilecto para faux calligraphy sobre papel porque te permiten combinar grosores en un mismo set. Puedes trazar toda la estructura de la palabra con un Micron 02 o 03 y rellenar los huecos descendentes con un 05 o 08 sin temor a que la tinta traspase o emborrone el boceto previo a lápiz.",
+      "queryES": "sakura pigma micron set rotuladores",
+      "queryUS": "sakura pigma micron pen set"
+    },
+    {
+      "name": "Pilot Kakuno (Estilográfica Punto F)",
+      "badge": "Mejor opción recargable",
+      "bestFor": "Practicar falsa caligrafía con tintas de tintero y plumín rígido de precisión",
+      "category": "Pluma estilográfica ergonómica con plumín de acero",
+      "fillingSystem": "Cartucho Pilot o convertidor CON-40 / CON-70N",
+      "nibOrTip": "Plumín japonés de acero fino (F) con agarre triangular",
+      "priceRange": "13–19 €",
+      "keySpecs": [
+        "Punto fino japonés ideal para contornos y óvalos limpios",
+        "Admite convertidor Pilot CON-70N para usar cualquier tinta",
+        "Cuerpo ligero pensado para sesiones largas de diseño"
+      ],
+      "pros": [
+        "Deslizamiento muy fluido que no rasga el papel al rellenar",
+        "Permite usar tintas con sombreado o brillos imposibles en un bolígrafo",
+        "Reutilizable durante años con mínimo mantenimiento"
+      ],
+      "cons": [
+        "Requiere papel apto para estilográfica para evitar ramificaciones",
+        "No incluye convertidor de serie en la mayoría de packs"
+      ],
+      "analysis": "Si prefieres la calidez de una pluma estilográfica sin invertir en una plumilla flexible de inmersión, la Pilot Kakuno en punto F te da un trazo delgado y predecible. Puedes dibujar la letra base y el contorno paralelo sin esfuerzo y disfrutar de colores de tinta personalizados.",
+      "queryES": "pilot kakuno pluma estilografica f",
+      "queryUS": "pilot kakuno fountain pen fine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fundamento-optico-trazo-fino-grueso",
+      "heading": "El principio óptico detrás de la falsa caligrafía",
+      "level": 2,
+      "paragraphs": [
+        "La caligrafía tradicional con plumilla o pincel sigue una regla simple: al bajar la mano se presiona para ensanchar el trazo; al subir se libera la presión para dejar un hilo fino.",
+        "La faux calligraphy imita exactamente ese contraste óptico sin puntas flexibles. Al engrosar manualmente solo las bajadas, cualquier bolígrafo o estilográfica rígida produce un efecto caligráfico convincente."
+      ]
+    },
+    {
+      "id": "paso-a-paso-faux-calligraphy",
+      "heading": "Método paso a paso en cuatro fases",
+      "level": 2,
+      "paragraphs": [
+        "Para que el resultado parezca fluido y no un dibujo rígido, conviene seguir un orden estricto desde el trazo inicial hasta el acabado final."
+      ],
+      "bullets": [
+        "1. Escribe la palabra en cursiva abierta: deja un poco más de aire horizontal entre letra y letra de lo que harías en tu escritura normal. Si las letras quedan muy juntas, luego no tendrás espacio para ensanchar las bajadas.",
+        "2. Marca todos los trazos descendentes: repasa mentalmente el recorrido de tu mano. Cada segmento donde el trazo baja (por ejemplo, la pata izquierda de la 'n', el cuerpo de la 'l' o el lado izquierdo de la 'o') lleva grosor.",
+        "3. Dibuja la línea paralela: traza una segunda línea junto al segmento descendente, manteniendo un ancho uniforme (por ejemplo, 1,5 o 2 mm). Afinar los extremos en punta suaviza la transición hacia el trazo fino.",
+        "4. Rellena el interior con tinta: colorea con cuidado el espacio entre ambas líneas. Si trabajas con fineliners, puedes usar una punta más gruesa para rellenar más rápido sin dañar la fina."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-engrosar",
+      "heading": "Errores frecuentes que delatan la técnica",
+      "level": 2,
+      "paragraphs": [
+        "Incluso dominando la regla de subir fino y bajar grueso, hay tres fallos geométricos que rompen la armonía de una palabra en falsa caligrafía.",
+        "El primero es engrosar trazos horizontales o ascendentes por inercia en letras complejas como la 's', la 'z' o las barras de la 't'. El segundo es dejar escalones cuadrados en lugar de transiciones progresivas donde termina el trazo grueso y nace el conector fino. El tercero consiste en variar el ancho de las sombras de una letra a otra: si la 'a' tiene sombras de 2 mm, procura que la 'd' y la 'g' de la misma palabra mantengan ese mismo calibre."
+      ],
+      "callout": {
+        "label": "Truco del óvalo",
+        "text": "En letras redondeadas como la 'o', 'a', 'c' o 'd', el grosor máximo debe quedar en el centro del costado izquierdo y afinarse progresivamente tanto arriba como abajo, formando una media luna elegante en lugar de un bloque recto."
+      }
+    },
+    {
+      "id": "cuando-elegir-faux-calligraphy-frente-a-brush-pen",
+      "heading": "Cuándo conviene usar faux calligraphy frente a un brush pen",
+      "level": 2,
+      "paragraphs": [
+        "Lejos de ser un simple recurso para principiantes, muchos calígrafos profesionales emplean la falsa caligrafía en encargos reales donde un rotulador pincel o una plumilla de inmersión resultan impracticables.",
+        "Sobre madera sin barnizar, pizarra, vidrio, cerámica, sobres oscuros con tinta blanca o formatos gigantes en murales, una punta flexible se engancharía o no depositaría suficiente pigmento. Dibujar la estructura y rellenar las bajadas te otorga control absoluto sobre el espaciado, la simetría y la limpieza de los bordes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer faux calligraphy con una pluma estilográfica normal?",
+      "answer": "Sí, de hecho es una de las mejores herramientas para ello. Una estilográfica rígida en punto EF o F te permite dibujar contornos muy limpios y rellenar los trazos descendentes con tintas de colores variados y sombreados imposibles de conseguir con un bolígrafo común."
+    },
+    {
+      "question": "¿Hacia qué lado se dibuja la línea paralela al engrosar?",
+      "answer": "Puedes añadirla por dentro o por fuera del trazo original según te convenga para equilibrar el espacio, pero lo más importante es ser coherente y evitar que el engrosamiento cierre por completo los huecos internos (ojales) de letras como la 'e' o la 'a'."
+    },
+    {
+      "question": "¿Qué grosor de rotulador es mejor para empezar?",
+      "answer": "Un calibrado de entre 0.3 mm y 0.5 mm (como un Sakura Pigma Micron 03 o 05) ofrece el equilibrio ideal: es lo bastante fino para que los trazos ascendentes se vean delicados y lo bastante rápido para rellenar las bajadas sin cansar la muñeca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sets-plumas-caligrafia",
+    "mejores-rotuladores-lettering-brush-pen",
+    "pilot-parallel-pen",
+    "lamy-joy-caligrafia",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

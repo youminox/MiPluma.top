@@ -1,0 +1,173 @@
+{
+  "id": 108,
+  "slug": "engrasar-piston-twsbi-pelikan-silicona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Cómo Engrasar el Pistón de una TWSBI o Pelikan con Grasa de Silicona Pura",
+  "metaDescription": "Guía técnica paso a paso para engrasar el émbolo de plumas TWSBI y Pelikan con grasa de silicona pura: qué producto usar, cómo aplicarlo sin atascar el alimentador y errores críticos.",
+  "primaryKeyword": "como engrasar piston twsbi pelikan grasa silicona",
+  "secondaryKeywords": [
+    "como engrasar piston",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como engrasar piston twsbi pelikan grasa silicona",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento mecánico de émbolo integrado",
+    "fillingSystem": "Pistón integrado (TWSBI Eco/580, Pelikan M200–M1000, Lamy 2000)",
+    "nibOrRefill": "Lubricación de junta tórica y pared interna del depósito",
+    "idealPaper": "Papel absorbente para limpiar restos antes de montar",
+    "compatibilityAlert": "Usa EXCLUSIVAMENTE grasa de silicona 100 % pura sin aditivos de petróleo. La vaselina o aceites minerales degradan las juntas y pueden agrietar el acrílico de las TWSBI."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1178,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para engrasar el pistón de una pluma TWSBI o Pelikan cuando notas el giro duro o a tirones, debes aplicar una cantidad mínima (equivalente a un grano de arroz) de grasa de silicona 100 % pura sobre la pared interna del barril o la junta del émbolo, nunca en el mecanismo trasero seco. En TWSBI puedes acceder desmontando el conjunto trasero con su llave incluida o por delante; en Pelikan M200, M400 y M600 es mucho más seguro desenroscar la unidad del plumín frontal y lubricar el barril con un palillo o bastoncillo sin forzar el pistón trasero.",
+  "comparisonTable": {
+    "caption": "Acceso y método recomendado según la marca de tu estilográfica de émbolo",
+    "headers": [
+      "Modelo / Gama",
+      "Acceso recomendado",
+      "Herramienta necesaria",
+      "Precaución principal"
+    ],
+    "rows": [
+      [
+        "TWSBI Diamond 580 / Vac700",
+        "Por el culote trasero con llave TWSBI",
+        "Llave incluida en la caja + frasco de silicona",
+        "No apretar en exceso el collar al volver a cerrar"
+      ],
+      [
+        "TWSBI Eco",
+        "Trasero con llave o frontal extrayendo plumín",
+        "Llave TWSBI o tracción suave del conjunto",
+        "Evitar que la junta quede seca o con exceso de grasa"
+      ],
+      [
+        "Pelikan M200 / M400 / M600",
+        "Frontal desenroscando la unidad del plumín",
+        "Ninguna (solo dedos + palillo de madera)",
+        "NO intentar sacar el pistón trasero a presión"
+      ],
+      [
+        "Pelikan M800 / M1000",
+        "Frontal por plumín (o trasero solo técnicos)",
+        "Dedos + palillo o bastoncillo sin pelusa",
+        "Aplicar película microscópica para no taponar el alimentador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Grasa de Silicona Pura 100% para Estilográficas y Buceo",
+      "badge": "Lubricante seguro imprescindible",
+      "bestFor": "Lubricar émbolos de TWSBI, Pelikan, Lamy 2000 y roscas eyedropper sin dañar plásticos",
+      "category": "Lubricante inerte sin disolventes",
+      "fillingSystem": "Apto para juntas de goma, silicona, acrílico y resina",
+      "nibOrTip": "Tarro o tubo de larga duración",
+      "priceRange": "7–13 €",
+      "keySpecs": [
+        "Silicona 100 % pura de grado alimentario o técnico sin derivados del petróleo",
+        "Totalmente hidrófuga e inerte frente a tintas base agua",
+        "Consistencia espesa que no migra hacia el alimentador si se dosifica bien",
+        "Un envase de 10–15 gramos dura literalmente toda la vida"
+      ],
+      "pros": [
+        "No reseca ni hincha las juntas tóricas de goma",
+        "Segura para cuerpos transparentes (demonstrators) de policarbonato y acrílico"
+      ],
+      "cons": [
+        "Si se aplica en exceso resulta difícil de retirar del alimentador"
+      ],
+      "analysis": "La grasa de silicona pura es el único lubricante que debe entrar en contacto con el interior de una pluma estilográfica. Su viscosidad reduce al instante la fricción entre la goma del émbolo y la pared interna del depósito sin disolverse en la tinta ni atacar químicamente la resina o el acrílico.",
+      "queryES": "grasa silicona pura pluma estilografica",
+      "queryUS": "pure silicone grease fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-engrasar-y-por-que-importa",
+      "heading": "Cuándo pide grasa el pistón y el riesgo de forzarlo en seco",
+      "level": 2,
+      "paragraphs": [
+        "Una pluma de émbolo nueva desliza como la seda, pero tras varios meses de limpieza profunda con agua —y especialmente si has usado soluciones limpiadoras con jabón o amoníaco— la película original de fábrica desaparece. El primer síntoma es un tacto áspero, pequeños saltos al girar el culote o un ligero chirrido de la goma contra el plástico.",
+        "Seguir girando un pistón reseco es la causa número uno de averías en plumas de émbolo: el husillo interior puede trabarse o, en el peor escenario, generar tensión suficiente para rajar el cuello trasero del barril. Engrasarlo cada 6 a 12 meses (solo cuando notes resistencia, no en cada lavado) devuelve la suavidad original en cinco minutos."
+      ]
+    },
+    {
+      "id": "que-producto-usar-y-que-evitar",
+      "heading": "Grasa de silicona pura frente a aceite de silicona y vaselina",
+      "level": 2,
+      "paragraphs": [
+        "No todos los productos etiquetados como silicona sirven. Necesitas grasa de silicona 100 % pura en pasta espesa (como la suministrada por TWSBI o la empleada en juntas tóricas de buceo y fontanería alimentaria). Evita los aerosoles de silicona en spray, ya que contienen propelentes y disolventes agresivos que enturbian o cuartean los barriles transparentes.",
+        "Igualmente prohibidos están la vaselina tradicional, el aceite mineral, la grasa de litio o los lubricantes tipo WD-40: los derivados del petróleo atacan las juntas de caucho haciéndolas pegajosas o quebradizas y debilitan el policarbonato."
+      ],
+      "callout": {
+        "label": "Regla de oro de la dosificación",
+        "text": "La cantidad correcta equivale a la cabeza de un alfiler o un grano de arroz pequeño. Si ves pegotes blancos flotando dentro del depósito, has puesto demasiada grasa y corres el riesgo de que alcance los canales microscópicos del alimentador y corte el flujo de tinta."
+      }
+    },
+    {
+      "id": "paso-a-paso-twsbi",
+      "heading": "Cómo engrasar una TWSBI Eco o Diamond 580 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Las plumas TWSBI están diseñadas para ser mantenidas por el usuario e incluyen un pequeño frasco de grasa y una llave plana en la caja original. Antes de empezar, vacía la tinta y aclara el depósito con agua limpia hasta que salga transparente.",
+        "Sigue este orden para no desajustar el recorrido del émbolo:"
+      ],
+      "bullets": [
+        "Gira el culote trasero como si fueras a expulsar tinta hasta dejar un espacio de unos 3 mm donde encajar la llave metálica.",
+        "Sujeta la llave en las caras planas de la tuerca de ajuste y desenrosca el conjunto trasero completo junto con el émbolo.",
+        "Limpia el pistón y las paredes internas con papel absorbente limpio.",
+        "Toma una gota minúscula de grasa de silicona con la punta de un palillo y extiéndela en una película finísima alrededor de las dos bandas de goma del cabezal del pistón.",
+        "Vuelve a introducir el émbolo con cuidado hasta el fondo y enrosca el collar trasero sin forzar en exceso."
+      ]
+    },
+    {
+      "id": "paso-a-paso-pelikan",
+      "heading": "Cómo engrasar una Pelikan Souverän o M200 sin desmontar el culote",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de TWSBI, las Pelikan de la serie Classic (M200, M205) y Souverän hasta el modelo M600 tienen el mecanismo del pistón encajado a presión desde atrás. Intentar extraerlo por el culote sin prensa especializada puede romper el barril o desalinear el ajuste de fábrica.",
+        "El método oficial y más seguro aprovecha que las Pelikan tienen la unidad de plumín y alimentador roscada por delante. Vacía y limpia la pluma, retrae el pistón hacia atrás (posición de carga llena) y desenrosca suavemente el conjunto del plumín sujetándolo por el lomo del plumín y la base del alimentador. Con el depósito abierto por delante, introduce un palillo limpio con una película invisible de grasa de silicona y pásalo por la pared interior del barril justo delante de donde apoya el pistón. Vuelve a enroscar el plumín, sube y baja el émbolo tres veces para repartir la película y la suavidad volverá de inmediato."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que engrasar el pistón de una TWSBI o Pelikan?",
+      "answer": "Solo cuando notes que el giro del culote se vuelve duro, áspero o emite un ligero chirrido. En uso normal con agua limpia suele bastar una vez cada 6 a 12 meses."
+    },
+    {
+      "question": "¿Qué pasa si entra grasa de silicona en el alimentador?",
+      "answer": "Como la grasa de silicona repele el agua, puede bloquear los finos canales del alimentador y provocar cortes de flujo o arranques en falso. Si ocurre, desmonta la unidad y límpiala con agua templada y una gota de lavavajillas neutro."
+    },
+    {
+      "question": "¿Sirve el aceite líquido de silicona en lugar de grasa en pasta?",
+      "answer": "No es recomendable. El aceite de silicona fluido tiende a escurrirse hacia la tinta y el alimentador con el tiempo; la grasa en pasta espesa permanece fija en las juntas del émbolo."
+    },
+    {
+      "question": "¿Puedo usar este mismo método en una Lamy 2000?",
+      "answer": "Sí, aunque en la Lamy 2000 el acceso seguro es desenroscando la boquilla frontal de acero (con cuidado de no perder la arandela metálica de encaje del capuchón) para aplicar la silicona en la pared del depósito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

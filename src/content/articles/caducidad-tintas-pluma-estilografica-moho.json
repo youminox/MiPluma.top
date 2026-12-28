@@ -1,0 +1,194 @@
+{
+  "id": 212,
+  "slug": "caducidad-tintas-pluma-estilografica-moho",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "¿Caduca la Tinta Estilográfica? Cómo Detectar Moho (SITB) y Evitar Contagio",
+  "metaDescription": "Cómo saber si una tinta de pluma estilográfica ha caducado o tiene moho (SITB): señales visuales, olor, diferencia con precipitado y protocolo de limpieza.",
+  "primaryKeyword": "caducan las tintas de pluma estilografica moho",
+  "secondaryKeywords": [
+    "caducan las tintas",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre caducan las tintas de pluma estilografica moho",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento y conservación de tintas estilográficas",
+    "fillingSystem": "Aplica a tinteros de vidrio/plástico y cartuchos sellados",
+    "nibOrRefill": "Riesgo de obstrucción en canales capilares del alimentador (0,1–0,3 mm)",
+    "idealPaper": "No aplicable (protocolo de inspección en tintero y limpieza de pluma)",
+    "compatibilityAlert": "Si detectas moho en un tintero, NO vuelvas a cargar ninguna pluma en él ni lo mezcles con otros frascos: las esporas contaminarán todo tu lote."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tinta para pluma estilográfica no tiene una fecha de caducidad química estricta: bien cerrada y alejada de la luz solar directa, una tinta convencional puede durar más de 10 o 20 años en perfecto estado. Sin embargo, al estar formulada principalmente con agua y colorantes, puede desarrollar moho —conocido en la comunidad como SITB (Slime in the Bottle)— si falla su biocida o si se introduce contaminación desde una pluma sucia.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: cómo distinguir moho (SITB) de fenómenos inofensivos",
+    "headers": [
+      "Síntoma observado",
+      "Moho / Bacterias (SITB)",
+      "Evaporación / Cristalización",
+      "Sedimento (tintas pigmentadas o shimmer)"
+    ],
+    "rows": [
+      [
+        "Aspecto visual",
+        "Masa gelatinosa, filamentos o pelusa flotante",
+        "Costra seca y brillante en el cuello o plumín",
+        "Polvo fino o partículas en el fondo del frasco"
+      ],
+      [
+        "Olor al abrir el tintero",
+        "Humedad, sótano, huevo podrido o rancio",
+        "Neutro o ligeramente químico habitual",
+        "Neutro o característico de la marca"
+      ],
+      [
+        "Reacción al agitar suavemente",
+        "Se mantiene como mucosidad cohesionada",
+        "Los cristales se disuelven en agua templada",
+        "Se suspende de forma uniforme en el líquido"
+      ],
+      [
+        "Acción recomendada",
+        "Desechar tintero y desinfectar pluma",
+        "Añadir unas gotas de agua destilada si espesó",
+        "Agitar bien antes de cargar la pluma"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Waterman Serenity Blue (Tintero de 50 ml)",
+      "badge": "Referencia de estabilidad",
+      "bestFor": "Uso diario sin riesgos, pruebas de plumines y máxima longevidad en tintero",
+      "category": "Tinta clásica base agua de pH equilibrado",
+      "fillingSystem": "Tintero de vidrio facetado de 50 ml",
+      "nibOrTip": "Apta para cualquier pluma moderna o vintage (saco de látex incluido)",
+      "priceRange": "9–13 €",
+      "keySpecs": [
+        "Fórmula estable con excelente conservación a largo plazo",
+        "Fácil limpieza con agua del grifo sin teñir convertidores",
+        "Flujo neutro ideal para diagnosticar problemas de alimentación"
+      ],
+      "pros": [
+        "Prácticamente inmune a obstrucciones y depósitos sólidos",
+        "Frasco ergonómico que permite inclinarlo cuando queda poca tinta",
+        "Segura para plumas antiguas de ebonita y celuloide"
+      ],
+      "cons": [
+        "Sin resistencia al agua tras el secado",
+        "Tono azul clásico sin efectos especiales de brillo"
+      ],
+      "analysis": "Cuando buscas una tinta que resista años en el cajón sin sorpresas, Waterman Serenity Blue es el estándar de la industria. Su química sencilla y su conservante fiable la convierten en la opción predilecta de restauradores y coleccionistas.",
+      "queryES": "Waterman Serenity Blue tintero 50ml",
+      "queryUS": "Waterman Serenity Blue bottled ink"
+    },
+    {
+      "name": "Rohrer & Klingner Reiniger (Limpiador de plumas 45 ml)",
+      "badge": "Desinfección y limpieza",
+      "bestFor": "Eliminar restos de tintas resecas, pigmentos y limpiar secciones tras un incidente",
+      "category": "Solución limpiadora específica para estilográficas",
+      "fillingSystem": "Frasco de 45 ml para inmersión o carga por convertidor/émbolo",
+      "nibOrTip": "Seguro para alimentadores de plástico ABS y acero inoxidable",
+      "priceRange": "8–12 €",
+      "keySpecs": [
+        "Disuelve pigmentos secos y residuos orgánicos en canales finos",
+        "Listo para usar sin necesidad de preparar mezclas caseras",
+        "Aclarado sencillo posterior con agua destilada"
+      ],
+      "pros": [
+        "Recupera alimentadores obstruidos por tintas dejadas meses sin uso",
+        "Más seguro que el alcohol puro, que agrieta el plástico acrílico",
+        "Rinde para decenas de limpiezas completas"
+      ],
+      "cons": [
+        "No debe dejarse en remojo prolongado sobre piezas de aluminio o ebonita vintage",
+        "Siempre exige un aclarado final con agua limpia antes de recargar"
+      ],
+      "analysis": "Mantener las plumas libres de residuos reduce drásticamente el riesgo de contaminar un tintero sano. Un limpiador formulado específicamente para estilográficas evita recurrir a disolventes agresivos como el alcohol o la acetona, que destruyen las resinas y el policarbonato.",
+      "queryES": "Rohrer Klingner Reiniger limpiador pluma",
+      "queryUS": "Rohrer Klingner fountain pen cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vida-util-real-tintas",
+      "heading": "¿Cuánto dura realmente una tinta estilográfica?",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los alimentos o los medicamentos, una tinta estándar basada en colorantes disueltos en agua no 'caduca' en una fecha fija. Existen tinteros de Parker Quink, Waterman o Pelikan fabricados hace treinta años que siguen escribiendo sin problemas porque sus conservantes biocidas impiden la proliferación biológica mientras el tapón cierre bien.",
+        "Lo que sí ocurre con el paso de los años es una lenta evaporación del agua a través de juntas de tapón envejecidas, especialmente en cartuchos de plástico almacenados en ambientes muy secos. Cuando el volumen disminuye, la tinta se vuelve más concentrada, oscura y densa, lo que puede ralentizar el flujo en plumines finos."
+      ],
+      "callout": {
+        "label": "Precaución con tintas especiales",
+        "text": "Las tintas ferrogálicas modernas y las tintas pigmentadas tienen una ventana de estabilidad más corta (entre 2 y 5 años tras abrirlas) porque sus partículas pueden aglomerarse si sufren cambios bruscos de temperatura."
+      }
+    },
+    {
+      "id": "como-detectar-moho-sitb",
+      "heading": "Cómo identificar el moho (SITB) antes de cargar tu pluma",
+      "level": 2,
+      "paragraphs": [
+        "El término SITB (Slime in the Bottle) describe la aparición de colonias fúngicas o bacterianas dentro del tintero. Como muchas tintas son muy oscuras, no siempre se ve a simple vista mirando el cristal desde fuera.",
+        "Antes de sumergir el plumín en un frasco que lleva meses guardado, realiza tres comprobaciones rápidas:"
+      ],
+      "bullets": [
+        "Olfato: acerca el cuello del frasco abierto. Una tinta sana huele a nada o tiene un ligero aroma químico/fenólico. Si percibes olor a humedad, tierra mojada, moho o huevo podrido, deséchala.",
+        "Inspección con linterna: ilumina la superficie con la luz del móvil. Busca manchas blanquecinas, velos iridiscentes espesos o pelusa pegada a las paredes internas del vidrio.",
+        "Prueba con palillo o pipeta: introduce un palillo limpio de madera o una jeringuilla transparente. Si al sacarlo cuelgan hilos mucosos o grumos gelatinosos, hay contaminación biológica confirmada."
+      ]
+    },
+    {
+      "id": "protocolo-contagio-y-desinfeccion",
+      "heading": "Qué hacer si una pluma ya tocó tinta contaminada",
+      "level": 2,
+      "paragraphs": [
+        "El mayor peligro del moho en tintas no es solo perder un frasco, sino el contagio cruzado. Si cargas una pluma en un tintero con esporas y luego la introduces en otro frasco sano, trasladarás la colonia de un envase a otro.",
+        "Si sospechas que una pluma ha estado en contacto con SITB, vacíala por completo en el desagüe, desmonta el convertidor y lava todas las piezas con agua tibia y unas gotas de lavavajillas neutro. Después, realiza un enjuague breve con agua diluida con un 5 % de amoníaco doméstico o vinagre blanco (solo en piezas de acero y plástico ABS/resina, nunca en metales reactivos ni celuloide vintage) y aclara abundantemente con agua destilada antes de dejarla secar al aire 24 horas."
+      ]
+    },
+    {
+      "id": "habitos-para-evitar-contaminacion",
+      "heading": "Hábitos sencillos para conservar tus tinteros décadas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los casos de moho aparecen por introducir agua del grifo sin tratar, saliva o restos de otra tinta dentro del frasco original. La regla de oro es trabajar por transferencia: extrae 1 o 2 ml del tintero con una jeringa limpia o carga el convertidor desde un vial de muestra (sample vial) en lugar de sumergir directamente plumas recién lavadas.",
+        "Guarda los frascos siempre en posición vertical, dentro de su caja o en un armario oscuro y fresco. La luz ultravioleta degrada los colorantes —volviendo pálidos los tonos azules y violetas— y el calor acelera tanto la evaporación como el agotamiento del conservante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede salvar un tintero con moho hirviéndolo o filtrándolo?",
+      "answer": "No es recomendable. Aunque filtres la masa visible, las esporas microscópicas permanecen en suspensión y volverán a reproducirse dentro del alimentador de tu pluma, arriesgando otros tinteros."
+    },
+    {
+      "question": "¿La costra que sale alrededor del plumín es moho?",
+      "answer": "Casi nunca. En tintas muy saturadas (rojos, naranjas o azules con brillo), la evaporación deja cristales secos alrededor de las aletas del alimentador llamados 'ink creep'. Se disuelven al instante con agua tibia y son totalmente inofensivos."
+    },
+    {
+      "question": "¿Caducan los cartuchos de tinta cerrados?",
+      "answer": "No se estropean biológicamente mientras el sello esté intacto, pero tras 4 o 5 años el agua se evapora lentamente a través del plástico poroso. Si ves el cartucho medio vacío, puedes rellenar el volumen faltante con agua destilada usando una jeringa antes de pincharlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

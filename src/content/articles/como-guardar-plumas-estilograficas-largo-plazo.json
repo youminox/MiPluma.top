@@ -1,0 +1,202 @@
+{
+  "id": 172,
+  "slug": "como-guardar-plumas-estilograficas-largo-plazo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Cómo Guardar Plumas Estilográficas que No Vas a Usar Durante Meses",
+  "metaDescription": "Aprende a limpiar, secar y almacenar plumas estilográficas a largo plazo sin que la tinta se petrifique en el alimentador ni se degraden las resinas, la ebonita o el celuloide.",
+  "primaryKeyword": "como guardar plumas estilograficas sin usar",
+  "secondaryKeywords": [
+    "como guardar plumas",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como guardar plumas estilograficas sin usar",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Conservación y almacenamiento a largo plazo",
+    "fillingSystem": "Válido para cartucho/convertidor, émbolo integrado, vacío y saco de látex",
+    "nibOrRefill": "Limpieza completa del plumín y canales del alimentador antes de guardar",
+    "idealPaper": "No aplica (entorno seco, oscuro, entre 15 °C y 24 °C)",
+    "compatibilityAlert": "Nunca guardes una estilográfica cargada con tinta pigmentada o ferrogálica si no la vas a usar en más de 2-3 semanas: los pigmentos secos pueden bloquear de forma irreversible el alimentador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para guardar una estilográfica durante meses sin dañarla, vacíala por completo, enjuaga el plumín y el alimentador con agua tibia hasta que salga transparente, déjala secar 24 horas al aire y guárdala en posición horizontal dentro de un estuche cerrado, lejos de la luz solar y del calor.",
+  "comparisonTable": {
+    "caption": "Requisitos de conservación a largo plazo según el material del cuerpo y el sistema de carga",
+    "headers": [
+      "Material o sistema",
+      "Riesgo principal en reposo",
+      "Cuidado previo al guardado",
+      "Entorno ideal"
+    ],
+    "rows": [
+      [
+        "Resina acrílica / ABS moderno",
+        "Tinta seca en alimentador o atasco del émbolo",
+        "Limpieza con agua + gota de grasa de silicona en junta si es émbolo",
+        "Cajón o estuche oscuro, horizontal"
+      ],
+      [
+        "Ebonita (caucho vulcanizado)",
+        "Decoloración a tono marrón/verdoso por luz UV y humedad",
+        "Secado inmediato sin dejarla en remojo prolongado",
+        "Estuche opaco totalmente libre de luz"
+      ],
+      [
+        "Celuloide vintage o saco de látex",
+        "Desgasificación ácida y cristalización del saco",
+        "No guardar en cajas herméticas ni cerca de otras piezas delicadas",
+        "Estuche ventilado con gel de sílice"
+      ],
+      [
+        "Plumas con sello hermético (Slip & Seal)",
+        "Evaporación mínima, pero riesgo de poso en tintas pigmentadas",
+        "Vaciar igual si el reposo supera 6 meses o si lleva tinta pigmentada",
+        "Horizontal o capuchón hacia arriba"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pera de Goma para Limpieza de Estilográficas (Bulb Syringe)",
+      "badge": "Imprescindible",
+      "bestFor": "Expulsar tinta seca y limpiar en segundos plumas de cartucho o convertidor",
+      "category": "Herramienta de mantenimiento y lavado",
+      "fillingSystem": "Presión manual de agua a través de la boquilla trasera de la sección",
+      "nibOrTip": "Compatible con la mayoría de secciones de cartucho estándar, Lamy y Pilot",
+      "priceRange": "5–9 €",
+      "keySpecs": [
+        "Capacidad de 30 a 60 ml para generar flujo continuo a presión suave",
+        "Reduce el tiempo de lavado de 15 minutos a menos de un minuto",
+        "Sin piezas metálicas ni riesgo de rayar el alimentador"
+      ],
+      "pros": [
+        "Limpia los microcanales internos mucho mejor que accionar un convertidor 20 veces",
+        "Económica, duradera y reutilizable indefinidamente",
+        "Evita desmontar el plumín y el alimentador por fricción"
+      ],
+      "cons": [
+        "No sirve directamente para plumas de émbolo integrado o vacío",
+        "Algunas secciones muy estrechas requieren recortar 2 mm la punta de goma"
+      ],
+      "analysis": "Antes de guardar cualquier pluma de cartucho o convertidor, la pera de goma es la herramienta más rápida para garantizar que no queda colorante en el alimentador. Al inyectar agua tibia desde el culote de la sección, arrastra restos espesados sin desmontar piezas.",
+      "queryES": "pera goma limpieza pluma estilografica",
+      "queryUS": "fountain pen bulb syringe cleaning"
+    },
+    {
+      "name": "Estuche Rígido para Plumas con Interior de Microfibra / Terciopelo",
+      "badge": "Protección UV y polvo",
+      "bestFor": "Almacenar de 10 a 24 piezas en horizontal sin roces ni exposición solar",
+      "category": "Almacenamiento de colección",
+      "fillingSystem": "Ranuras individuales o bandas elásticas anchas sin tensión excesiva",
+      "nibOrTip": "Apto para cuerpos de 10 a 16 mm de diámetro",
+      "priceRange": "20–35 €",
+      "keySpecs": [
+        "Exterior rígido que protege frente a golpes y aplastamiento en cajones",
+        "Separadores individuales para evitar arañazos entre clips y resinas",
+        "Bloqueo total de luz ultravioleta al cerrar la cremallera"
+      ],
+      "pros": [
+        "Mantiene todas las plumas en horizontal y separadas entre sí",
+        "Protege resinas y ebonita de la decoloración solar",
+        "Compacto para guardar en armarios secos"
+      ],
+      "cons": [
+        "No permite ver la colección de un vistazo como una vitrina",
+        "Conviene añadir una bolsita de gel de sílice si vives en zona muy húmeda"
+      ],
+      "analysis": "Un estuche cerrado con ranuras independientes es más seguro que un cubilete abierto. Bloquea la radiación UV —que oxida la ebonita y amarillea resinas claras— y evita que los clips metálicos rayen los barriles vecinos.",
+      "queryES": "estuche organizador 20 plumas estilograficas",
+      "queryUS": "fountain pen storage case 20 slots"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-nunca-guardar-cargada",
+      "heading": "Por qué nunca debes guardar una pluma cargada durante meses",
+      "level": 2,
+      "paragraphs": [
+        "Incluso los capuchones a rosca sufren evaporación lenta con el paso de las semanas. Al evaporarse el agua, los colorantes y aditivos se concentran dentro de los canales del alimentador hasta formar un gel denso o costras sólidas.",
+        "Cuando esa tinta se seca, obstruye la hendidura entre los gavilanes. Con tintas pigmentadas (como Platinum Carbon Black), ferrogálicas o muy saturadas, los sedimentos pueden adherirse al plástico ABS o corroer aceros económicos.",
+        "Aunque los sellos herméticos tipo Slip & Seal de Platinum aguantan meses sin secarse, vaciar la pluma si no vas a usarla en medio año sigue siendo la opción más segura."
+      ],
+      "callout": {
+        "label": "Regla de los 30 días",
+        "text": "Si prevés que una estilográfica va a permanecer en el cajón más de 30 días sin escribir una sola línea, vacíala y lávala antes de guardarla. Ahorrarás horas de remojo futuro."
+      }
+    },
+    {
+      "id": "protocolo-limpieza-y-secado",
+      "heading": "Protocolo paso a paso de limpieza y secado previo",
+      "level": 2,
+      "paragraphs": [
+        "Dedicar cinco minutos a preparar la pluma antes de guardarla garantiza que, cuando la saques dentro de un año, escriba exactamente igual de bien que el primer día. No uses nunca alcohol, acetona ni disolventes: destruyen el plástico acrílico, los celuloides y las gomas internas en segundos.",
+        "Sigue este orden exacto para cualquier pluma moderna:"
+      ],
+      "bullets": [
+        "1. Retira el cartucho o vacía el convertidor/émbolo sobre el lavabo (nunca devuelvas tinta usada de una pluma al tintero original si lleva semanas cargada).",
+        "2. Enjuaga con agua fría o ligeramente tibia del grifo —si el agua en tu ciudad tiene mucha cal, haz el último aclarado con agua destilada— hasta que salga completamente transparente.",
+        "3. Si usaste tinta resistente al agua o muy saturada, utiliza una solución limpiadora específica para estilográficas (o agua con una gota mínima de lavavajillas neutro) y vuelve a aclarar con agua limpia.",
+        "4. Envuélvela sin capuchón sobre papel absorbente o dentro de un vaso con papel en el fondo (con el plumín hacia abajo) durante 12 a 24 horas para que la capilaridad extraiga la humedad oculta del alimentador.",
+        "5. Monta el convertidor vacío y seco o guarda el émbolo ligeramente retraído sin tensión en la rosca antes de cerrar el capuchón."
+      ]
+    },
+    {
+      "id": "posicion-temperatura-y-humedad",
+      "heading": "Posición, temperatura y entorno ideal de almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Una vez seca, la posición ideal de almacenamiento es en horizontal. Guardarlas tumbadas en ranuras individuales evita que el peso recaiga sobre el plumín o que rueden y se golpeen al abrir el cajón.",
+        "Mantén la colección entre 15 °C y 24 °C, lejos de radiadores o ventanas con sol directo. Los cambios térmicos bruscos dilatan de forma desigual metal y resina, generando microfisuras con los años.",
+        "Si guardas las plumas en cajas cerradas con terciopelo o cuero, añade un sobre de gel de sílice renovado periódicamente para evitar óxido superficial en clips y plumines."
+      ]
+    },
+    {
+      "id": "cuidados-especiales-embolo-y-vintage",
+      "heading": "Cuidados especiales para plumas de émbolo, ebonita y piezas vintage",
+      "level": 2,
+      "paragraphs": [
+        "Las plumas de émbolo integrado (Pelikan Souverän, Lamy 2000 o TWSBI) requieren atención en su junta. Si el pistón va duro al vaciarla, aplica una película mínima de grasa de silicona pura en el interior del barril para que la junta no se reseque.",
+        "En plumas vintage con saco de látex, no dejes humedad dentro del barril para no oxidar la barra de presión, y evita cajas herméticas con celuloides antiguos porque liberan gases ácidos que deterioran piezas vecinas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo guardar las plumas limpias con el capuchón puesto o quitado?",
+      "answer": "Siempre con el capuchón puesto, pero solo después de haber dejado secar por completo el plumín y el alimentador al aire durante al menos 24 horas. Cerrar el capuchón con restos de agua dentro puede favorecer condensación o moho en estuches cerrados."
+    },
+    {
+      "question": "¿Puedo guardar una pluma con agua dentro para que no se seque la junta del émbolo?",
+      "answer": "No es recomendable. El agua estancada durante meses puede generar biopelículas o algas microscópicas dentro del depósito y oxidar muelles metálicos internos. Para mantener la junta del émbolo basta una película mínima de grasa de silicona pura."
+    },
+    {
+      "question": "¿Qué hago si ya olvidé una pluma cargada durante un año y no escribe?",
+      "answer": "No fuerces el émbolo ni intentes tirar del plumín en seco. Desmonta lo que salga sin fuerza, deja la sección (o solo la zona del plumín en plumas de émbolo) en remojo en agua tibia con una gota de jabón neutro o limpiador específico durante 24 horas, renovando el agua cuando se tiña."
+    },
+    {
+      "question": "¿Es malo guardar las plumas en posición vertical con el plumín hacia arriba?",
+      "answer": "Si están completamente limpias y secas no sufre el alimentador, pero en cubiletes abiertos quedan expuestas al polvo y a la luz solar. Un estuche o bandeja horizontal cerrada ofrece mucha mayor protección."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

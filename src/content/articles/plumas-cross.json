@@ -1,0 +1,267 @@
+{
+  "id": 169,
+  "slug": "plumas-cross",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Mejores Bolígrafos y Plumas Cross: Classic Century, Century II y Bailey",
+  "metaDescription": "Guía de los mejores bolígrafos y plumas Cross: comparamos Cross Classic Century, Century II, Bailey y Townsend en Amazon con tabla técnica y recambios.",
+  "primaryKeyword": "mejores boligrafos y plumas cross",
+  "secondaryKeywords": [
+    "cross classic century",
+    "cross century ii",
+    "cross bailey",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Guía comercial de catálogo y gamas de la marca Cross Classic Century",
+  "amazonBrandsModels": [
+    "Cross Classic Century",
+    "Cross Century II",
+    "Cross Bailey",
+    "Cross Townsend"
+  ],
+  "penSpecBadge": {
+    "category": "Catálogo de escritura ejecutiva estadounidense (A.T. Cross)",
+    "fillingSystem": "Recambios Cross 8513 (bolígrafo), Selectip (rollerball) y cartuchos/convertidores Cross en estilográficas",
+    "nibOrRefill": "Mecanismo giratorio de precisión en bolígrafos; acero o 18k en plumas",
+    "idealPaper": "80–100 g/m² para bolígrafo/rollerball; 90 g/m² satinado para estilográfica",
+    "compatibilityAlert": "Cross utiliza DOS convertidores distintos en sus estilográficas: el roscado naranja/transparente (8756, para Townsend, Century II, Peerless) y el de presión (8751, para Bailey o ATX). Comprueba el modelo antes de comprar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1494,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo actual de Cross, el Cross Classic Century sigue siendo la referencia icónica ultrafina para bolsillo y regalo formal, mientras que el Cross Century II ofrece un diámetro más cómodo para sesiones largas y disponibilidad en estilográfica. Si buscas la mejor relación calidad-precio para uso diario de oficina, la gama Cross Bailey entrega cuerpo metálico completo por debajo de 45 €.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales gamas de Cross disponibles en Amazon",
+    "headers": [
+      "Gama Cross",
+      "Grosor de cuerpo",
+      "Formatos disponibles",
+      "Convertidor (si es pluma)",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Cross Classic Century",
+        "Ultrafino (~7,5 mm)",
+        "Bolígrafo, Portaminas",
+        "No aplica (bolígrafo 8513)",
+        "35–85 €"
+      ],
+      [
+        "Cross Century II",
+        "Medio (~9,7 mm)",
+        "Bolígrafo, Rollerball, Estilográfica",
+        "Cross 8756 (roscado)",
+        "75–160 €"
+      ],
+      [
+        "Cross Bailey",
+        "Medio-ancho (~11 mm)",
+        "Bolígrafo, Rollerball, Estilográfica",
+        "Cross 8751 (a presión)",
+        "30–60 €"
+      ],
+      [
+        "Cross Townsend",
+        "Ancho (~10,9 mm)",
+        "Bolígrafo, Rollerball, Estilográfica",
+        "Cross 8756 (roscado)",
+        "120–260 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cross Classic Century",
+      "badge": "Icono histórico",
+      "bestFor": "Bolsillo de americana, libretas estrechas y regalo ejecutivo clásico",
+      "category": "Bolígrafo ejecutivo ultrafino",
+      "fillingSystem": "Recambio de bolígrafo Cross estándar roscado (8513 / 8514)",
+      "nibOrTip": "Punta de bola media (M) o fina (F) en base aceite",
+      "priceRange": "35–85 €",
+      "keySpecs": [
+        "Silueta ultrafina de apenas 7,5 mm con capuchón cónico característico",
+        "Mecanismo giratorio silencioso con holgura mínima en la punta",
+        "Cuerpo metálico en cromo cepillado, oro laminado o laca negra"
+      ],
+      "pros": [
+        "Diseño atemporal reconocible desde 1946",
+        "Tan delgado que cabe en la ranura de cualquier cartera o agenda",
+        "Garantía mecánica de la marca en el mecanismo de giro"
+      ],
+      "cons": [
+        "Demasiado estrecho para personas con manos grandes o sesiones largas",
+        "Solo acepta recambios propios de Cross con base roscada"
+      ],
+      "analysis": "El Cross Classic Century es el modelo que definió la identidad de la firma estadounidense. Su mecanismo de giro es sorprendentemente suave y preciso, y su perfil fino lo convierte en el compañero ideal para llevar siempre encima sin abultar. El modelo en cromo lustroso sigue siendo uno de los regalos corporativos más fiables en Amazon.",
+      "queryES": "Cross Classic Century boligrafo",
+      "queryUS": "Cross Classic Century ballpoint pen"
+    },
+    {
+      "name": "Cross Century II",
+      "badge": "El más equilibrado",
+      "bestFor": "Escritura diaria cómoda manteniendo la estética del capuchón cónico Cross",
+      "category": "Bolígrafo, rollerball y estilográfica de gama media-alta",
+      "fillingSystem": "Recambios Cross 8513 / Selectip / Cartucho o convertidor 8756",
+      "nibOrTip": "Bola, gel Selectip o plumín de acero/oro",
+      "priceRange": "75–160 €",
+      "keySpecs": [
+        "Diámetro ampliado a 9,7 mm para reducir la tensión en los dedos",
+        "Disponible en versiones bolígrafo, rollerball Selectip y pluma estilográfica",
+        "Acabados en laca negra translúcida, cromo y medallista"
+      ],
+      "pros": [
+        "Ergonomía muy superior al Classic Century en páginas completas",
+        "Versión rollerball compatible tanto con tinta líquida como gel y poroso Selectip",
+        "Estilográfica con convertidor roscado seguro"
+      ],
+      "cons": [
+        "Precio notablemente más alto que el Bailey",
+        "La sección metálica cromada de la estilográfica puede resbalar si sudan las manos"
+      ],
+      "analysis": "El Cross Century II toma las líneas exactas del Classic Century y las escala a un grosor contemporáneo. Es el punto dulce del catálogo actual: conserva el peso equilibrado de latón y el remate cónico de la marca, pero ofrece agarre suficiente para escribir durante horas y permite elegir formato estilográfica o rollerball.",
+      "queryES": "Cross Century II boligrafo pluma",
+      "queryUS": "Cross Century II pen"
+    },
+    {
+      "name": "Cross Bailey",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Primer Cross metálico para oficina y regalo asequible con presencia",
+      "category": "Bolígrafo y estilográfica de gama de entrada",
+      "fillingSystem": "Recambio Cross 8513 / Cartucho Cross o convertidor 8751",
+      "nibOrTip": "Bola media, rollerball o plumín de acero F/M",
+      "priceRange": "30–60 €",
+      "keySpecs": [
+        "Anillo central biselado con grabados geométricos distintivos",
+        "Cuerpo de latón lacado de grosor medio-ancho muy cómodo",
+        "Presentación habitual en estuche rígido de la marca"
+      ],
+      "pros": [
+        "Precio muy competitivo para ser una pieza metálica Cross",
+        "Diámetro generoso que se adapta bien a casi cualquier mano",
+        "Mecanismo fiable y buen equilibrio de peso"
+      ],
+      "cons": [
+        "La versión Bailey Light utiliza resina en lugar de metal (revisar ficha antes de comprar)",
+        "En estilográfica usa el convertidor a presión 8751 en lugar del roscado"
+      ],
+      "analysis": "La gama Bailey acerca la solidez metálica de Cross a 30–50 €. Frente al perfil fino del Classic Century, se siente más ancho y tradicional, con anillo central tallado. Ojo en Amazon: existe la variante Bailey Light en resina brillante y el Bailey clásico en metal lacado.",
+      "queryES": "Cross Bailey boligrafo pluma",
+      "queryUS": "Cross Bailey pen"
+    },
+    {
+      "name": "Cross Townsend",
+      "badge": "Buque insignia",
+      "bestFor": "Firmas de alto nivel, despacho y coleccionistas de escritura pesada",
+      "category": "Bolígrafo, rollerball y estilográfica de lujo",
+      "fillingSystem": "Recambios Cross / Selectip / Cartucho o convertidor 8756",
+      "nibOrTip": "Bola, rollerball o plumín de acero / oro 18k",
+      "priceRange": "120–260 €",
+      "keySpecs": [
+        "Doble anillo en la banda central inspirado en el estilo Art Déco",
+        "Construcción pesada en latón macizo (~35–42 g según formato)",
+        "Acabados de lujo en laca profunda, rodio y oro"
+      ],
+      "pros": [
+        "Presencia imponente en la mano y suavidad mecánica sobresaliente",
+        "Los plumines de gama alta en Townsend ofrecen un flujo muy generoso",
+        "Excelente pieza conmemorativa o de colección"
+      ],
+      "cons": [
+        "Peso elevado que puede fatigar si se escribe rápido durante mucho tiempo",
+        "Precio elevado frente a rivales europeos de resina"
+      ],
+      "analysis": "El Cross Townsend es la pieza presidencial de la casa estadounidense. Su diseño con doble banda en el capuchón y peso contundente transmite autoridad desde el primer instante. Es la gama adecuada cuando buscas un regalo de gran prestigio o prefieres sentir el aplomo del metal sobre el escritorio.",
+      "queryES": "Cross Townsend boligrafo pluma",
+      "queryUS": "Cross Townsend pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identidad-gamas-cross",
+      "heading": "Cómo Se Organiza el Catálogo Actual de A.T. Cross",
+      "level": 2,
+      "paragraphs": [
+        "Fundada en 1846 en Rhode Island, A.T. Cross mantiene una identidad visual muy reconocible basada en cuerpos cilíndricos de latón, lacados profundos y capuchones rematados en un cono característico. Entender su catálogo evita confusiones frecuentes al comprar en Amazon, ya que una misma denominación suele existir en formato bolígrafo, rollerball y estilográfica.",
+        "La escalera de gamas parte de la línea accesible Bailey (y su hermana ligera en resina Bailey Light), continúa con el icono ultrafino Classic Century, da el salto de ergonomía con el Century II y culmina en el pesado buque insignia Townsend. Casi todos los modelos comparten una estética formal orientada a despacho y regalo profesional."
+      ]
+    },
+    {
+      "id": "classic-century-vs-century-ii",
+      "heading": "Cross Classic Century vs Century II: Grosor, Peso y Ergonomía",
+      "level": 2,
+      "paragraphs": [
+        "La duda más habitual entre compradores de la marca enfrenta al Classic Century contra el Century II. Visualmente parecen gemelos, pero la diferencia en la mano es radical. El Classic Century mide apenas 7,5 mm de diámetro: es una pieza concebida para sujetarse como un lápiz fino clásico y guardarse en agendas estrechas sin ocupar espacio.",
+        "El Century II ensancha el barril hasta unos 9,7 mm e incrementa ligeramente el peso. Ese par de milímetros adicionales relaja los tendones del pulgar y el índice cuando redactas páginas completas, además de permitir alojar el alimentador y el plumín de la versión estilográfica."
+      ],
+      "bullets": [
+        "Elige Classic Century si priorizas portabilidad extrema en bolsillo y estética retro pura.",
+        "Elige Century II si vas a escribir a diario más de media hora seguida o si buscas estilográfica."
+      ]
+    },
+    {
+      "id": "recambios-cross-8513-selectip-convertidores",
+      "heading": "Guía de Recambios Cross: Bolígrafo 8513, Selectip y Dos Convertidores",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de marcas que usan el formato universal Parker G2, Cross emplea recambios propietarios. Sus bolígrafos utilizan la carga metálica fina con extremo superior de plástico roscado (referencia 8513 en tinta negra media, 8511 en azul), que se enrosca directamente en el mecanismo giratorio interno. Los rollerballs Cross emplean el sistema Selectip, un tubo más ancho disponible en tinta líquida tradicional, gel suave o punta porosa tipo rotulador.",
+        "En las plumas estilográficas Cross conviene prestar atención extrema al convertidor: los modelos de gama media y alta con rosca interna en la boquilla (Century II, Townsend, Peerless) requieren el convertidor roscado Cross 8756, mientras que los modelos de acceso como Cross Bailey, Bailey Light o ATX utilizan el convertidor a presión Cross 8751."
+      ],
+      "callout": {
+        "label": "Alerta de compra en Amazon",
+        "text": "Comprueba siempre si el anuncio corresponde a 'Cross Bailey' (cuerpo de latón lacado más pesado) o 'Cross Bailey Light' (resina brillante mucho más ligera y económica). Ambos comparten silueta pero ofrecen tactos muy distintos."
+      }
+    },
+    {
+      "id": "donde-encaja-cross-frente-parker-waterman",
+      "heading": "Cross frente a Parker y Waterman: Qué Ofrece Cada Marca",
+      "level": 2,
+      "paragraphs": [
+        "En el segmento ejecutivo de 35 a 150 €, Cross destaca por la precisión mecánica de sus bolígrafos giratorios. Mientras Parker Jotter o Waterman Allure apuestan por pulsadores o cierres a presión, el giro silencioso de un Classic Century o un Century II transmite una sensación de ajuste sólido sin traqueteo en la punta.",
+        "En cambio, si tu prioridad absoluta es el mundo de la pluma estilográfica con amplia variedad de plumines intercambiables y compatibilidad de tintas sencilla, marcas europeas o japonesas ofrecen una relación prestaciones-precio algo más competitiva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Qué Modelo Cross Elegir Según Tu Presupuesto",
+    "paragraphs": [
+      "Con un presupuesto de 30 a 50 €, el Cross Bailey metálico en formato bolígrafo o estilográfica ofrece el mejor equilibrio entre presencia ejecutiva y comodidad de agarre. Si quieres un bolígrafo legendario para llevar siempre en la funda de una libreta o en el bolsillo de la camisa, el Classic Century en cromo o negro mate es apuesta segura.",
+      "A partir de 80 €, el Cross Century II en versión rollerball Selectip o estilográfica se convierte en la opción más versátil para uso diario intenso, dejando el Cross Townsend como elección predilecta para regalos institucionales o coleccionistas que disfrutan de piezas pesadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los bolígrafos Cross aceptan recambios universales tipo Parker G2?",
+      "answer": "No. Cross utiliza su propio formato propietario estrecho con cabeza roscada (referencia 8513 para negro medio o 8511 para azul). Son muy fáciles de encontrar en Amazon y papelerías especializadas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Cross Bailey y Cross Bailey Light?",
+      "answer": "El Bailey estándar está fabricado en metal (latón lacado), por lo que es más pesado y robusto. El Bailey Light utiliza resina moldeada ligera, manteniendo el mismo diseño y anillos a un precio más bajo."
+    },
+    {
+      "question": "¿Qué convertidor necesita una estilográfica Cross Century II?",
+      "answer": "Necesita el convertidor roscado Cross 8756 (de extremo naranja/translúcido). El convertidor a presión 8751 está destinado a gamas como Cross Bailey o ATX."
+    },
+    {
+      "question": "¿Siguen teniendo garantía de por vida los bolígrafos Cross?",
+      "answer": "Cross ofrece garantía mecánica limitada frente a defectos de fabricación en sus mecanismos giratorios y componentes metálicos, excluyendo el desgaste normal de acabados, golpes o recambios consumibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": 89,
+  "slug": "kaweco-perkeo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estilograficas-iniciacion",
+  "title": "Kaweco Perkeo: Análisis de la Pluma Escolar y de Iniciación",
+  "metaDescription": "Análisis técnico de Kaweco Perkeo: especificaciones, compatibilidad de cartuchos, pros, contras y alternativas reales en Amazon (Kaweco Perkeo y Sport).",
+  "primaryKeyword": "kaweco perkeo analisis opiniones",
+  "secondaryKeywords": [
+    "kaweco perkeo",
+    "kaweco classic sport",
+    "pilot kakuno",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Kaweco Perkeo en Amazon",
+  "amazonBrandsModels": [
+    "Kaweco Perkeo",
+    "Kaweco Classic Sport",
+    "Pilot Kakuno"
+  ],
+  "penSpecBadge": {
+    "category": "Pluma estilográfica de iniciación y uso escolar",
+    "fillingSystem": "Cartucho estándar internacional (corto o largo) o convertidor estándar",
+    "nibOrRefill": "Plumín de acero inoxidable Kaweco específico Perkeo (F o M)",
+    "idealPaper": "Papel escolar o de oficina >= 80 g/m² (Oxford, Clairefontaine, Rhodia)",
+    "compatibilityAlert": "Su plumín NO es intercambiable con el bloque roscado de la Kaweco Sport; a cambio sí admite cartuchos largos y convertidor estándar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1403,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Kaweco Perkeo es la estilográfica de tamaño completo más económica de la marca alemana, pensada para estudiantes y principiantes. Destaca por su cuerpo muy ligero (~14 g), su sección de agarre triangular ergonómica que corrige la postura de los dedos y una ventaja práctica clave sobre la Kaweco Sport: admite cartuchos estándar internacional largos y convertidores de émbolo de tamaño completo.",
+  "comparisonTable": {
+    "caption": "Kaweco Perkeo frente a Kaweco Classic Sport y Pilot Kakuno",
+    "headers": [
+      "Modelo",
+      "Sistema de carga",
+      "Agarre",
+      "Peso aprox.",
+      "Cierre / Formato"
+    ],
+    "rows": [
+      [
+        "Kaweco Perkeo",
+        "Cartucho internacional largo/corto y convertidor estándar",
+        "Triangular ergonómico",
+        "14 g",
+        "Capuchón a presión / Tamaño completo"
+      ],
+      [
+        "Kaweco Classic Sport",
+        "Solo cartucho internacional corto o mini convertidor",
+        "Cilíndrico liso",
+        "11 g",
+        "Capuchón a rosca / Bolsillo compacto"
+      ],
+      [
+        "Pilot Kakuno",
+        "Cartucho Pilot propietario o convertidor CON-40 / CON-70",
+        "Triangular suave",
+        "11 g",
+        "Capuchón a presión / Tamaño completo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kaweco Perkeo (Plumín F o M)",
+      "badge": "Modelo analizado",
+      "bestFor": "Estudiantes, apuntes largos y quienes buscan una Kaweco ligera con convertidor estándar",
+      "category": "Estilográfica de iniciación",
+      "fillingSystem": "Cartucho estándar internacional largo/corto o convertidor estándar",
+      "nibOrTip": "Acero inoxidable F (0,5 mm) o M (0,7 mm)",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "Capuchón octogonal (8 caras) y cuerpo de 16 caras que evita que ruede",
+        "Sección triangular marcada para guiar el agarre trípode",
+        "Plástico ABS ligero en combinaciones bitono y acabado All Black",
+        "Incluye 1 cartucho estándar corto azul real"
+      ],
+      "pros": [
+        "Admite convertidores estándar largos (como Kaweco Standard o Schmidt K5)",
+        "Muy ligera y cómoda para escribir páginas enteras sin fatiga",
+        "Capuchón a presión rápido para tomar notas intermitentes"
+      ],
+      "cons": [
+        "No incluye clip de serie (hay que comprar el clip octogonal por separado si se necesita)",
+        "El agarre triangular puede resultar molesto si sujetas la pluma girada"
+      ],
+      "analysis": "La Perkeo corrige las dos limitaciones prácticas de la Sport para el escritorio: su tamaño completo no obliga a postear el capuchón para escribir cómodo y su barril largo acepta convertidores de émbolo reales de buena capacidad. Su plumín de acero desliza con suavidad europea desde el primer trazo.",
+      "queryES": "Kaweco Perkeo pluma estilografica",
+      "queryUS": "Kaweco Perkeo fountain pen"
+    },
+    {
+      "name": "Kaweco Classic Sport",
+      "badge": "Formato bolsillo",
+      "bestFor": "Llevar en el bolsillo o estuche pequeño con cierre de rosca seguro",
+      "category": "Estilográfica de bolsillo",
+      "fillingSystem": "Cartucho estándar internacional corto o mini convertidor",
+      "nibOrTip": "Acero inoxidable EF, F, M, B, BB",
+      "priceRange": "20 € – 27 €",
+      "keySpecs": [
+        "Longitud cerrada de solo 10,5 cm (13 cm posteada)",
+        "Capuchón a rosca que sella muy bien contra la evaporación",
+        "Amplia oferta de plumines intercambiables (#5)"
+      ],
+      "pros": [
+        "Diseño icónico ultracompacto y muy resistente",
+        "Sin guía triangular, apta para cualquier estilo de agarre",
+        "Permite cambiar el conjunto de plumín con facilidad"
+      ],
+      "cons": [
+        "No admite cartuchos largos ni convertidores estándar",
+        "Requiere colocar el capuchón atrás (postear) para tener longitud normal"
+      ],
+      "analysis": "Si vas a llevar la pluma suelta en el bolsillo o en una agenda pequeña, la Classic Sport es superior por su rosca y tamaño reducido. Sin embargo, para escribir apuntes universitarios durante horas en un escritorio, la Perkeo resulta más ergonómica y económica.",
+      "queryES": "Kaweco Classic Sport pluma estilografica",
+      "queryUS": "Kaweco Classic Sport fountain pen"
+    },
+    {
+      "name": "Pilot Kakuno (Plumín F o M)",
+      "badge": "Rival directo",
+      "bestFor": "Letra pequeña, papel escolar estándar y quienes prefieren trazo japonés más fino",
+      "category": "Estilográfica de iniciación",
+      "fillingSystem": "Cartucho Pilot propietario o convertidor CON-40 / CON-70",
+      "nibOrTip": "Acero inoxidable japonés (F muy fino o M equivalente a F europeo)",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Cuerpo hexagonal con agarre triangular muy sutil",
+        "Plumín con grabado de carita sonriente para alinear la orientación",
+        "Compatible con el convertidor Pilot CON-70 de gran capacidad"
+      ],
+      "pros": [
+        "Control de calidad del plumín sobresaliente en gama de entrada",
+        "El plumín F japonés escribe limpio incluso en papel escolar mediocre",
+        "Admite el convertidor CON-70 de 1,1 ml"
+      ],
+      "cons": [
+        "Usa cartuchos propietarios Pilot (no sirve estándar internacional)",
+        "El capuchón tiene pequeños orificios de seguridad que aceleran algo la evaporación si no se usa en semanas"
+      ],
+      "analysis": "La Pilot Kakuno es la competidora más directa de la Perkeo en precio y público. La elección entre ambas se reduce a dos factores: si quieres cartuchos internacionales baratos y trazo europeo algo más ancho, gana la Perkeo; si prefieres trazo muy fino para cuadrículas pequeñas, la Kakuno ofrece mayor precisión.",
+      "queryES": "Pilot Kakuno pluma estilografica",
+      "queryUS": "Pilot Kakuno fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-y-diseno-perkeo",
+      "heading": "Diseño facetado, ligereza y agarre triangular ergonómico",
+      "level": 2,
+      "paragraphs": [
+        "La Kaweco Perkeo está fabricada íntegramente en plástico ABS de buena densidad, con un peso total cercano a los 14 gramos (unos 9 gramos sin capuchón). Su geometría combina un capuchón octogonal de 8 caras con un barril de 16 facetas suaves que impiden que la pluma ruede sobre mesas inclinadas. Esta ligereza evita la fatiga en la muñeca cuando se redactan exámenes o apuntes extensos durante varias horas seguidas.",
+        "El elemento más determinante es su sección de agarre triangular, pensada para enseñar o corregir la postura clásica de tres dedos (agarre trípode). Aunque la arista es más amable que la de una Lamy Safari, dirige claramente dónde apoyar el pulgar y el índice para que el plumín siempre toque el papel en el ángulo correcto. En manos de usuarios que ya sujetan la pluma con tres dedos sin rotar el cuerpo, resulta natural desde la primera página."
+      ],
+      "bullets": [
+        "Longitud cerrada de ~13,9 cm y abierta sin capuchón de ~12,9 cm: no necesita postear el capuchón para manos medianas o grandes.",
+        "El cierre es a presión (snap-cap) con un clic firme, mucho más ágil en clase o reuniones que una rosca."
+      ]
+    },
+    {
+      "id": "plumin-y-comportamiento-escritura",
+      "heading": "Rendimiento del plumín (F y M) y diferencias con la Kaweco Sport",
+      "level": 2,
+      "paragraphs": [
+        "La Perkeo monta un plumín de acero inoxidable ligeramente más largo y estilizado que el clásico plumín corto de la Kaweco Sport. Disponible habitualmente en puntos F (fino) y M (medio), ofrece un flujo equilibrado y un deslizamiento suave con apenas un ligero feedback controlado.",
+        "Conviene aclarar un detalle técnico importante: aunque comparten fabricante, el conjunto plumín-alimentador de la Perkeo entra a presión y tiene una geometría distinta al bloque roscado de la Kaweco Classic Sport o AL Sport. Por tanto, no puedes intercambiar plumines entre una Sport y una Perkeo."
+      ],
+      "callout": {
+        "label": "Nota sobre el punto elegido",
+        "text": "El punto F de la Kaweco Perkeo equivale a un F europeo estándar (~0,5 mm), ideal para papel escolar y agendas. El punto M (~0,7 mm) luce mejor el sombreado de la tinta en papel de 90 g/m²."
+      }
+    },
+    {
+      "id": "cartuchos-y-convertidores-compatibles",
+      "heading": "Sistema de carga: la gran ventaja frente a la Kaweco Sport",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la Kaweco Sport obliga a usar cartuchos cortos o un mini convertidor de poca capacidad, el barril largo de la Perkeo acepta sin problemas dos cartuchos estándar internacional cortos (uno pinchado y otro de repuesto invertido en el fondo), un cartucho estándar internacional largo de marcas como Pelikan o Waterman, o un convertidor de émbolo estándar completo.",
+        "Si te decantas por tinta de tintero, el convertidor Kaweco Standard Converter (o un Schmidt K5 estándar) encaja con firmeza en la espiga de la boquilla y ofrece alrededor de 0,7–0,8 ml de capacidad, suficiente para varias decenas de páginas de apuntes. Esta compatibilidad universal convierte a la Perkeo en una plataforma mucho más económica a largo plazo que las plumas de sistema propietario."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-accesorios",
+      "heading": "Mantenimiento, clip opcional y durabilidad diaria",
+      "level": 2,
+      "paragraphs": [
+        "Como la mayoría de plumas escolares de iniciación, la Perkeo prescinde de clip metálico en el capuchón para abaratar costes y mantener una estética limpia. Si necesitas engancharla en el bolsillo de la camisa o en la portada de un cuaderno, puedes acoplarle el clip octogonal oficial de Kaweco (el mismo que sirve para la Sport, aunque entra ligeramente justo en el capuchón de la Perkeo).",
+        "Al no tener piezas metálicas exteriores propensas a descascarillarse ni juntas complejas, basta con enjuagar la boquilla con agua templada cada cambio de color de tinta para mantener el alimentador en perfecto estado durante años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Kaweco Perkeo elegir y qué añadir al pedido",
+    "paragraphs": [
+      "Para uso escolar, universitario o escritura diaria sobre folios convencionales, elige el plumín F (fino) en el acabado que prefieras (las combinaciones bitono como Cotton Candy o Old Chambray destacan por su visibilidad en el escritorio, mientras que All Black ofrece un perfil discreto para oficina).",
+      "Dado que de fábrica solo incluye un cartucho corto azul, aprovecha el pedido en Amazon para sumar una caja de cartuchos estándar internacional o un convertidor Kaweco Standard si planeas usar tinteros desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Kaweco Perkeo incluye convertidor o clip?",
+      "answer": "No. De serie incluye únicamente un cartucho estándar internacional corto de tinta azul. Tanto el convertidor estándar como el clip se venden por separado."
+    },
+    {
+      "question": "¿Sirven los cartuchos de la Kaweco Sport en la Kaweco Perkeo?",
+      "answer": "Sí, los cartuchos estándar internacional cortos de Kaweco funcionan perfectamente en la Perkeo, y además la Perkeo admite cartuchos largos estándar y convertidores de tamaño completo."
+    },
+    {
+      "question": "¿Se puede poner el plumín de una Kaweco Sport en la Perkeo?",
+      "answer": "No directamente. La Kaweco Sport utiliza un bloque roscado específico (#5 corto) mientras que la Perkeo lleva un plumín y alimentador de geometría propia encajados a presión."
+    },
+    {
+      "question": "¿Es mejor la Kaweco Perkeo o la Lamy Safari para empezar?",
+      "answer": "Ambas tienen agarre triangular y gran fiabilidad. La Kaweco Perkeo cuesta aproximadamente la mitad, es algo más ligera y acepta cartuchos estándar universales; la Lamy Safari ofrece clip integrado, ventana de tinta y plumines muy fáciles de intercambiar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

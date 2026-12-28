@@ -1,0 +1,199 @@
+{
+  "id": 60,
+  "slug": "que-son-tintas-ferrogalicas-iron-gall",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "Tintas Ferrogálicas (Iron Gall) Modernas: Oxidación, Permanencia y Seguridad",
+  "metaDescription": "Qué es una tinta ferrogálica (iron gall) para estilográfica, cómo funciona su reacción de oxidación sobre el papel, qué cuidados exige y modelos seguros actuales.",
+  "primaryKeyword": "que es tinta ferrogalica estilografica",
+  "secondaryKeywords": [
+    "que es tinta",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre que es tinta ferrogalica estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Tinta reactiva permanente de archivo",
+    "fillingSystem": "Convertidor o émbolo plástico; evitar depósitos metálicos internos",
+    "nibOrRefill": "Plumines de oro (14k/18k) o acero inoxidable moderno de buena calidad",
+    "idealPaper": "80–100 g/m²; destaca por su nulo ramificado en papel económico",
+    "compatibilityAlert": "Su pH ácido (alrededor de 2,0–3,5) puede corroer plumines de acero antiguos o con baño dorado de baja calidad si la tinta se deja cargada meses sin limpiar."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1223,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tinta ferrogálica (iron gall) es una fórmula que combina sulfato ferroso con ácidos gálico y tánico para crear un trazo que reacciona químicamente con el oxígeno y la celulosa del papel, oscureciéndose hasta volverse insoluble al agua. Las versiones modernas para estilográfica tienen una concentración de hierro controlada y combinan un colorante guía, ofreciendo gran permanencia y cero ramificado en papel malo si se limpian cada 4 semanas.",
+  "comparisonTable": {
+    "caption": "Tintas ferrogálicas históricas frente a fórmulas modernas para estilográfica",
+    "headers": [
+      "Característica",
+      "Ferrogálica histórica (plumilla)",
+      "Ferrogálica moderna (estilográfica)"
+    ],
+    "rows": [
+      [
+        "Contenido de hierro",
+        "Muy elevado; alto riesgo corrosivo",
+        "Bajo y estabilizado con quelantes"
+      ],
+      [
+        "Aglutinante",
+        "Goma arábiga espesa (prohibida en plumas)",
+        "Sin goma arábiga; base acuosa fluida"
+      ],
+      [
+        "Color inicial",
+        "Gris pálido casi invisible al escribir",
+        "Colorante guía (azul, verde, burdeos)"
+      ],
+      [
+        "Cambio tras oxidación",
+        "Negro carbón o marrón oscuro intenso",
+        "Gris pizarra oscuro o negro profundo"
+      ],
+      [
+        "Seguridad en estilográfica",
+        "Nula; destruye el alimentador y el plumín",
+        "Alta en plumas de resina/oro con limpieza mensual"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rohrer & Klingner Salix",
+      "badge": "Clásico moderno",
+      "bestFor": "Escritura diaria en papel de oficina malo y documentos permanentes",
+      "category": "Tinta ferrogálica azul-negro (50 ml)",
+      "fillingSystem": "Apta para convertidores y émbolos plásticos",
+      "nibOrTip": "Excelente en puntos F y M de acero inoxidable u oro",
+      "priceRange": "9–13 €",
+      "keySpecs": [
+        "Fórmula alemana equilibrada de pH controlado",
+        "Oscurecimiento visible de azul medio a azul pizarra oscuro",
+        "Secado rápido y resistencia total al agua en la parte ferrogálica"
+      ],
+      "pros": [
+        "Precio muy económico para una tinta técnica de 50 ml",
+        "Se comporta de maravilla en folios porosos de 80 g/m² sin traspasar",
+        "Limpieza sencilla respecto a otras tintas permanentes"
+      ],
+      "cons": [
+        "Sensación de escritura algo más seca que una tinta japonesa",
+        "El colorante azul inicial se lava si se moja, aunque el trazo gris permanece legible"
+      ],
+      "analysis": "Rohrer & Klingner Salix es la puerta de entrada más segura al mundo de las tintas ferrogálicas. Al escribir, deposita un azul limpio que en cuestión de minutos se oxida hacia un azul grisáceo sobrio y profesional. Su tensión superficial alta evita que la tinta se expanda por las fibras del papel barato, convirtiéndola en una aliada infalible para apuntes rápidos en papel reciclado.",
+      "queryES": "Rohrer Klingner Salix tinta estilografica 50ml",
+      "queryUS": "Rohrer Klingner Salix fountain pen ink 50ml"
+    },
+    {
+      "name": "Platinum Classic Lavender Black",
+      "badge": "Cambio cromático acusado",
+      "bestFor": "Amantes del contraste visual y trazos con personalidad clásica",
+      "category": "Tinta ferrogálica japonesa (60 ml)",
+      "fillingSystem": "Convertidor o émbolo",
+      "nibOrTip": "Recomendada en plumines de oro o acero de buena aleación",
+      "priceRange": "22–28 €",
+      "keySpecs": [
+        "Sale del plumín en tono lavanda suave y vira a negro violáceo",
+        "Serie Classic disponible también en Citrus Black, Cassis Black y Forest Black",
+        "Alta permanencia documental tras la oxidación"
+      ],
+      "pros": [
+        "Efecto visual hipnótico mientras las letras cambian de color al secar",
+        "Sombreado muy marcado incluso en puntos finos",
+        "Frasco de 60 ml de vidrio grueso muy estable"
+      ],
+      "cons": [
+        "Requiere mayor disciplina de lavado que una tinta dye estándar",
+        "Tacto seco que puede resultar áspero en plumines muy finos sin flujo generoso"
+      ],
+      "analysis": "La serie Platinum Classic revitalizó el interés por las tintas ferrogálicas al combinar la química tradicional del hierro con colorantes vivos. En el caso de Lavender Black, el contraste entre el trazo recién puesto y el párrafo ya oxidado de hace diez segundos resulta fascinante. Conviene usarla en plumas con buen sellado de capuchón y enjuagar cada tres semanas.",
+      "queryES": "Platinum Classic Lavender Black tinta estilografica",
+      "queryUS": "Platinum Classic Lavender Black fountain pen ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-reaccion-ferrogalica",
+      "level": 2,
+      "heading": "Cómo funciona la oxidación sobre el papel",
+      "paragraphs": [
+        "El nombre ferrogálico proviene de sus dos reactivos históricos: sales de hierro (sulfato ferroso) y ácido gálico extraído originalmente de las agallas del roble. Cuando la tinta líquida está encerrada en el depósito de la pluma, los iones ferrosos (Fe²⁺) permanecen solubles y estables gracias al entorno ligeramente ácido de la fórmula.",
+        "Al entrar en contacto con el oxígeno del aire sobre la hoja, esos iones se oxidan a estado férrico (Fe³⁺) y reaccionan con los taninos para formar galato férrico insoluble. Esa nueva molécula queda unida químicamente a las fibras de celulosa, oscureciendo el trazo en segundos o minutos y volviéndolo prácticamente inmune al agua y a los disolventes comunes."
+      ],
+      "callout": {
+        "label": "Dato químico",
+        "text": "En las tintas ferrogálicas modernas, si mojas una hoja escrita, el colorante guía superficial puede desteñir un poco, pero el esqueleto gris-negro formado por el complejo hierro-tanino permanece intacto y legible."
+      }
+    },
+    {
+      "id": "ventajas-en-papel-economico",
+      "level": 2,
+      "heading": "Por qué rinden tan bien en papel de oficina barato",
+      "paragraphs": [
+        "Quienes escriben en folios estándar de impresora o cuadernos escolares sufren a menudo dos problemas: el ramificado (feathering), que hace que las letras parezcan peludas, y el traspasado (bleed-through) al reverso de la hoja. Las tintas dye muy lubricadas tienden a agravar ambos defectos.",
+        "Las tintas ferrogálicas presentan una tensión superficial más alta y un flujo moderadamente seco. En lugar de empapar el papel en todas direcciones, la gota mantiene su cohesión en la superficie el tiempo justo para reaccionar con la fibra superior. El resultado es un trazo nítido, estrecho y limpio incluso con un plumín medio sobre papel de 75 u 80 g/m²."
+      ],
+      "bullets": [
+        "Reducen de forma drástica el grosor aparente del punto en papeles absorbentes.",
+        "Secan con rapidez, lo que beneficia a escritores zurdos.",
+        "Evitan el traspasado en papeles finos tipo Tomoe River o agendas diarias."
+      ]
+    },
+    {
+      "id": "seguridad-materiales-plumines",
+      "level": 2,
+      "heading": "Seguridad real para plumines, alimentadores y depósitos",
+      "paragraphs": [
+        "La mala fama de las tintas ferrogálicas proviene de recetas del siglo XIX o de tintas modernas formuladas para plumilla de inmersión, que contienen goma arábiga y altos niveles de ácido sulfúrico libre. Esas fórmulas corroen los plumines de acero en cuestión de días y bloquean cualquier alimentador.",
+        "Las tintas ferrogálicas comerciales actuales para estilográfica —como Rohrer & Klingner Salix y Scabiosa, Platinum Classic o Pelikan 4001 Blue-Black— han reducido drásticamente el contenido de hierro y eliminado la goma. En un plumín de oro de 14k o 18k no causan corrosión alguna porque el oro es inerte. En plumines de acero inoxidable moderno (como Lamy Z50, JoWo o Bock), son seguras siempre que no dejes la pluma olvidada meses con tinta evaporándose en el interior."
+      ],
+      "bullets": [
+        "Evita cargarlas en plumas con cuerpos metálicos sin recubrimiento interior o sistemas de carga con piezas de latón expuestas a la tinta.",
+        "No las uses en plumas económicas con plumines de acero sin marca y baño dorado fino, ya que el ácido puede picar el chapado.",
+        "Si ves pequeños cristales oscuros alrededor de las aletas del alimentador, es señal de que toca lavar la pluma."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-limpieza",
+      "level": 2,
+      "heading": "Rutina de limpieza recomendada cada cuatro semanas",
+      "paragraphs": [
+        "El único cuidado que exige una tinta ferrogálica moderna es evitar que se seque y precipite dentro del alimentador. Programa un enjuague cada 3 o 4 semanas, o cada dos cargas del convertidor. Para limpiar residuos incrustados de hierro oxidado, el agua sola a veces no basta si ha pasado mucho tiempo.",
+        "Si notas manchas oscuras persistentes en el convertidor o en la boquilla, una solución muy suave de agua con unas gotas de ácido ascórbico (vitamina C en polvo) o ácido cítrico diluido reduce el hierro férrico y lo vuelve soluble al instante. A diferencia de los limpiadores con amoniaco —que funcionan bien con tintas dye pero pueden precipitar hierro—, un enjuague ligeramente ácido seguido de abundante agua destilada deja el circuito impecable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las tintas ferrogálicas dañan el papel con los años?",
+      "answer": "Las recetas medievales con exceso de hierro libre llegaban a perforar el pergamino y el papel tras siglos. Las fórmulas modernas para estilográfica tienen una proporción estequiométrica equilibrada y no destruyen el papel libre de ácido actual."
+    },
+    {
+      "question": "¿Puedo mezclar una tinta ferrogálica con una tinta normal?",
+      "answer": "No. Mezclar una tinta ferrogálica ácida con una tinta de colorante alcalina (como las japonesas Iroshizuku o Sailor) provoca reacciones químicas inmediatas que generan sedimentos sólidos capaces de obstruir el alimentador."
+    },
+    {
+      "question": "¿La Pelikan 4001 Blue-Black sigue siendo ferrogálica?",
+      "answer": "Sí, Pelikan 4001 Blue-Black conserva una formulación ferrogálica suave (tan leve que en algunos mercados como EE. UU. tuvo restricciones temporales de importación), lo que explica su gran resistencia al agua y su flujo seco característico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

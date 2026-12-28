@@ -1,0 +1,211 @@
+{
+  "id": 46,
+  "slug": "encolado-papel-sizing-vs-gramaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuadernos-papel-estilografica",
+  "title": "Por Qué un Papel de 120 g/m² Puede Traspasar Tinta y Uno de 52 g/m² No (Encolado)",
+  "metaDescription": "Guía práctica sobre por que papel 120g traspasa tinta estilografica: explicación directa, tabla técnica, errores habituales y consejos de escritura fina.",
+  "primaryKeyword": "por que papel 120g traspasa tinta estilografica",
+  "secondaryKeywords": [
+    "por que papel",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre por que papel 120g traspasa tinta estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Guía técnica de papel para estilográfica",
+    "fillingSystem": "Compatibilidad con tinta líquida al agua",
+    "nibOrRefill": "Plumines EF, F, M, B y Stub",
+    "idealPaper": "Papel con encolado superficial (sizing) y calandrado denso",
+    "compatibilityAlert": "Un gramaje alto (120 g/m²) sin encolado adecuado absorbe y traspasa la tinta líquida"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1307,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El gramaje (g/m²) solo indica cuánto pesa una hoja por metro cuadrado, pero no mide su impermeabilidad a la tinta líquida. Un papel de 120 g/m² sin tratamiento superficial (como muchos folios de impresión o cuadernos de boceto seco) tiene fibras abiertas que absorben la tinta al instante y la dejan traspasar; en cambio, un papel de 52 g/m² con fuerte encolado superficial y calandrado, como el Tomoe River, retiene la tinta en la superficie sin calar.",
+  "comparisonTable": {
+    "caption": "Relación entre gramaje, tipo de encolado y comportamiento con tinta de estilográfica",
+    "headers": [
+      "Tipo de papel",
+      "Gramaje",
+      "Encolado / Acabado",
+      "Traspaso (Bleed)",
+      "Transparencia (Ghosting)"
+    ],
+    "rows": [
+      [
+        "Folio grueso de impresión / offset",
+        "120 g/m²",
+        "Bajo o solo interno (fibra abierta)",
+        "Alto con plumines M/B o tintas húmedas",
+        "Bajo"
+      ],
+      [
+        "Cuaderno económico genérico",
+        "100 g/m²",
+        "Irregular o escaso",
+        "Medio / Alto",
+        "Bajo / Medio"
+      ],
+      [
+        "Rhodia / Clairefontaine Vélin Velouté",
+        "80–90 g/m²",
+        "Alto encolado superficial + satinado",
+        "Nulo en escritura normal",
+        "Muy bajo"
+      ],
+      [
+        "Midori MD Paper",
+        "80 g/m²",
+        "Encolado interno equilibrado sin satinado",
+        "Nulo / Muy raro",
+        "Medio (propio del papel fino japonés)"
+      ],
+      [
+        "Tomoe River (Sanzen)",
+        "52 g/m²",
+        "Encolado superficial intenso + calandrado",
+        "Nulo incluso con trazos muy húmedos",
+        "Alto (se ve la sombra del reverso)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rhodia Bloc No. 16 A5 (80 g/m²)",
+      "badge": "Referencia europea",
+      "bestFor": "Escritura diaria sin traspaso ni ramificación con cualquier plumín",
+      "category": "Bloc de papel satinado Clairefontaine",
+      "fillingSystem": "Papel Clairefontaine Vélin Velouté",
+      "nibOrTip": "80 g/m², microperforado, pauta de puntos o rayas",
+      "priceRange": "6–9 €",
+      "keySpecs": [
+        "Fabricado con papel Clairefontaine de alto encolado superficial",
+        "Superficie satinada que evita que la tinta se expanda por las fibras",
+        "Cubierta rígida con base de cartón para escribir sin mesa"
+      ],
+      "pros": [
+        "Cero traspaso y cero ramificación incluso con plumines anchos",
+        "Precio contenido por hoja frente a cuadernos de lujo",
+        "Colores vibrantes y excelente nitidez de trazo"
+      ],
+      "cons": [
+        "Tiempo de secado ligeramente más lento en plumines muy húmedos",
+        "El encuadernado superior en bloc es menos práctico para archivar que un cuaderno cosido"
+      ],
+      "analysis": "El bloc Rhodia No. 16 demuestra mejor que ningún otro producto por qué el gramaje no lo es todo. Con solo 80 g/m², resiste cargas de tinta que arruinarían un folio de 120 g/m² de impresora, gracias a la barrera que forma el encolado superficial de Clairefontaine.",
+      "queryES": "Rhodia No 16 bloc notas A5",
+      "queryUS": "Rhodia No 16 notepad A5"
+    },
+    {
+      "name": "Midori MD Notebook A5",
+      "badge": "Precisión japonesa",
+      "bestFor": "Quienes prefieren tacto natural con cero traspaso y secado equilibrado",
+      "category": "Cuaderno cosido japonés",
+      "fillingSystem": "Papel Midori MD (~80 g/m²)",
+      "nibOrTip": "Apertura plana 180°, tono crema natural",
+      "priceRange": "12–16 €",
+      "keySpecs": [
+        "Encolado interno diseñado específicamente para pluma estilográfica",
+        "Textura ligera que aporta control en trazos finos y caligrafía",
+        "Cosido con hilo que permite abrir completamente plano sobre la mesa"
+      ],
+      "pros": [
+        "Resiste tintas muy saturadas sin traspasar al reverso",
+        "Seca algo más rápido que los papeles europeos muy satinados",
+        "Realza el sombreado (shading) de las tintas"
+      ],
+      "cons": [
+        "Presenta ligera transparencia (ghosting) por su tono y grosor",
+        "El color crema altera ligeramente el matiz de tintas azul claro"
+      ],
+      "analysis": "El Midori MD prescinde del acabado plástico o excesivamente brillante y confía en un encolado interno muy cuidado. Ofrece una resistencia sobresaliente al traspaso con un tacto de papel auténtico que los amantes de los plumines japoneses valoran especialmente.",
+      "queryES": "Midori MD Notebook A5",
+      "queryUS": "Midori MD Notebook A5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gramaje-vs-encolado",
+      "heading": "Qué mide el gramaje y qué hace realmente el encolado (sizing)",
+      "paragraphs": [
+        "Cuando compramos un cuaderno, el primer dato que miramos en la portada suele ser el gramaje expresado en gramos por metro cuadrado (g/m²). Sin embargo, el gramaje solo mide la masa de celulosa y cargas minerales de la hoja: un papel puede ser grueso y pesado y, al mismo tiempo, comportarse como una esponja ante la tinta líquida.",
+        "La resistencia real a la tinta de estilográfica depende del encolado (sizing en inglés). En la fabricación del papel, el encolado consiste en añadir agentes hidrofóbicos —como resinas sintéticas AKD, almidón o gelatina— tanto en la pasta húmeda (encolado en masa) como sobre la superficie ya formada (encolado superficial). Su misión es ralentizar la penetración capilar del agua para que la tinta quede sobre la fibra el tiempo justo antes de evaporarse."
+      ],
+      "bullets": [
+        "Papel sin encolado o con encolado de impresión: diseñado para que la tinta de inyección o tóner se fije al instante por absorción; con estilográfica produce ramificación y traspaso.",
+        "Papel con encolado superficial y calandrado: pasa por rodillos a presión que alisan y cierran los poros, creando una película semicerrada ideal para tinta líquida.",
+        "Papel de algodón o acuarela: tiene encolado fuerte, pero su superficie rugosa puede atascar fibras en plumines extrafinos si no es prensado en caliente."
+      ]
+    },
+    {
+      "id": "por-que-120g-traspasa-y-52g-no",
+      "heading": "El caso extremo: 120 g/m² frente a 52 g/m²",
+      "paragraphs": [
+        "Muchos usuarios se sorprenden al comprobar que un cuaderno económico de 120 g/m² —comercializado a menudo como papel grueso de alta calidad— deja pasar puntos de tinta al reverso mientras un folio ultrafino japonés de 52 g/m² como el Tomoe River aguanta incluso trazos anchos cargados con pipeta.",
+        "La explicación física está en la densidad de la barrera superficial. Un papel de 120 g/m² con fibras largas poco prensadas y bajo encolado actúa como un fajo de microcapilares verticales: en cuanto el plumín toca la hoja, la tinta desciende por gravedad y capilaridad hasta el otro lado. En cambio, un papel de 52 g/m² altamente encolado y calandrado sella la cara superior casi como un pergamino técnico; la tinta no encuentra poros abiertos por los que bajar y permanece arriba hasta secarse por evaporación."
+      ],
+      "callout": {
+        "label": "No confundas traspaso con transparencia",
+        "text": "Un papel de 52 g/m² como el Tomoe River sí mostrará sombra del texto por el reverso (ghosting) porque es físicamente muy fino y deja pasar la luz, pero la tinta no atraviesa la hoja ni mancha la página siguiente."
+      }
+    },
+    {
+      "id": "factores-que-multiplican-traspaso",
+      "heading": "Por qué un mismo papel puede fallar según la pluma y la tinta",
+      "paragraphs": [
+        "El comportamiento del papel nunca es aislado: forma un triángulo junto al flujo del plumín y la tensión superficial de la tinta. Un papel de 90 g/m² con encolado medio puede rendir perfectamente con un plumín F japonés y tinta seca, pero colapsar si le aplicas un plumín B europeo cargado con una tinta muy lubricada.",
+        "Además, los aceites naturales de tus manos transfieren grasa a la hoja mientras escribes en la mitad inferior de la página. Esa grasa altera el encolado local y provoca que, justo en la zona donde apoyaste la muñeca, el trazo pierda nitidez o aparezcan pequeños puntos de sangrado."
+      ],
+      "bullets": [
+        "Tintas con alto contenido en surfactantes (flujo muy húmedo) rompen antes la barrera del encolado.",
+        "Apretar en exceso con el plumín rasca la capa superficial de encolado y abre un canal directo para la tinta.",
+        "La humedad ambiental elevada ablanda ligeramente las fibras y acelera la absorción en papeles sin recubrimiento."
+      ]
+    },
+    {
+      "id": "como-elegir-cuaderno-sin-errores",
+      "heading": "Cómo elegir un buen cuaderno sin guiarte solo por el gramaje",
+      "paragraphs": [
+        "Si buscas un cuaderno compatible con estilográfica, desconfía de las etiquetas genéricas que solo presumen de 'papel grueso de 120 g/m²' sin especificar si es apto para tinta líquida. Busca referencias conocidas por su encolado real: Clairefontaine, Rhodia, Oxford Optik Paper, Midori MD, Maruman Mnemosyne, Kokuyo o Tomoe River.",
+        "Cuando pruebes un cuaderno nuevo, haz siempre un test en la última página con tu plumín más húmedo y observa la hoja al trasluz y por el reverso tras treinta segundos. Ese ensayo vale más que cualquier cifra impresa en la faja comercial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el gramaje mínimo recomendable para escribir con pluma estilográfica?",
+      "answer": "Si el papel tiene buen encolado, desde 52 g/m² (Tomoe River) u 80 g/m² (Rhodia, Midori) funciona sin traspasar. En papeles sin especificación técnica, incluso 120 g/m² puede dar problemas."
+    },
+    {
+      "question": "¿El papel reciclado suele llevar peor con la pluma estilográfica?",
+      "answer": "Por lo general sí. Las fibras recicladas son más cortas y porosas, y muchos fabricantes evitan encolados intensos para mantener el tacto rústico, lo que favorece la ramificación."
+    },
+    {
+      "question": "¿Por qué las tintas tardan más en secar en papeles muy encolados?",
+      "answer": "Porque el encolado impide que la tinta se hunda en las fibras. Al quedarse sobre la superficie, el agua debe evaporarse al aire, lo que alarga el secado entre 15 y 35 segundos."
+    },
+    {
+      "question": "¿Se puede escribir por las dos caras en papel de 52 g/m²?",
+      "answer": "Técnicamente sí porque la tinta no traspasa, pero la transparencia (ghosting) será notable y puede resultar incómoda si usas tintas oscuras o negras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuadernos-papel-pluma-estilografica",
+    "rhodia-webnotebook-a5",
+    "midori-md-notebook-a5",
+    "feathering-bleed-through-ghosting-papel",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": 47,
+  "slug": "feathering-bleed-through-ghosting-papel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuadernos-papel-estilografica",
+  "title": "Feathering, Bleed-Through y Ghosting: Cómo Diagnosticar un Papel con Estilográfica",
+  "metaDescription": "Guía práctica sobre que es feathering bleed through ghosting papel: explicación directa, tabla técnica, errores habituales y consejos de escritura fina.",
+  "primaryKeyword": "que es feathering bleed through ghosting papel",
+  "secondaryKeywords": [
+    "que es feathering",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre que es feathering bleed through ghosting papel",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Guía de diagnóstico de papel y tinta",
+    "fillingSystem": "Pruebas con tinta líquida al agua",
+    "nibOrRefill": "Aplicable a EF, F, M, B y Stub",
+    "idealPaper": "Papel satinado o japonés con encolado específico (80–90 g/m²)",
+    "compatibilityAlert": "El ghosting es transparencia normal; solo el bleed-through inutiliza el reverso"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El feathering (ramificación) es la expansión lateral de la tinta por las fibras creando bordes peludos en el trazo; el bleed-through (traspaso) ocurre cuando la tinta atraviesa la hoja y mancha la cara posterior; y el ghosting (transparencia) es simplemente ver la sombra de lo escrito a través de un papel fino sin que la tinta haya calado. Solo los dos primeros son defectos de compatibilidad.",
+  "comparisonTable": {
+    "caption": "Cuadro clínico para diagnosticar problemas de papel con pluma estilográfica",
+    "headers": [
+      "Fenómeno",
+      "Cómo se ve",
+      "Causa principal",
+      "¿Inutiliza el reverso?",
+      "Solución rápida"
+    ],
+    "rows": [
+      [
+        "Feathering (Ramificación)",
+        "Bordes dentados o efecto telaraña en el trazo",
+        "Fibras abiertas sin encolado superficial",
+        "No siempre, pero afea la lectura",
+        "Usar plumín EF/F o tinta seca (Pelikan 4001)"
+      ],
+      [
+        "Bleed-through (Traspaso)",
+        "Puntos o trazos de tinta reales en la cara trasera",
+        "Exceso de tinta + papel poroso/absorbente",
+        "Sí, arruina la página posterior",
+        "Cambiar a papel encolado (Clairefontaine, Rhodia, Optik)"
+      ],
+      [
+        "Ghosting (Transparencia)",
+        "Sombra tenue del texto vista al otro lado",
+        "Papel delgado o translúcido (52–80 g/m²)",
+        "No, la superficie trasera sigue intacta",
+        "Elegir papel de 90–100 g/m² si molesta visualmente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Clairefontaine Age Bag Cuaderno Cosido A5",
+      "badge": "Cero traspaso",
+      "bestFor": "Escribir a doble cara con trazos nítidos sin ramificación ni transparencia",
+      "category": "Cuaderno de papel satinado 90 g/m²",
+      "fillingSystem": "Papel Clairefontaine Vélin Velouté 90 g/m²",
+      "nibOrTip": "Disponible en rayado, cuadrícula o liso",
+      "priceRange": "8–12 €",
+      "keySpecs": [
+        "Papel cepillado de 90 g/m² con opacidad alta",
+        "Encuadernado cosido con lomo de tela resistente",
+        "Certificación PEFC y tinta que mantiene bordes perfectamente definidos"
+      ],
+      "pros": [
+        "Elimina simultáneamente el feathering, el bleed-through y casi todo el ghosting",
+        "Permite escribir por ambas caras incluso con tintas oscuras",
+        "Excelente relación entre precio y comportamiento técnico"
+      ],
+      "cons": [
+        "Tacto muy liso que puede resultar resbaladizo si prefieres fricción",
+        "Secado algo más lento con tintas muy saturadas"
+      ],
+      "analysis": "Si quieres un cuaderno de referencia para comprobar cómo debe comportarse un papel libre de ramificación y traspaso, el Clairefontaine Age Bag de 90 g/m² es la vara de medir más accesible. Su opacidad reduce además la transparencia al mínimo para trabajar cómodamente a doble cara.",
+      "queryES": "Clairefontaine Age Bag cuaderno A5",
+      "queryUS": "Clairefontaine Age Bag notebook A5"
+    },
+    {
+      "name": "Pelikan 4001 Tintero Azul Real (62,5 ml)",
+      "badge": "Tinta de control",
+      "bestFor": "Controlar el feathering y el traspaso cuando estás obligado a usar papel normal",
+      "category": "Tinta de tintero de flujo seco",
+      "fillingSystem": "Tintero para convertidor o émbolo",
+      "nibOrTip": "Fórmula clásica equilibrada de secado rápido",
+      "priceRange": "6–9 €",
+      "keySpecs": [
+        "Tensión superficial alta que evita que la tinta se desparrame",
+        "Tintero ancho con base inclinable para aprovechar hasta la última gota",
+        "Segura para plumas antiguas y modernas por su facilidad de limpieza"
+      ],
+      "pros": [
+        "Reduce drásticamente la ramificación en folios de oficina",
+        "Precio muy económico por mililitro",
+        "Color azul real lavable en tejidos"
+      ],
+      "cons": [
+        "En plumines muy secos puede sentirse ligeramente áspera",
+        "No ofrece efectos espectaculares de brillo metálico (sheen)"
+      ],
+      "analysis": "Cuando no puedes cambiar el cuaderno —por ejemplo, en formularios de trabajo o apuntes impresos en papel de fotocopiadora—, la tinta es tu mejor palanca de ajuste. La gama Pelikan 4001 tiene un flujo contenido que mantiene los bordes del trazo limpios donde otras tintas más fluidas harían telarañas.",
+      "queryES": "Pelikan 4001 tintero tinta pluma",
+      "queryUS": "Pelikan 4001 fountain pen ink bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-feathering",
+      "heading": "Feathering (ramificación): el enemigo silencioso de la nitidez",
+      "paragraphs": [
+        "El feathering recibe su nombre porque los bordes de la letra desarrollan pequeños pelillos laterales que recuerdan a las barbas de una pluma de ave. Ocurre en los primeros milisegundos tras posar el plumín: la tinta líquida sigue las fibras de celulosa orientadas en horizontal y se expande fuera del contorno natural del trazo.",
+        "Como consecuencia directa, un plumín F (0,4 mm) puede acabar escribiendo tan grueso como un M o un B, perdiendo definición en números, subíndices y letras pequeñas. Suele aparecer en papel reciclado, sobres postales, cartulinas sin recubrimiento y folios de oficina de baja densidad."
+      ],
+      "bullets": [
+        "Señal inequívoca: al acercar la vista, los remates de las letras 't', 'e' o 'a' parecen ligeramente borrosos o peludos.",
+        "Causa agravante: tintas muy fluidas y lubricadas combinadas con un alimentador generoso."
+      ]
+    },
+    {
+      "id": "que-es-bleed-through",
+      "heading": "Bleed-through (traspaso): cuando la tinta atraviesa la hoja",
+      "paragraphs": [
+        "Mientras el feathering se mueve en horizontal sobre la superficie, el bleed-through avanza en vertical a través del grosor del papel. La tinta empapa toda la columna de fibras hasta aflorar por la cara trasera en forma de puntos oscuros —especialmente al final de cada trazo, donde el plumín se detiene— o incluso calcando palabras enteras.",
+        "Si el papel traspasa con facilidad, no solo pierdes la cara posterior de la hoja: también corres el riesgo de manchar la página siguiente del cuaderno. En los peores casos, el papel absorbe tanta tinta en un punto que se forma un halo húmedo difícil de corregir."
+      ],
+      "callout": {
+        "label": "Prueba del punto de detención",
+        "text": "Para comprobar si un papel traspasa de verdad, no te fijes solo en trazos rápidos. Escribe una letra 'M' lenta, apoya el plumín medio segundo al final de una línea y revisa el reverso: ahí es donde aparece primero el bleed-through."
+      }
+    },
+    {
+      "id": "que-es-ghosting",
+      "heading": "Ghosting (transparencia): por qué no debes confundirlo con un defecto",
+      "paragraphs": [
+        "El ghosting, también llamado show-through, se produce cuando puedes leer o intuir lo escrito en la cara anterior simplemente porque el papel es lo bastante fino o translúcido como para dejar pasar la luz. Al pasar el dedo por el reverso, la hoja está completamente seca y limpia: ni una sola molécula de tinta ha cruzado al otro lado.",
+        "Es un fenómeno habitual y aceptado en papeles japoneses de prestigio como el Tomoe River de 52 g/m² o el Midori MD de 80 g/m². Muchos aficionados valoran esa ligereza para llevar cuadernos de cientos de páginas con poco volumen, aunque si prefieres opacidad total para escribir a doble cara sin distracciones, te convendrá subir a papeles satinados europeos de 90 o 100 g/m²."
+      ]
+    },
+    {
+      "id": "protocolo-diagnostico-30-segundos",
+      "heading": "Cómo diagnosticar cualquier cuaderno nuevo en cuatro pasos",
+      "paragraphs": [
+        "Antes de estrenar un cuaderno para un proyecto largo o un diario, dedica treinta segundos a ejecutar una prueba controlada en la última hoja. Así sabrás de inmediato qué combinación de plumín y tinta tolera ese papel concreto.",
+        "Si detectas ramificación o traspaso, recuerda que tienes tres ajustes posibles antes de descartar el cuaderno: bajar el grosor del plumín (pasar de M a F o EF), cambiar a una tinta de flujo más seco o escribir únicamente por una cara dejando la otra en blanco."
+      ],
+      "bullets": [
+        "Paso 1: Escribe cuatro líneas paralelas con tu plumín más fino y tu plumín más ancho.",
+        "Paso 2: Dibuja un pequeño cuadrado sombreado para simular una zona de mucha carga de tinta.",
+        "Paso 3: Deja secar 30 segundos sin usar papel secante y comprueba si los bordes están nítidos (sin feathering).",
+        "Paso 4: Da la vuelta a la hoja bajo buena luz: si ves sombra es ghosting; si ves puntos o líneas de tinta es bleed-through."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El ghosting significa que el papel es de mala calidad?",
+      "answer": "No necesariamente. Papeles considerados excelentes para estilográfica, como el Tomoe River de 52 g/m², tienen bastante ghosting por su delgadez pero cero traspaso."
+    },
+    {
+      "question": "¿Por qué me hace feathering una pluma en un papel donde antes no lo hacía?",
+      "answer": "Las causas más frecuentes son haber cambiado a una tinta más húmeda, haber apoyado la mano sudorosa o con crema sobre esa zona del papel, o que el cuaderno haya absorbido humedad ambiental."
+    },
+    {
+      "question": "¿Cómo puedo evitar el bleed-through en papel barato de oficina?",
+      "answer": "Usa un plumín fino o extrafino (EF/F), escribe con trazos ágiles sin detener el plumín sobre el papel y carga tintas secas o ferrogalicas suaves como Pelikan 4001 o Lamy Azul."
+    },
+    {
+      "question": "¿Existe algún papel 100 % libre de los tres fenómenos?",
+      "answer": "Sí. Los papeles satinados de 90 a 100 g/m² como Clairefontaine Vélin Velouté o Oxford Optik Paper eliminan el feathering, el bleed-through y reducen el ghosting a niveles casi imperceptibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuadernos-papel-pluma-estilografica",
+    "rhodia-webnotebook-a5",
+    "midori-md-notebook-a5",
+    "encolado-papel-sizing-vs-gramaje",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

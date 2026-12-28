@@ -1,0 +1,197 @@
+{
+  "id": 244,
+  "slug": "como-hacer-muestrario-swatches-tintas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "Cómo Crear un Cuaderno o Tarjetero de Muestras (Swatches) de tus Tintas",
+  "metaDescription": "Guía práctica para hacer swatches y muestrarios de tintas de pluma estilográfica: papel recomendado, herramientas, método estándar y organización por color.",
+  "primaryKeyword": "como hacer swatches muestrario tintas pluma",
+  "secondaryKeywords": [
+    "como hacer swatches",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como hacer swatches muestrario tintas pluma",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Archivo y muestreo cromático de tintas (Swatches)",
+    "fillingSystem": "Aplicación con plumín de vidrio, pincel sintético o palillero",
+    "nibOrRefill": "Trazo combinado de hisopo/espátula + escritura fina/media real",
+    "idealPaper": "Tarjetas Col-o-ring de 160 g/m² o cuaderno Tomoe River / Iroful para revelar sheen",
+    "compatibilityAlert": "Un swatch hecho solo con bastoncillo de algodón muestra mucho más sombreado y brillo (sheen) que un plumín F real; incluye siempre una línea escrita con pluma o palillero."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un muestrario (swatch) útil de tintas de pluma estilográfica, necesitas dos elementos en cada ficha: una mancha extendida (con pincel plano o espátula) para apreciar el matiz, el sombreado y el brillo metálico (sheen), y dos líneas escritas con plumín de inmersión o vidrio para comprobar el color real al escribir. Usar tarjetas sueltas perforadas en anilla permite reordenar toda tu colección por gama cromática cuando añades nuevos tinteros.",
+  "comparisonTable": {
+    "caption": "Comparativa de soportes habituales para muestrarios de tintas",
+    "headers": [
+      "Soporte de muestrario",
+      "Papel habitual",
+      "Reordenación por color",
+      "Capacidad para mostrar sheen/shading"
+    ],
+    "rows": [
+      [
+        "Tarjetero en anilla (Col-o-ring)",
+        "Cartulina porosa 160 g/m²",
+        "Total (reordenable al instante)",
+        "Media-alta (excelente shading)"
+      ],
+      [
+        "Cuaderno Tomoe River / Sanzen",
+        "52–68 g/m² muy estucado",
+        "Fija (por orden de entrada)",
+        "Máxima (revela todo el sheen)"
+      ],
+      [
+        "Cuaderno Rhodia / Clairefontaine",
+        "80–90 g/m² satinado",
+        "Fija",
+        "Media (referencia realista de oficina)"
+      ],
+      [
+        "Fichero de tarjetas A6 propias",
+        "Papel de acuarela prensado en frío",
+        "Total (en caja clasificadora)",
+        "Alta en sombreado, baja en sheen"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "The Well-Appointed Desk Col-o-ring Ink Testing Book",
+      "badge": "Estándar de tarjetero",
+      "bestFor": "Ordenar todas tus tintas por familia de color en una anilla metálica desmontable",
+      "category": "Tarjetero específico para muestreo de tintas",
+      "fillingSystem": "Compatible con cualquier tinta líquida de estilográfica",
+      "nibOrTip": "100 tarjetas de cartulina de 160 g/m² sin ácido",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Formato 5 x 10 cm perforado con anilla metálica incluida",
+        "Superficie pensada para aguantar carga húmeda sin traspasar",
+        "Reverso liso para anotar pruebas de resistencia al agua"
+      ],
+      "pros": [
+        "Permite comparar dos azules lado a lado sacándolos de la anilla",
+        "No requiere esperar a llenar un cuaderno entero",
+        "Tamaño compacto fácil de guardar junto a los tinteros"
+      ],
+      "cons": [
+        "Al ser cartulina ligeramente porosa, muestra algo menos de sheen que el Tomoe River",
+        "Puede resultar justo si te gusta incluir párrafos largos por tinta"
+      ],
+      "analysis": "El tarjetero Col-o-ring se ha convertido en la herramienta de referencia entre coleccionistas porque resuelve el problema clásico de los cuadernos encuadernados: poder reordenar las fichas por tono cuando compras un tintero nuevo. Basta con abrir la anilla e intercalar la tarjeta en su gama cromática.",
+      "queryES": "col o ring tarjetero muestras tinta",
+      "queryUS": "Col-o-ring ink testing book"
+    },
+    {
+      "name": "Plumín de vidrio (Glass Dip Pen) para pruebas",
+      "badge": "Herramienta más rápida",
+      "bestFor": "Probar diez o quince tintas seguidas limpiando en cinco segundos con agua",
+      "category": "Pluma de inmersión en vidrio borosilicato",
+      "fillingSystem": "Inmersión directa por canales en espiral",
+      "nibOrTip": "Punta acanalada equivalente a trazo F/M",
+      "priceRange": "12–25 €",
+      "keySpecs": [
+        "Canales en espiral que retienen tinta para media página",
+        "Limpieza inmediata bajo el grifo o en vaso de agua",
+        "Cero piezas metálicas susceptibles de oxidación"
+      ],
+      "pros": [
+        "Evita entintar y lavar estilográficas solo para catalogar muestras",
+        "Sirve también para anotar la etiqueta de cada tarjeta",
+        "Compatible incluso con tintas shimmer con partículas brillantes"
+      ],
+      "cons": [
+        "Frágil si rueda y cae de la mesa al suelo",
+        "Entrega un flujo ligeramente más húmedo que un plumín F japonés"
+      ],
+      "analysis": "Catalogar veinte tinteros entintando plumas convencionales llevaría horas de limpieza. Un plumín de vidrio acanalado permite mojar, escribir el nombre de la tinta, enjuagar en un vaso de agua y secar en un paño en menos de diez segundos por muestra.",
+      "queryES": "pluma cristal vidrio inmersion tintas",
+      "queryUS": "glass dip pen ink swatching"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-un-muestrario-propio",
+      "heading": "Por qué las cartas de color de internet engañan y necesitas tu propio swatch",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una tinta mirando fotografías de tienda suele llevar a sorpresas: la calibración de pantalla, la iluminación de estudio y el tipo de papel cambian por completo el resultado. Un azul petróleo puede verse verde en un papel crema y azul marino intenso sobre hoja blanca satinada.",
+        "Crear tu propio muestrario te da una referencia física real bajo la luz de tu escritorio. Además, evita comprar tinteros casi idénticos al ver de un vistazo qué tonos ya tienes repetidos en tu cajón."
+      ]
+    },
+    {
+      "id": "tarjetero-reordenable-vs-cuaderno-encuadernado",
+      "heading": "Tarjetero en anilla frente a cuaderno encuadernado",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos grandes escuelas para archivar muestras. El cuaderno encuadernado (especialmente con papel japonés Tomoe River o Midori MD) ofrece espacio amplio para escribir citas literarias, probar varios grosores de plumín y ver cómo se comporta el papel que usas a diario.",
+        "Sin embargo, el cuaderno tiene un límite evidente: las páginas quedan fijas en el orden en que compraste las tintas. El tarjetero con anilla desmontable permite agrupar todos los verdes juntos, todos los burdeos juntos y sacar dos fichas para compararlas directamente junto al tintero."
+      ],
+      "bullets": [
+        "Si tienes más de 15 tintas, el tarjetero en anilla ahorra muchísimo tiempo al buscar un tono.",
+        "Si quieres evaluar traspaso (bleeding) y transparencia (ghosting), añade un cuaderno de prueba con el papel que uses habitualmente."
+      ]
+    },
+    {
+      "id": "metodo-paso-a-paso-para-cada-ficha",
+      "heading": "Método en cuatro pasos para hacer una muestra útil y repetible",
+      "level": 2,
+      "paragraphs": [
+        "Para que todas tus tarjetas sean comparables entre sí, aplica siempre el mismo protocolo. Primero, escribe en la parte superior el fabricante, el nombre exacto de la tinta y la fecha usando un plumín de vidrio o un bolígrafo resistente al agua para no perder la referencia.",
+        "Después, realiza un barrido en dos pasadas: una primera capa fina con pincel sintético plano o espátula metálica (deja ver el color base y el sombreado) y una segunda capa más cargada en un extremo para comprobar si aparece sheen metálico al secar. Por último, traza una cuadrícula fina para evaluar el tiempo de secado y la resistencia al agua con una gota."
+      ],
+      "callout": {
+        "label": "Truco de la espátula frente al bastoncillo",
+        "text": "Los bastoncillos de algodón absorben mucha tinta y generan pelusa microscópica. Una espátula metálica de mezcla o un pincel sintético plano se limpian en segundos con agua y no desperdician tinta."
+      }
+    },
+    {
+      "id": "como-organizar-y-conservar-el-archivo",
+      "heading": "Cómo ordenar el muestrario y evitar que los colores se degraden",
+      "level": 2,
+      "paragraphs": [
+        "El orden más práctico no es alfabético por marca, sino cromático siguiendo el círculo de color (negros, grises, azules, turquesas, verdes, amarillos, naranjas, rojos, borgoñas, violetas y marrones). Así detectas al instante qué huecos reales faltan en tu colección.",
+        "Guarda el tarjetero o cuaderno cerrado dentro de un cajón o caja opaca. Muchas tintas de pluma estilográfica no son pigmentadas sino colorantes solubles (dye-based), por lo que la exposición continua a la luz solar desvanece los tonos rosas, violetas y turquesas en cuestión de meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con qué herramienta se extiende mejor la tinta para el swatch?",
+      "answer": "Un pincel sintético plano número 4 o una espátula metálica de bellas artes ofrecen el mejor resultado: no absorben tinta en exceso, crean un gradiente limpio de menos a más carga y se enjuagan al instante."
+    },
+    {
+      "question": "¿Por qué mi tinta no muestra el sheen que vi en fotos?",
+      "answer": "El brillo metálico (sheen) solo aparece cuando la tinta se seca sobre la superficie sin ser absorbida rápido por el papel. Necesitas papeles muy poco porosos como Tomoe River, Iroful o Clairefontaine satinado, además de un flujo generoso."
+    },
+    {
+      "question": "¿Debo incluir también muestras de cartuchos desechables?",
+      "answer": "Sí, especialmente si usas cartuchos propietarios de Pilot, Sailor o Platinum. Puedes extraer una gota con una jeringuilla o mojar directamente el plumín de vidrio en la boca del cartucho abierto."
+    },
+    {
+      "question": "¿Qué hago si una tinta tiene partículas brillantes (shimmer)?",
+      "answer": "Agita el tintero suavemente justo antes de mojar la herramienta para suspender la purpurina del fondo y limpia el pincel y el vaso de agua al terminar esa muestra para no contaminar la siguiente tarjeta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

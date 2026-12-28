@@ -1,0 +1,204 @@
+{
+  "id": 258,
+  "slug": "como-quitar-mancha-tinta-boligrafo-ropa-cuero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Cómo Quitar Manchas de Tinta de Bolígrafo en Camisas, Bolsillos y Cuero",
+  "metaDescription": "Guía práctica sobre como quitar manchas tinta boligrafo ropa cuero: explicación directa, tabla técnica, errores habituales y consejos de escritura fina.",
+  "primaryKeyword": "como quitar manchas tinta boligrafo ropa cuero",
+  "secondaryKeywords": [
+    "como quitar manchas",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como quitar manchas tinta boligrafo ropa cuero",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento textil y marroquinería",
+    "fillingSystem": "Tintas en pasta oleosa (bolígrafo clásico), gel pigmentado o líquido rollerball",
+    "nibOrRefill": "Disolventes polares y tensioactivos específicos según fibra",
+    "idealPaper": "No aplica (tejidos de algodón, poliéster, lana y piel curtida)",
+    "compatibilityAlert": "Nunca uses alcohol isopropílico ni acetona sobre cuero teñido o anilina sin probar en una costura oculta; disuelven el acabado de la piel."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1171,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar una mancha de tinta de bolígrafo en ropa de algodón o poliéster debes colocar papel absorbente debajo del tejido, aplicar alcohol isopropílico al 70–99 % o un quitamanchas específico a toques desde los bordes hacia el centro sin frotar y lavar en frío; en cuero liso o anilina, evita el alcohol puro y usa un limpiador pH neutro o quitamanchas enzimático específico para piel.",
+  "comparisonTable": {
+    "caption": "Protocolo de actuación según tipo de tinta y superficie afectada",
+    "headers": [
+      "Superficie",
+      "Disolvente recomendado",
+      "Qué evitar",
+      "Método de aplicación",
+      "Post-tratamiento"
+    ],
+    "rows": [
+      [
+        "Camisa de algodón / mezcla",
+        "Alcohol isopropílico o quitamanchas de tinta",
+        "Secadora o agua caliente antes de eliminar el cerco",
+        "Toques con algodón sobre papel absorbente",
+        "Lavado en frío con detergente líquido"
+      ],
+      [
+        "Bolsillo de poliéster / lana",
+        "Quitamanchas comercial sin lejía (Amodex / Dr. Beckmann)",
+        "Acetona (disuelve fibras sintéticas como acetato)",
+        "Aplicar gel, esperar 10–15 min y aclarar",
+        "Secado al aire libre"
+      ],
+      [
+        "Cuero liso pigmentado",
+        "Limpiador de cuero pH neutro o leche limpiadora suave",
+        "Alcohol puro, lejía o esponjas abrasivas",
+        "Paño de microfibra con movimientos cortos",
+        "Aplicar crema acondicionadora"
+      ],
+      [
+        "Piel anilina / ante",
+        "Borrador específico de ante o tintorería especializada",
+        "Agua abundante o disolventes domésticos",
+        "Cepillado muy suave en seco",
+        "Protección hidrófuga tras revisión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dr. Beckmann Quitamanias Tinta, Bolígrafo y Rotulador",
+      "badge": "Mejor para tejidos lavables",
+      "bestFor": "Camisas blancas, pantalones de oficina y bolsillos manchados por bolígrafo o roller",
+      "category": "Quitamanchas textil específico",
+      "fillingSystem": "Botella dosificadora de 50 ml",
+      "nibOrTip": "Fórmula con disolventes de pigmento y tensioactivos",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Formulado específicamente para tinta de bolígrafo de base oleosa y rotuladores",
+        "Apto para prendas blancas y de color resistentes al lavado",
+        "Formato compacto fácil de guardar en cajón de oficina o equipaje"
+      ],
+      "pros": [
+        "Actúa más rápido y deja menos cerco que los remedios caseros con leche",
+        "No daña el algodón ni el poliéster tras el aclarado",
+        "Muy económico y fácil de encontrar en Amazon"
+      ],
+      "cons": [
+        "No es apto para cuero ni tejidos que no admitan lavado con agua",
+        "Las manchas fijadas con plancha requieren varias aplicaciones"
+      ],
+      "analysis": "Cuando un bolígrafo se queda sin capuchón en el bolsillo de una camisa, la pasta oleosa penetra rápidamente en el hilo. Dr. Beckmann Quitamanias Tinta descompone los aglutinantes resinosos sin necesidad de frotar con fuerza, evitando que la mancha se extienda por el tejido antes de meter la prenda en la lavadora.",
+      "queryES": "Dr Beckmann quitamanchas tinta boligrafo",
+      "queryUS": "Dr Beckmann Stain Devils ink"
+    },
+    {
+      "name": "Amodex Ink & Stain Remover",
+      "badge": "Multiusos seguro",
+      "bestFor": "Manchas recientes o secas en tejidos delicados, tapicería y piel resistente",
+      "category": "Quitamanchas sin disolventes agresivos",
+      "fillingSystem": "Envase con aplicador de 118 ml",
+      "nibOrTip": "Emulsión jabonosa suave a base de lanolina",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Fórmula no tóxica libre de lejía y alcoholes agresivos",
+        "Eficaz tanto en tinta de bolígrafo oleosa como en tinta de estilográfica y gel",
+        "Textura cremosa que no escurre ni empapa en exceso"
+      ],
+      "pros": [
+        "Seguro en algodón, mezclas delicadas y muchas superficies de piel tratada",
+        "Permite trabajar manchas que llevan días secas",
+        "No reseca en exceso las fibras"
+      ],
+      "cons": [
+        "Precio superior al de un quitamanchas de supermercado",
+        "En piel anilina sin tratar sigue siendo obligatorio probar primero en zona oculta"
+      ],
+      "analysis": "Amodex es un clásico recomendado incluso por fabricantes de instrumentos de escritura porque actúa mediante emulsión en lugar de quemar el colorante con disolventes volátiles. Es especialmente útil en bolsillos interiores de americanas donde no conviene empapar el forro.",
+      "queryES": "Amodex quitamanchas tinta",
+      "queryUS": "Amodex ink and stain remover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-tinta-boligrafo",
+      "heading": "Por qué la tinta de bolígrafo cuesta más de quitar que la de pluma",
+      "level": 2,
+      "paragraphs": [
+        "La tinta de una estilográfica tradicional tiene base acuosa: gran parte del pigmento o colorante se disuelve de nuevo al contacto con agua tibia. En cambio, un bolígrafo clásico emplea una pasta densa de base oleosa (con alcohol bencílico o ácidos grasos) diseñada para adherirse al instante y resistir la humedad.",
+        "Por eso lavar una camisa directamente con agua y detergente normal suele fijar un cerco azulado o negruzco difícil de eliminar. Primero hay que disolver el vehículo oleoso en frío antes de que la prenda entre en la lavadora."
+      ]
+    },
+    {
+      "id": "paso-a-paso-camisas-bolsillos",
+      "heading": "Método paso a paso para camisas, pantalones y forros de bolsillo",
+      "level": 2,
+      "paragraphs": [
+        "La clave para no convertir un punto de tinta en una mancha del tamaño de una moneda es trabajar siempre por absorción vertical y nunca en círculos."
+      ],
+      "bullets": [
+        "Coloca varias capas de papel de cocina doblado justo debajo de la tela manchada para que la tinta disuelta baje al papel y no manche la espalda de la camisa.",
+        "Humedece un bastoncillo o disco de algodón con alcohol isopropílico o un quitamanchas específico de tinta.",
+        "Presiona con toques suaves desde el borde exterior hacia el centro de la mancha, cambiando de algodón en cuanto se tiña.",
+        "Aclara con agua fría por el reverso y aplica un poco de detergente líquido antes de lavar en programa frío (máximo 30 °C).",
+        "Comprueba que la mancha haya desaparecido por completo antes de usar plancha o secadora, ya que el calor fija el pigmento restante."
+      ]
+    },
+    {
+      "id": "tratar-tinta-en-cuero",
+      "heading": "Cómo actuar si la tinta ha caído sobre cuero o polipiel",
+      "level": 2,
+      "paragraphs": [
+        "El cuero es una piel porosa con un acabado superficial teñido o sellado. Si aplicas alcohol puro, quitaesmalte o laca del pelo (un mito doméstico muy extendido), eliminarás la tinta junto con la capa protectora y el tinte del bolso, sillón o cartera, dejando una zona mate y descolorida.",
+        "En cuero liso pigmentado (el habitual en sofás, asientos de coche y maletines), actúa en los primeros minutos con un limpiador de cuero de pH neutro y un paño de microfibra blanco, dando toques sin arrastrar. Si la raya lleva horas seca, utiliza un producto específico para tinta en piel y aplica después crema hidratante o acondicionador para devolver la flexibilidad al poro."
+      ],
+      "callout": {
+        "label": "Advertencia sobre laca y acetona",
+        "text": "Evita la laca de pelo actual (casi todas llevan polímeros fijadores sin disolventes adecuados) y la acetona pura: esta última derrite tejidos de acetato, triacetato y recubrimientos de polipiel."
+      }
+    },
+    {
+      "id": "errores-comunes-evitar",
+      "heading": "Errores frecuentes que arruinan la prenda o la piel",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es frotar con fuerza usando agua caliente: el calor abre las fibras de algodón y fija el colorante, mientras que el frotado daña el hilo superficial.",
+        "El segundo error es meter la prenda en la secadora confiando en que saldrá en el siguiente lavado; el tambor caliente sella los residuos oleosos de forma casi irreversible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la leche tibia para quitar tinta de bolígrafo de una camisa?",
+      "answer": "Puede ayudar en manchas muy frescas sobre algodón grueso porque las grasas lácteas disuelven parte de la pasta, pero es mucho menos eficaz y rápida que el alcohol isopropílico o un quitamanchas específico de tinta."
+    },
+    {
+      "question": "¿Qué hago si la camisa ya pasó por la lavadora y la secadora?",
+      "answer": "Aplica un quitamanchas específico como Amodex o Dr. Beckmann directamente sobre la mancha seca, deja actuar entre 15 y 20 minutos y vuelve a lavar en frío. Si tras dos ciclos persiste un tono tenue, conviene acudir a tintorería antes de volver a planchar."
+    },
+    {
+      "question": "¿Se puede quitar tinta de bolígrafo de un bolso de ante o nobuk en casa?",
+      "answer": "Conviene extremar la precaución: usa únicamente una goma limpiadora específica para ante en seco cuando la tinta esté seca. Nunca apliques líquidos ni alcohol, pues dejan cercos permanentes en el pelo de la piel."
+    },
+    {
+      "question": "¿Funciona el mismo método para tinta de bolígrafo de gel o rollerball?",
+      "answer": "Las tintas rollerball de base acuosa suelen responder bien al agua fría con jabón neutro o Amodex, mientras que las de gel pigmentado se fijan rápido entre las fibras y requieren tratamiento inmediato con quitamanchas específico antes de lavar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

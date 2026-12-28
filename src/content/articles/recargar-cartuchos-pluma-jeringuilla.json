@@ -1,0 +1,211 @@
+{
+  "id": 166,
+  "slug": "recargar-cartuchos-pluma-jeringuilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Cómo Recargar Cartuchos Vacíos con Jeringuilla de Punta Roma Paso a Paso",
+  "metaDescription": "Guía práctica sobre cómo recargar cartuchos de pluma estilográfica con jeringuilla de punta roma: calibre adecuado, limpieza, llenado sin burbujas y errores.",
+  "primaryKeyword": "como recargar cartuchos pluma estilografica jeringuilla",
+  "secondaryKeywords": [
+    "como recargar cartuchos",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como recargar cartuchos pluma estilografica jeringuilla",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento y sistemas de recarga de tinta",
+    "fillingSystem": "Cartuchos vacíos (estándar internacional, Lamy T10, Pilot IC-50, Platinum)",
+    "nibOrRefill": "Jeringuilla de 3–5 ml con aguja de punta roma calibre 18G o 20G",
+    "idealPaper": "Papel absorbente bajo la zona de trabajo durante el trasvase",
+    "compatibilityAlert": "Nunca uses agujas médicas afiladas ni superes el 85–90 % de la capacidad del cartucho; deja siempre un pequeño margen de aire para evitar reboses al pincharlo en la boquilla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1168,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Recargar cartuchos vacíos con una jeringuilla de punta roma (calibre 18G o 20G) permite usar cualquier tinta de tintero en plumas sin convertidor o aumentar la capacidad frente a convertidores pequeños como el Pilot CON-40. Solo hay que enjuagar el cartucho vacío con agua, inyectar la tinta lentamente desde el fondo para evitar burbujas, dejar 2–3 mm libres arriba y encajarlo de nuevo en la boquilla.",
+  "comparisonTable": {
+    "caption": "Capacidad real y vida útil estimada al recargar cartuchos por sistema",
+    "headers": [
+      "Tipo de cartucho",
+      "Capacidad aprox.",
+      "Capacidad del convertidor equivalente",
+      "Recargas recomendadas"
+    ],
+    "rows": [
+      [
+        "Internacional corto",
+        "0,7–0,8 ml",
+        "0,5–0,7 ml (estándar)",
+        "5 a 8 ciclos"
+      ],
+      [
+        "Internacional largo (Waterman/Pelikan)",
+        "1,4–1,6 ml",
+        "0,6–0,8 ml",
+        "6 a 10 ciclos"
+      ],
+      [
+        "Lamy T10",
+        "1,15 ml",
+        "0,8 ml (Lamy Z28)",
+        "6 a 10 ciclos"
+      ],
+      [
+        "Pilot IC-50 / IC-100",
+        "0,9 ml",
+        "0,4 ml (CON-40)",
+        "8 a 12 ciclos (plástico grueso)"
+      ],
+      [
+        "Platinum / Sailor",
+        "1,1 ml / 1,0 ml",
+        "0,5–0,7 ml",
+        "6 a 10 ciclos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Set de jeringuillas de punta roma con aguja despuntada (3–5 ml)",
+      "badge": "Herramienta esencial",
+      "bestFor": "Trasvase seguro de tinta desde tinteros hacia cartuchos vacíos y limpieza interna",
+      "category": "Accesorios de recarga para estilográficas",
+      "fillingSystem": "Compatibles con cualquier cartucho y convertidor",
+      "nibOrTip": "Aguja metálica sin filo de calibre 18G (1,2 mm) o 20G",
+      "priceRange": "7–12 €",
+      "keySpecs": [
+        "Punta completamente plana sin riesgo de pinchazos accidentales",
+        "Escala graduada en mililitros para dosificar la tinta con exactitud",
+        "Longitud de aguja de 35–40 mm capaz de alcanzar el fondo de tinteros profundos"
+      ],
+      "pros": [
+        "Desmontables y reutilizables tras un simple aclarado con agua",
+        "Evitan manchar el plumín o la sección de agarre al llenar",
+        "Sirven también para impulsar agua a presión dentro de cartuchos estrechos"
+      ],
+      "cons": [
+        "Las juntas de goma del émbolo pueden endurecerse tras muchos meses de uso",
+        "Conviene reservar una aguja exclusiva si usas tintas pigmentadas o ferrogálicas"
+      ],
+      "analysis": "Contar con dos o tres jeringuillas de punta roma facilita el mantenimiento de cualquier colección. El calibre 18G aspira tintas densas con facilidad y entra en cartuchos estrechos dejando escapar el aire al inyectar.",
+      "queryES": "jeringuilla punta roma recargar cartuchos pluma",
+      "queryUS": "blunt tip syringe fountain pen ink refill"
+    },
+    {
+      "name": "Tinta de tintero Waterman Serenity Blue (50 ml)",
+      "badge": "Tinta de referencia",
+      "bestFor": "Comprobar flujo estable y limpieza sencilla en cartuchos reutilizados",
+      "category": "Tinta base agua para estilográficas",
+      "fillingSystem": "Apta para cartuchos recargados, convertidores y émbolos",
+      "nibOrTip": "Formulación segura de flujo medio y pH equilibrado",
+      "priceRange": "9–14 €",
+      "keySpecs": [
+        "Tintero de 50 ml facetado para apurar hasta las últimas gotas",
+        "Secado rápido y limpieza inmediata con agua sin teñir el plástico",
+        "Compatible con plumas modernas y vintage"
+      ],
+      "pros": [
+        "Coste por recarga muy inferior al de los cartuchos desechables",
+        "No obstruye alimentadores ni deja sedimentos en el cartucho",
+        "Color azul intenso válido para entorno profesional y académico"
+      ],
+      "cons": [
+        "No es resistente al agua",
+        "Frasco de vidrio algo alto si se viaja con él"
+      ],
+      "analysis": "Al recargar cartuchos usados conviene elegir tintas de limpieza amable como la Waterman Serenity Blue, sobre todo si alternas colores. Un tintero de 50 ml equivale a unos 50 o 60 cartuchos recargados, reduciendo el residuo plástico.",
+      "queryES": "tinta waterman serenity blue tintero 50 ml",
+      "queryUS": "Waterman Serenity Blue bottled fountain pen ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventajas-recargar-cartuchos-jeringuilla",
+      "heading": "Por Qué Recargar Cartuchos con Jeringuilla Supera a Muchos Convertidores",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los convertidores permiten usar tintas de tintero, muchos modelos compactos ofrecen poca capacidad útil. El Pilot CON-40 apenas carga 0,4 ml efectivos frente a 0,9 ml de un cartucho Pilot IC-50, y en plumas de bolsillo como la Kaweco Sport ocurre algo similar.",
+        "Además del ahorro —un tintero de 50 ml rinde decenas de recargas—, la jeringuilla mantiene limpios el plumín y la empuñadura, permitiendo apurar frascos casi vacíos."
+      ],
+      "bullets": [
+        "Acceso a cientos de colores de tintero en plumas sin convertidor compatible.",
+        "Mayor autonomía de escritura entre recargas en marcas como Pilot, Lamy o Waterman.",
+        "Menor desperdicio de plástico de un solo uso."
+      ]
+    },
+    {
+      "id": "material-necesario-calibre",
+      "heading": "Material Necesario y Qué Calibre de Aguja Elegir",
+      "level": 2,
+      "paragraphs": [
+        "Para trabajar con comodidad solo necesitas una jeringuilla de plástico de 3 a 5 ml acoplada a una aguja metálica de punta roma (despuntada, de uso en dosificación o electrónica, nunca hipodérmica afilada). El calibre ideal se sitúa entre 18G (diámetro exterior de 1,27 mm) y 20G (0,90 mm).",
+        "Si la aguja es demasiado gruesa, como una 14G, taponará la boca del cartucho estándar internacional (de unos 2,4 mm internos) e impedirá que el aire salga mientras empujas el émbolo, provocando salpicaduras. Si es demasiado fina (25G o superior), aspirar tintas saturadas costará esfuerzo y generará espuma dentro del cilindro."
+      ]
+    },
+    {
+      "id": "paso-a-paso-recarga-sin-burbujas",
+      "heading": "Protocolo Paso a Paso para Recargar Sin Burbujas ni Manchas",
+      "level": 2,
+      "paragraphs": [
+        "Coloca siempre una hoja de papel absorbente sobre la mesa y ten un vaso con agua limpia a mano. Un cartucho bien lavado y secado evita que los restos de la tinta anterior reaccionen químicamente o alteren el tono de la nueva carga.",
+        "Sigue esta secuencia ordenada para lograr un llenado limpio:"
+      ],
+      "bullets": [
+        "1. Enjuaga el cartucho vacío: inyecta agua limpia hasta el fondo varias veces hasta que salga transparente.",
+        "2. Escurre el agua restante: sacude el cartucho boca abajo sobre una servilleta para no diluir la tinta nueva.",
+        "3. Aspira la tinta: recoge entre 0,7 y 1,2 ml del tintero según la capacidad de tu cartucho.",
+        "4. Llena desde el fondo hacia arriba: presiona el émbolo despacio mientras retiras la aguja para evitar burbujas.",
+        "5. Deja 2 o 3 mm libres y encaja: evita llegar al borde para que no rebose al pincharlo en la boquilla."
+      ],
+      "callout": {
+        "label": "Truco para arrancar al instante",
+        "text": "Una vez insertado el cartucho recargado, sujeta la pluma con el plumín hacia abajo durante 20 segundos o da un apretón muy suave a los laterales del cartucho si es flexible (como los Platinum o internacionales blandos) para cebar el alimentador."
+      }
+    },
+    {
+      "id": "cuantas-veces-reutilizar-errores",
+      "heading": "Cuántas Veces Reutilizar un Cartucho y Errores Habituales",
+      "level": 2,
+      "paragraphs": [
+        "El plástico de la boca del cartucho sufre una ligera dilatación cada vez que se inserta en la tetina de la pluma. En cartuchos estándar internacionales de pared fina, la vida útil segura ronda entre 5 y 8 recargas; cuando notes que entra sin apenas resistencia, deséchalo para evitar que se suelte dentro del barril. Los cartuchos de Pilot y Platinum utilizan un polietileno más grueso y resisten fácilmente más de diez ciclos.",
+        "Entre los fallos más frecuentes figuran mezclar tintas de distinto fabricante sin aclarar antes el cartucho —lo que puede formar grumos en el alimentador—, usar agua del grifo muy dura en lugar de agua filtrada o intentar reutilizar la aguja sin lavarla tras trabajar con tintas con partículas brillantes (shimmer), cuyos pigmentos pueden atascar el siguiente color."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede recargar un cartucho sin jeringuilla usando un cuentagotas?",
+      "answer": "En bocas anchas como las de Pilot o Platinum es posible con un cuentagotas muy fino, pero el menisco de la tinta suele formar una burbuja en la entrada que impide el paso del líquido. La jeringuilla de punta roma es mucho más rápida, limpia y evita derrames."
+    },
+    {
+      "question": "¿Cómo se sella un cartucho recargado para llevarlo de viaje?",
+      "answer": "Si quieres llevar cartuchos de repuesto ya recargados fuera de la pluma, puedes aplicar una gota de silicona caliente (pistola termofusible) sobre la boca seca del cartucho. Se retira con los dedos de una pieza cuando vayas a usarlo."
+    },
+    {
+      "question": "¿Cuánto dura un cartucho recargado antes de perder agua por evaporación?",
+      "answer": "Si está instalado en una pluma con buen cierre de capuchón, conserva la tinta varios meses. Si lo guardas suelto y sellado con cola termofusible, aguanta semanas sin espesarse."
+    },
+    {
+      "question": "¿Sirve la misma jeringuilla para limpiar la pluma?",
+      "answer": "Sí, aunque para limpiar la boquilla completa resulta más cómoda una pera de goma de farmacia acoplada directamente a la tetina del alimentador, reservando la jeringuilla para los cartuchos y convertidores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

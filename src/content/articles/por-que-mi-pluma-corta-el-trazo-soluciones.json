@@ -1,0 +1,204 @@
+{
+  "id": 124,
+  "slug": "por-que-mi-pluma-corta-el-trazo-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Por Qué mi Pluma Estilográfica Corta el Trazo o Falla al Arrancar (7 Causas)",
+  "metaDescription": "Descubre por qué tu pluma estilográfica corta el trazo o falla al arrancar (hard starts): las 7 causas técnicas reales y cómo solucionarlas en casa sin dañar el plumín.",
+  "primaryKeyword": "por que mi pluma estilografica corta el trazo",
+  "secondaryKeywords": [
+    "por que mi",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre por que mi pluma estilografica corta el trazo",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Diagnóstico y ajuste de flujo en estilográficas",
+    "fillingSystem": "Cartucho, convertidor o émbolo (problemas de capilaridad e intercambio aire/tinta)",
+    "nibOrRefill": "Plumines de acero u oro (EF, F, M, B) y alimentadores de plástico o ebonita",
+    "idealPaper": "Papel de prueba satinado (80–90 g/m²) para descartar grasa de la mano o fibras",
+    "compatibilityAlert": "No fuerces ni separes los gavilanes presionando contra la mesa: una mala manipulación desalinea el iridio y empeora los cortes de trazo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una pluma estilográfica corta el trazo (skipping) o falla al arrancar la primera palabra (hard start), el problema suele deberse a siete causas concretas: restos de aceite o tinta seca en el alimentador, fibras de papel atrapadas entre los gavilanes, grasa de la mano sobre la hoja, gavilanes demasiado apretados o desalineados, fenómeno de 'baby's bottom' en el punto de iridio, vacío de aire en el convertidor o capuchón poco hermético. Casi todas se resuelven con limpieza profunda, revisión con lupa y papel limpio.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma del corte de trazo",
+    "headers": [
+      "Síntoma exacto",
+      "Causa más probable",
+      "Solución inmediata",
+      "Herramienta útil"
+    ],
+    "rows": [
+      [
+        "Falla al arrancar tras estar tapada",
+        "Capuchón poco hermético o tinta espesa/seca",
+        "Enjuague completo y cambiar a tinta más fluida",
+        "Pera de goma para limpieza"
+      ],
+      [
+        "Corta trazos descendentes en papel liso",
+        "Baby's bottom (iridio sobrepulido en forma de 'w')",
+        "Pulido muy suave con micromesh o ajuste por especialista",
+        "Lupa 10x de joyero"
+      ],
+      [
+        "Corta en la mitad inferior de la página",
+        "Grasa natural de la mano apoyada sobre el papel",
+        "Colocar un papel protector bajo la muñeca",
+        "Hoja secante o folio auxiliar"
+      ],
+      [
+        "Rasca y corta al girar hacia un lado",
+        "Gavilanes desalineados o fibra de papel atrapada",
+        "Pasar lámina fina de latón por la ranura y alinear",
+        "Lámina de latón (brass shim)"
+      ],
+      [
+        "Escribe bien 10 líneas y luego se seca",
+        "Burbuja de aire bloqueando el cartucho/convertidor",
+        "Agitar suavemente el depósito o usar tinta lubricada",
+        "Convertidor con bolita agitadora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Goulet / Kit Láminas de Latón y Lupa 10x para Plumines",
+      "badge": "Herramienta de diagnóstico",
+      "bestFor": "Limpiar fibras atrapadas entre los gavilanes y comprobar la alineación del iridio",
+      "category": "Accesorios de mantenimiento para estilográficas",
+      "fillingSystem": "Compatible con cualquier pluma estilográfica",
+      "nibOrTip": "Láminas ultrafinas (0,05 mm) seguras para canales de plumín",
+      "priceRange": "10–18 €",
+      "keySpecs": [
+        "Lámina flexible de latón de 0,05 mm para desatascar la ranura sin rayar el acero ni el oro",
+        "Lupa de aumento 10x–20x para inspeccionar el punto de iridio",
+        "Pera de goma para impulsar agua a presión controlada por el alimentador"
+      ],
+      "pros": [
+        "Resuelve al instante cortes provocados por pelusas de papel o pigmento seco",
+        "Permite ver con claridad si un gavilán está más alto que otro",
+        "Evita desmontar la pluma innecesariamente"
+      ],
+      "cons": [
+        "Una lámina gruesa usada con fuerza excesiva puede ensanchar de más un plumín EF",
+        "Requiere pulso tranquilo y buena luz al inspeccionar"
+      ],
+      "analysis": "Antes de dar por defectuosa una pluma que corta el trazo, revisar la punta con lupa de 10x ahorra frustración: en la mayoría de casos aparece una fibra de papel enganchada o una ligera asimetría entre gavilanes.",
+      "queryES": "kit limpieza pluma estilografica pera goma lupa",
+      "queryUS": "fountain pen brass shim loupe cleaning kit"
+    },
+    {
+      "name": "Waterman Serenity Blue Tinta (Tintero 50 ml)",
+      "badge": "Tinta de referencia para pruebas",
+      "bestFor": "Descartar si los cortes de flujo se deben a una tinta problemática o demasiado seca",
+      "category": "Tinta estándar de flujo equilibrado",
+      "fillingSystem": "Tintero de 50 ml",
+      "nibOrTip": "Segura para cualquier estilográfica moderna o vintage",
+      "priceRange": "9–13 €",
+      "keySpecs": [
+        "Formulación clásica con pH estable y excelente capilaridad",
+        "Lubricación constante sin partículas ni exceso de saturación",
+        "Fácil limpieza con agua del grifo"
+      ],
+      "pros": [
+        "Considerada la tinta de prueba estándar por restauradores y coleccionistas",
+        "Muy económica y disponible durante todo el año",
+        "Minimiza los fallos de arranque en alimentadores exigentes"
+      ],
+      "cons": [
+        "No es resistente al agua",
+        "Tono azul clásico sin efectos especiales de brillo extremo"
+      ],
+      "analysis": "Cuando una estilográfica empieza a cortar trazos tras cambiar de tinta, probarla con Waterman Serenity Blue tras un buen lavado permite saber si el fallo está en la pluma o en una tinta anterior demasiado densa.",
+      "queryES": "Waterman Serenity Blue tinta estilografica",
+      "queryUS": "Waterman Serenity Blue fountain pen ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-limpieza-y-obstruccion",
+      "level": 2,
+      "heading": "Causas 1 y 2: restos de fábrica, tinta seca y fibras en la ranura",
+      "paragraphs": [
+        "Si la pluma es nueva y falla desde el inicio, suele haber restos de aceites de mecanizado en el alimentador; en plumas usadas, es tinta reseca acumulada.",
+        "La segunda causa frecuente es una fibra de papel atrapada entre los gavilanes, que desvía la tinta. Enjuagar con agua tibia y una gota de lavavajillas mediante pera de goma —y pasar una lámina de latón de 0,05 mm por la ranura— restaura el flujo al instante."
+      ]
+    },
+    {
+      "id": "causas-geometria-plumin-babys-bottom",
+      "level": 2,
+      "heading": "Causas 3 y 4: gavilanes desalineados o 'baby's bottom' en el iridio",
+      "paragraphs": [
+        "Con una lupa de 10x de aumento puedes comprobar la geometría de la punta. Si uno de los gavilanes está ligeramente más alto que el otro, la pluma rascará en una dirección y cortará el trazo al girar. Se corrige presionando con extrema delicadeza el gavilán elevado hacia abajo durante un segundo desde la zona de los hombros.",
+        "Más sutil es el llamado 'baby's bottom', frecuente en plumines M y B muy pulidos de fábrica: los bordes interiores del iridio están tan redondeados que forman una pequeña hendidura en forma de 'w'. La tinta queda suspendida en ese hueco y no toca el papel al apoyar con suavidad, provocando fallos al arrancar cada palabra y trazos cortados en papeles satinados como Rhodia. También conviene revisar si los gavilanes están tan pegados entre sí que impiden bajar la tinta."
+      ],
+      "callout": {
+        "label": "Precaución con los abrasivos",
+        "text": "Si sospechas de 'baby's bottom' en una pluma en garantía o de gama alta, solicita un cambio o acude a un nibmeister antes de lijar el iridio por tu cuenta con micromesh."
+      }
+    },
+    {
+      "id": "causas-papel-y-grasa-mano",
+      "level": 2,
+      "heading": "Causa 5: grasa invisible de la mano sobre la zona inferior de la hoja",
+      "paragraphs": [
+        "Un síntoma habitual ocurre cuando la pluma escribe bien arriba y falla en el tercio inferior de la hoja: la culpable suele ser la grasa natural de la mano apoyada sobre el papel.",
+        "Como la tinta es base agua, patina sobre esas zonas. Colocar una hoja doblada o un papel secante bajo la muñeca elimina estos cortes por completo."
+      ]
+    },
+    {
+      "id": "causas-alimentacion-y-cierre",
+      "level": 2,
+      "heading": "Causas 6 y 7: tensión superficial en el convertidor y capuchón poco estanco",
+      "paragraphs": [
+        "A veces la pluma escribe diez líneas y se queda seca aunque el convertidor siga lleno: la tensión superficial retiene la tinta atrás sin dejar entrar aire. Un convertidor con bolita agitadora o un toque suave en el cuerpo restablece el flujo.",
+        "Si solo falla en la primera palabra tras dormir tapada, revisa el sellado del capuchón: los cierres con holgura evaporan el agua de la punta y taponan el extremo del plumín."
+      ],
+      "bullets": [
+        "Limpia el interior del capuchón con un bastoncillo húmedo si ves restos de tinta seca en la boquilla.",
+        "Evita tintas muy saturadas o con partículas brillantes (shimmer) hasta confirmar que el flujo base de la pluma es estable.",
+        "Prueba una tinta fluida de referencia como Waterman Serenity Blue para aislar el fallo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi pluma nueva falla al arrancar incluso después de lavarla con agua sola?",
+      "answer": "El agua sola no siempre disuelve los aceites de mecanizado del alimentador plástico. Añade una única gota de lavavajillas neutro en un vaso de agua templada, enjuaga varias veces con el convertidor o pera de goma y aclara después con agua limpia."
+    },
+    {
+      "question": "¿Es buena idea presionar fuerte el plumín para que baje la tinta?",
+      "answer": "No. Presionar un plumín rígido de acero u oro contra el papel puede doblarlo hacia arriba (sprung nib) y separarlo permanentemente del alimentador, lo que agravará los cortes de flujo."
+    },
+    {
+      "question": "¿Por qué mi pluma escribe bien en papel normal y corta en Rhodia o Clairefontaine?",
+      "answer": "Es el síntoma clásico de 'baby's bottom' o de exceso de grasa de la mano. El papel poroso absorbe la tinta aunque el contacto sea mínimo, mientras que el papel satinado revela cualquier defecto en el punto de iridio."
+    },
+    {
+      "question": "¿Cada cuánto conviene limpiar la pluma para prevenir cortes?",
+      "answer": "Cada 4 a 8 semanas si la usas a diario con tintas estándar, y siempre que vayas a cambiar de color o de marca de tinta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

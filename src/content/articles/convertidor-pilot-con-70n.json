@@ -1,0 +1,271 @@
+{
+  "id": 69,
+  "slug": "convertidor-pilot-con-70n",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Convertidor Pilot CON-70N vs CON-40: Capacidad y en Qué Plumas Cabe",
+  "metaDescription": "Análisis técnico de Convertidor Pilot CON-70N vs CON-40: especificaciones, compatibilidad de cartuchos, pros, contras y alternativas reales en Amazon.",
+  "primaryKeyword": "convertidor pilot con 70n vs con 40",
+  "secondaryKeywords": [
+    "pilot con-70n",
+    "pilot con-40",
+    "pilot ic-50",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Pilot CON-70N en Amazon",
+  "amazonBrandsModels": [
+    "Pilot CON-70N",
+    "Pilot CON-40",
+    "Pilot IC-50"
+  ],
+  "penSpecBadge": {
+    "category": "Convertidor de botón por vacío para plumas Pilot",
+    "fillingSystem": "Pulsador superior de vacío/presión (~1,0–1,1 ml)",
+    "nibOrRefill": "Compatible con alimentadores de boquilla ancha propietaria Pilot",
+    "idealPaper": "No aplica (componente interno de carga de tinta)",
+    "compatibilityAlert": "NO cabe en Pilot MR (Metropolitan), Prera, Capless/Vanishing Point ni E95s por su longitud. Solo para cuerpos largos compatibles como Custom 74, Kaküno o Explorer."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1637,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pilot CON-70N es el mejor convertidor oficial de Pilot si tu pluma tiene espacio interior suficiente para alojar sus 63 mm de largo: ofrece alrededor de 1,0–1,1 ml de capacidad real mediante pulsador de vacío, más del doble que el CON-40 (~0,4–0,5 ml). Es compatible con Pilot Custom 74, Custom 742/743, Kaküno y Explorer, pero NO cabe en Pilot MR (Metropolitan), Prera ni Capless/Vanishing Point, donde deberás usar el CON-40 o rellenar cartuchos IC-50.",
+  "comparisonTable": {
+    "caption": "Pilot CON-70N frente a Pilot CON-40 y cartuchos Pilot IC-50",
+    "headers": [
+      "Sistema Pilot",
+      "Mecanismo",
+      "Capacidad útil aprox.",
+      "Compatibilidad principal",
+      "Facilidad de limpieza"
+    ],
+    "rows": [
+      [
+        "Pilot CON-70N",
+        "Botón pulsador de vacío",
+        "1,0 – 1,1 ml",
+        "Custom 74/91/742/743, Kaküno, Explorer",
+        "Media (requiere varias pulsaciones)"
+      ],
+      [
+        "Pilot CON-40",
+        "Émbolo giratorio + 4 bolas",
+        "0,4 – 0,5 ml",
+        "Prácticamente todas las Pilot (incl. MR japonesa, Capless, Prera)",
+        "Alta (fácil de desmontar o enjuagar)"
+      ],
+      [
+        "Cartuchos Pilot IC-50",
+        "Cartucho propietario desechable/rellenable",
+        "0,9 ml",
+        "Todas las Pilot de boquilla propietaria (no MR europea)",
+        "Máxima (desechable o con jeringuilla)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot CON-70N",
+      "badge": "Máxima capacidad",
+      "bestFor": "Plumas largas como Pilot Custom 74, Custom 742, Kaküno y Explorer",
+      "category": "Convertidor propietario de botón pulsador",
+      "fillingSystem": "Pulsador superior por diferencia de presión/vacío",
+      "nibOrTip": "Apto para plumines desde EF hasta Music/FA",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Capacidad real cercana a 1,0–1,1 ml (dobla al CON-40)",
+        "Revisión moderna 'N' con acabado metálico niquelado en el pulsador",
+        "Depósito transparente para controlar el nivel de tinta",
+        "Longitud aproximada de 63 mm con diámetro de 7,5 mm"
+      ],
+      "pros": [
+        "Autonomía excelente incluso en plumines anchos o flexibles (FA, B, Music)",
+        "Sellado firme en la boquilla ancha propietaria de Pilot",
+        "La versión CON-70N corrige holguras del antiguo pulsador plástico"
+      ],
+      "cons": [
+        "Demasiado largo para modelos populares como Pilot Prera, Capless o MR",
+        "Algo más lento de limpiar por completo debido al tubo interno de vacío"
+      ],
+      "analysis": "El Pilot CON-70N sustituye al veterano CON-70 manteniendo el ingenioso sistema de carga por botón pulsador y mejorando la rigidez del mecanismo superior con piezas metálicas niqueladas. Frente al pequeño CON-40, la ganancia de autonomía es inmediata: supera el mililitro de tinta real, algo imprescindible si utilizas una Custom 742 con plumín FA o redactas páginas enteras cada día. Eso sí, antes de comprarlo debes medir o confirmar tu modelo exacto de pluma, porque su longitud de 63 mm impide cerrar el barril en modelos compactos.",
+      "queryES": "Pilot CON-70N convertidor",
+      "queryUS": "Pilot CON-70N fountain pen converter"
+    },
+    {
+      "name": "Pilot CON-40",
+      "badge": "Compatibilidad total",
+      "bestFor": "Pilot Capless/Vanishing Point, Prera, Falcon resina y E95s",
+      "category": "Convertidor giratorio compacto",
+      "fillingSystem": "Émbolo de rosca trasera con cuatro bolas agitadoras",
+      "nibOrTip": "Compatible con toda la gama Pilot propietaria",
+      "priceRange": "7–12 €",
+      "keySpecs": [
+        "Longitud corta (~59 mm) apta para barriles compactos y retráctiles",
+        "Cuatro pequeñas esferas metálicas internas que rompen la tensión superficial",
+        "Capacidad útil aproximada de 0,4 a 0,5 ml por carga"
+      ],
+      "pros": [
+        "Cabe en prácticamente cualquier estilográfica Pilot moderna",
+        "Muy sencillo de enjuagar con agua tras cambiar de tinta",
+        "Las bolas agitadoras evitan que la tinta quede atrapada atrás"
+      ],
+      "cons": [
+        "Capacidad muy reducida que obliga a recargar con frecuencia",
+        "El sonajero suave de las bolas metálicas se oye al mover la pluma"
+      ],
+      "analysis": "El CON-40 nació como el convertidor universal de Pilot tras la retirada de los antiguos CON-20 y CON-50. Aunque su volumen de carga es modesto —apenas medio mililitro si se purga el aire—, es la única opción oficial de pistón giratorio que encaja sin problemas dentro de una Pilot Capless, una Prera o una Falcon de resina. Muchos usuarios lo combinan con jeringuilla roma para llenarlo al 100 % sin bolsas de aire.",
+      "queryES": "Pilot CON-40 convertidor",
+      "queryUS": "Pilot CON-40 fountain pen converter"
+    },
+    {
+      "name": "Cartuchos Pilot IC-50",
+      "badge": "Alternativa práctica",
+      "bestFor": "Viajes y quienes rellenan cartuchos con jeringuilla para ganar capacidad",
+      "category": "Cartuchos propietarios de tinta Pilot",
+      "fillingSystem": "Cartucho de plástico rígido de boca ancha con disco sellador",
+      "nibOrTip": "Aptos para cualquier Pilot de boquilla propietaria",
+      "priceRange": "4–8 € (caja de 6 o 12 unidades)",
+      "keySpecs": [
+        "Capacidad aproximada de 0,9 ml por cartucho",
+        "Plástico grueso reutilizable decenas de veces con jeringuilla",
+        "Disponibles en negro, azul, azul-negro y colores básicos"
+      ],
+      "pros": [
+        "Ofrecen casi el doble de capacidad que el CON-40 por una fracción del precio",
+        "Caben en modelos donde el CON-70N no entra (como Prera o Capless)",
+        "Cero piezas móviles que puedan atascarse o perder vacío"
+      ],
+      "cons": [
+        "Requieren jeringuilla de punta roma si quieres usar tinta de tintero de otras marcas",
+        "No compatibles con la versión europea de Pilot MR (que usa estándar internacional)"
+      ],
+      "analysis": "Para muchos aficionados a Pilot, la alternativa más inteligente al CON-40 en plumas donde no cabe el CON-70N es reutilizar cartuchos Pilot IC-50. Al estar fabricados en un plástico robusto y tener una boca muy ancha, se limpian en segundos con una jeringuilla de aguja roma y permiten cargar casi 0,9 ml de cualquier tinta de tintero del mercado, igualando prácticamente al CON-70N en autonomía.",
+      "queryES": "Pilot IC-50 cartuchos tinta",
+      "queryUS": "Pilot IC-50 ink cartridges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-con-70n-vs-con-40",
+      "heading": "CON-70N vs CON-40: qué cambia en capacidad, tamaño y mecánica",
+      "paragraphs": [
+        "La diferencia principal entre ambos convertidores no es solo su mecanismo, sino el volumen útil de tinta que logran almacenar. El Pilot CON-40 utiliza un émbolo roscado que ocupa buena parte de la longitud del cilindro, dejando un espacio útil cercano a 0,4–0,5 ml (y a menudo menos si no se expulsa la burbuja de aire inicial).",
+        "El Pilot CON-70N prescinde de la varilla roscada y emplea un botón pulsador superior acoplado a un tubo fino interno que genera vacío al soltarlo. Al aprovechar casi todo el cilindro transparente, supera el mililitro de carga real (1,0–1,1 ml). La letra «N» de la referencia actual identifica la revisión con pulsador metálico niquelado, más duradera y precisa que el antiguo botón plástico del CON-70 original."
+      ],
+      "bullets": [
+        "Longitud total: ~63 mm en el CON-70N frente a ~59 mm en el CON-40.",
+        "Diámetro exterior: el cuerpo del CON-70N es algo más ancho y requiere barril holgado.",
+        "Ruido interno: el CON-40 lleva 4 bolas agitadoras sueltas; el CON-70N es completamente silencioso."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-modelos-pilot",
+      "heading": "En qué plumas Pilot cabe el CON-70N y en cuáles debes descartarlo",
+      "paragraphs": [
+        "Antes de comprar el CON-70N es indispensable confirmar la geometría interna de tu estilográfica. Aunque todas las Pilot modernas de mercado japonés comparten la misma boquilla de conexión ancha, el largo y el estrechamiento del barril trasero dejan fuera a varios modelos superventas.",
+        "Además, hay una trampa habitual en Europa: la Pilot MR (equivalente a la Metropolitan) vendida en tiendas europeas suele montar un alimentador adaptado para cartuchos internacionales estándar cortos, por lo que no acepta ni el CON-70N ni el CON-40 ni los cartuchos IC-50. Si tu MR es versión europea, necesitarás un convertidor internacional estándar compatible, no uno de Pilot."
+      ],
+      "table": {
+        "caption": "Matriz de compatibilidad real del Pilot CON-70N",
+        "headers": [
+          "Modelo de estilográfica Pilot",
+          "¿Cabe el CON-70N?",
+          "Alternativa recomendada"
+        ],
+        "rows": [
+          [
+            "Pilot Custom 74 / Custom Heritage 91",
+            "Sí (encaje perfecto)",
+            "CON-70N es la mejor opción"
+          ],
+          [
+            "Pilot Custom 742 / Custom 743 / Custom 845",
+            "Sí (encaje perfecto)",
+            "CON-70N es la mejor opción"
+          ],
+          [
+            "Pilot Kaküno / Pilot Explorer / Lightive",
+            "Sí (encaje perfecto)",
+            "CON-70N o cartucho IC-50"
+          ],
+          [
+            "Pilot Capless / Vanishing Point / Decimo",
+            "No (demasiado largo)",
+            "CON-40 o cartucho IC-50"
+          ],
+          [
+            "Pilot Prera / Pilot E95s / Falcon resina",
+            "No (choca al cerrar)",
+            "CON-40 o cartucho IC-50"
+          ],
+          [
+            "Pilot MR (versión europea)",
+            "No (boquilla distinta)",
+            "Cartucho o convertidor internacional corto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-cargar-correctamente-el-con-70n",
+      "heading": "Cómo cargar el Pilot CON-70N sin manchar ni dejar aire",
+      "paragraphs": [
+        "Muchos usuarios que prueban el CON-70N por primera vez apenas consiguen llenar un tercio del depósito porque presionan el botón despacio como si fuera un cuentagotas. La física de este convertidor exige un movimiento firme y rápido: al pulsar hacia abajo expulsas el aire, y al soltar de golpe se crea la depresión que aspira la tinta hacia arriba.",
+        "Sumerge el plumín completo hasta cubrir el orificio respirador y el borde de la boquilla dentro del tintero. Realiza entre 4 y 6 pulsaciones rápidas y seguidas esperando un par de segundos entre cada una para que suba el líquido. Cuando veas el depósito casi lleno, saca la pluma, limpia la boquilla con papel absorbente y vuelve a escribir sin expulsar aire hacia el frasco."
+      ],
+      "callout": {
+        "label": "Truco de limpieza",
+        "text": "Para limpiar el CON-70N al cambiar de color, bombea agua limpia varias veces con el propio botón y, si queda algún resto en la parte trasera del émbolo, usa una jeringuilla con agua para acelerar el aclarado sin forzar el mecanismo."
+      }
+    },
+    {
+      "id": "cuando-elegir-con-70n-con-40-o-ic-50",
+      "heading": "Cuándo merece la pena pagar más por el CON-70N",
+      "paragraphs": [
+        "Aunque el CON-70N cuesta casi el doble que un CON-40, la diferencia de precio se amortiza en comodidad si escribes a diario con una Custom 74, una Custom 742 o incluso una Kaküno de batalla. Pasar de 0,4 ml a más de 1,0 ml significa duplicar las páginas escritas entre recargas y reducir la ansiedad de quedarte sin tinta en mitad de una jornada.",
+        "En cambio, si tu pluma es una Capless, una Prera o una Falcon de resina, ni siquiera intentes forzar el barril: opta directamente por el CON-40 si cambias de tinta con frecuencia, o reutiliza cartuchos IC-50 con jeringuilla si buscas máxima capacidad en un espacio reducido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué verificar antes de comprar el convertidor Pilot CON-70N en Amazon",
+    "paragraphs": [
+      "Comprueba en primer lugar el código exacto de tu estilográfica Pilot y asegúrate de que figura en la lista de cuerpos compatibles con el CON-70N. Si tienes una Pilot MR comprada en España o Europa, abre el cuerpo y mira el cartucho incluido: si es un cartucho internacional estándar estrecho, ningún convertidor oficial Pilot encajará en ella.",
+      "Por último, fija tu atención en la denominación CON-70N (con pulsador plateado/niquelado) frente a restos de inventario del antiguo CON-70. Aunque ambos comparten dimensiones y capacidad, la versión N ofrece mejor tacto de pulsación y menor desgaste en el resorte interno con el paso de los años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El convertidor Pilot CON-70N cabe en la Pilot Metropolitan / MR?",
+      "answer": "No. Por longitud y diámetro trasero el CON-70N no permite enroscar el barril de la Pilot MR. Además, las Pilot MR vendidas en Europa utilizan cartuchos internacionales estándar, no la boquilla propietaria de Pilot."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el antiguo CON-70 y el nuevo CON-70N?",
+      "answer": "Tienen la misma capacidad (~1,0–1,1 ml) y compatibilidad, pero el CON-70N incorpora piezas metálicas niqueladas en el botón pulsador y el collarín para ofrecer mayor durabilidad y suavidad mecánica."
+    },
+    {
+      "question": "¿Cuánta tinta cabe realmente en el CON-70N frente al CON-40?",
+      "answer": "El CON-70N carga entre 1,0 y 1,1 ml reales realizando varias pulsaciones rápidas en el tintero, mientras que el CON-40 ronda los 0,4–0,5 ml útiles."
+    },
+    {
+      "question": "¿Se puede desmontar el Pilot CON-70N para limpiarlo?",
+      "answer": "No es recomendable desmontar el mecanismo de botón, ya que el ajuste de vacío puede perder estanqueidad. Basta con bombear agua limpia con el propio pulsador o enjuagarlo con una jeringuilla de punta roma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

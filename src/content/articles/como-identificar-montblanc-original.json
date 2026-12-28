@@ -1,0 +1,213 @@
+{
+  "id": 176,
+  "slug": "como-identificar-montblanc-original",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Cómo Identificar una Montblanc Meisterstück Original Frente a Falsificaciones",
+  "metaDescription": "Guía técnica para saber si una Montblanc Meisterstück es original: prueba de la luz burdeos, número de serie, imán en el plumín y peso real.",
+  "primaryKeyword": "como saber si una montblanc es original",
+  "secondaryKeywords": [
+    "como saber si",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como saber si una montblanc es original",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Autenticación de estilográficas y bolígrafos Montblanc",
+    "fillingSystem": "Émbolo integrado (146/149), convertidor/cartucho (145) y mecanismo de giro (164/161)",
+    "nibOrRefill": "Plumín de oro macizo 14k o 18k (no magnético) en estilográficas",
+    "idealPaper": "Comprobación física no destructiva con linterna LED, lupa 10x e imán de neodimio",
+    "compatibilityAlert": "Nunca acerques un imán potente directamente a piezas de acero del clip ni fuerces la rosca del émbolo en piezas antiguas: realiza las pruebas sin aplicar fuerza mecánica."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si una Montblanc Meisterstück es original debes combinar cuatro comprobaciones objetivas: iluminar el capuchón o barril por dentro con una linterna para verificar el brillo rojizo-burdeos de la resina preciosa (PMMA), comprobar que el plumín de oro 14k o 18k no sea atraído por un imán, revisar que el número de serie grabado en el anillo del clip tenga tipografía fina y única, y contrastar el peso y las roscas frente a las medidas oficiales de cada modelo (145, 146, 149 o 164).",
+  "comparisonTable": {
+    "caption": "Puntos críticos de inspección entre una Montblanc Meisterstück auténtica y una falsificación",
+    "headers": [
+      "Elemento",
+      "Montblanc Original",
+      "Falsificación habitual",
+      "Método de verificación"
+    ],
+    "rows": [
+      [
+        "Resina bajo luz LED",
+        "Translucidez tono rojo oscuro / burdeos",
+        "Opaca negra o brillo azulado/grisáceo",
+        "Linterna LED pegada al interior del capuchón"
+      ],
+      [
+        "Plumín (estilográficas)",
+        "Oro 14k o 18k (no magnético), grabado nítido",
+        "Acero chapado (se pega al imán), grabado borroso",
+        "Aproximar imán pequeño sin tocar la punta"
+      ],
+      [
+        "Anillo del clip y serie",
+        "Grabado láser fino y profundo desde 1991",
+        "Números repetidos en lote o fuente gruesa",
+        "Lupa 10x y búsqueda del número en Google"
+      ],
+      [
+        "Interior del clip (modelos 1997–2010)",
+        "Inscripción 'PIX' y 'Made in Germany' / 'Germany'",
+        "Ausente o mal espaciado en réplicas baratas",
+        "Inspección bajo el clip con buena luz"
+      ],
+      [
+        "Estrella blanca superior",
+        "Bordes redondeados y nivelados con la resina",
+        "Puntas afiladas, desnivel o pegamento visible",
+        "Tacto con la yema del dedo y lupa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Montblanc Meisterstück Classique 145 (Pluma Estilográfica)",
+      "badge": "Referencia auténtica (cartucho/convertidor)",
+      "bestFor": "Comparar proporciones, peso (~21 g) y plumín de oro 14k bicolor original",
+      "category": "Estilográfica de gama alta",
+      "fillingSystem": "Cartucho o convertidor roscado Montblanc",
+      "nibOrTip": "Plumín de oro 14k (585) artesanal",
+      "priceRange": "550–680 €",
+      "keySpecs": [
+        "Resina PMMA negra con detalles dorados o platino",
+        "Capuchón roscado de 140 mm cerrada",
+        "Plumín de oro 14k no magnético",
+        "Número de serie en el anillo del clip"
+      ],
+      "pros": [
+        "Peso equilibrado para uso diario",
+        "Mantenimiento sencillo con convertidor roscado"
+      ],
+      "cons": [
+        "Menor capacidad que la 146 de émbolo",
+        "Modelo muy copiado en segunda mano"
+      ],
+      "analysis": "La Meisterstück 145 es el modelo más falsificado por su sistema de cartucho y convertidor. Conocer su peso exacto sin cartucho (unos 21 gramos) ayuda a descartar copias.",
+      "queryES": "montblanc meisterstuck 145 pluma estilografica",
+      "queryUS": "montblanc meisterstuck 145 fountain pen"
+    },
+    {
+      "name": "Montblanc Meisterstück Classique 164 (Bolígrafo)",
+      "badge": "Referencia auténtica (giro)",
+      "bestFor": "Comprobar la suavidad del mecanismo de giro y el peso oficial de 23 gramos",
+      "category": "Bolígrafo ejecutivo de resina",
+      "fillingSystem": "Recambio de bolígrafo Montblanc roscado",
+      "nibOrTip": "Mecanismo de giro continuo sin holguras",
+      "priceRange": "420–490 €",
+      "keySpecs": [
+        "Mecanismo giratorio silencioso",
+        "Recambio original con rosca trasera",
+        "Peso aproximado de 22–23 gramos",
+        "Anillo central grabado"
+      ],
+      "pros": [
+        "Accionamiento giratorio sin juego",
+        "Resina con brillo cálido característico"
+      ],
+      "cons": [
+        "No admite recambios Parker G2",
+        "Réplicas imitan peso con tubos de latón"
+      ],
+      "analysis": "En el bolígrafo 164 no hay plumín para la prueba del imán, por lo que conviene revisar la translucidez burdeos de la resina y la suavidad del giro.",
+      "queryES": "montblanc meisterstuck 164 boligrafo",
+      "queryUS": "montblanc meisterstuck 164 ballpoint pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-luz-resina-preciosa",
+      "heading": "La prueba de la luz: por qué la resina preciosa brilla en tono burdeos",
+      "level": 2,
+      "paragraphs": [
+        "Montblanc fabrica el cuerpo de la Meisterstück en PMMA de alta densidad, denominado resina preciosa. Aunque parece negro azabache, su formulación deja pasar el espectro rojo bajo luz directa.",
+        "Desenrosca el capuchón en una habitación oscura y pega una linterna LED al interior. En una pieza original verás un resplandor rojo burdeos uniforme. Las falsificaciones suelen usar plástico ABS opaco o muestran un tono grisáceo."
+      ],
+      "callout": {
+        "label": "Matiz importante sobre réplicas recientes",
+        "text": "Algunas falsificaciones de gama alta han empezado a imitar la translucidez rojiza usando plásticos teñidos. Por eso esta prueba debe confirmarse siempre junto con el imán en el plumín y la inspección del grabado."
+      }
+    },
+    {
+      "id": "numero-serie-y-grabados-clip",
+      "heading": "Número de serie, inscripción PIX y grabados en el anillo del clip",
+      "level": 2,
+      "paragraphs": [
+        "A partir de 1991, Montblanc comenzó a grabar un número de serie individual en el anillo superior que sujeta el clip (dos letras seguidas de siete dígitos en épocas modernas, o variantes alfanuméricas anteriores). Con una lupa de 10 aumentos, los caracteres de una pluma original presentan bordes limpios, profundos y una tipografía muy fina.",
+        "Un truco rápido y gratuito consiste en escribir exactamente ese número de serie en un buscador de internet. Las falsificaciones suelen reutilizar un mismo código en miles de unidades (por ejemplo, series muy repetidas en foros de coleccionistas); si aparecen docenas de anuncios distintos con el mismo número, estás ante una copia."
+      ],
+      "bullets": [
+        "Debajo del clip, las piezas de 1997 a 2010 suelen llevar 'PIX' junto a 'Germany' o 'Made in Germany'.",
+        "Las anteriores a 1991 no tienen serie, sino 'Germany' o 'W.-Germany'.",
+        "La banda central 'MONTBLANC – MEISTERSTÜCK' debe mostrar espaciado uniforme."
+      ]
+    },
+    {
+      "id": "plumin-oro-prueba-iman",
+      "heading": "El plumín de oro y la prueba del imán en estilográficas",
+      "level": 2,
+      "paragraphs": [
+        "Las estilográficas Montblanc Meisterstück modernas montan plumines de oro macizo de 14k (585) o 18k (750), aleaciones no ferromagnéticas.",
+        "Si acercas un imán de neodimio sin tocar la punta, el oro auténtico no se moverá; si notas atracción, es acero chapado falso. Revisa también que los grabados '4810' y los quilates sean nítidos."
+      ]
+    },
+    {
+      "id": "mecanismo-embolo-y-peso-por-modelo",
+      "heading": "Mecanismo de émbolo, roscas y peso real por modelo",
+      "level": 2,
+      "paragraphs": [
+        "Las falsificaciones más burdas de la Meisterstück 146 (LeGrand) y 149 delatan su origen al desenroscar el barril: en lugar de contar con un mecanismo de émbolo integrado con ventana de tinta estriada o transparente, esconden dentro un convertidor de plástico barato o un cartucho suelto.",
+        "En el caso de la 145 (Classique) y del bolígrafo 164, la comprobación pasa por la báscula de precisión y la calidad de las roscas. Una 145 vacía pesa en torno a 21 gramos y un bolígrafo 164 ronda los 22 o 23 gramos. Muchas copias añaden lastre metálico en el barril y superan los 30 o 35 gramos, o bien resultan excesivamente ligeras por usar plástico hueco."
+      ]
+    },
+    {
+      "id": "documentacion-y-canales-seguros",
+      "heading": "Documentación, cajas y dónde extremar la precaución al comprar",
+      "level": 2,
+      "paragraphs": [
+        "La caja y el certificado de garantía ya no bastan por sí solos, pues los falsificadores también los replican. En el libreto auténtico, el número de serie debe coincidir exactamente con el grabado en el anillo del clip y mostrar sello de distribuidor oficial.",
+        "Desconfía de precios nuevos un 50 % por debajo de tarifa sin factura verificable y exige fotografías macro del plumín, del anillo del clip y de la prueba de luz antes de pagar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las Montblanc originales tienen la palabra PIX debajo del clip?",
+      "answer": "No. La marca 'PIX' se grabó bajo el clip aproximadamente entre 1997 y 2010. Las piezas anteriores (como las marcadas 'W.-Germany') y las fabricadas en años recientes pueden no llevar esa inscripción sin que ello signifique que sean falsas."
+    },
+    {
+      "question": "¿Si la resina brilla en rojo al poner una linterna ya es 100 % original?",
+      "answer": "No por sí solo. Aunque sigue siendo un filtro excelente frente a plásticos ABS opacos, algunas réplicas caras imitan el tono burdeos. Conviene validar también el número de serie, el acabado de la estrella blanca y la prueba no magnética del plumín de oro."
+    },
+    {
+      "question": "¿Puedo verificar el número de serie en la web oficial de Montblanc?",
+      "answer": "Montblanc no dispone de un buscador público online de números de serie. La verificación oficial se realiza únicamente enviando la pieza a un servicio técnico autorizado Montblanc mediante un procedimiento de autenticación de pago."
+    },
+    {
+      "question": "¿La Montblanc 146 auténtica usa cartuchos?",
+      "answer": "No. La Meisterstück 146 (LeGrand) y la 149 funcionan exclusivamente mediante émbolo integrado en el cuerpo y ventana de tinta. Si una supuesta 146 se abre por la mitad y lleva cartucho o convertidor, es una falsificación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

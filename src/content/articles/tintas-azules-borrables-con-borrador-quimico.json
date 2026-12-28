@@ -1,0 +1,198 @@
+{
+  "id": 276,
+  "slug": "tintas-azules-borrables-con-borrador-quimico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "Tinta Azul Real Borrable Escolar: Cómo Funciona Químicamente el Borratintas",
+  "metaDescription": "Guía práctica sobre tinta azul borrable pluma estilografica: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "tinta azul borrable pluma estilografica",
+  "secondaryKeywords": [
+    "tinta azul borrable",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre tinta azul borrable pluma estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Química de tintas estilográficas y borratintas (Tintenkiller)",
+    "fillingSystem": "Cartuchos estándar internacional, propietarios escolares y tinteros",
+    "nibOrRefill": "Colorantes triarilmetanos azules sensibles a reductores alcalinos",
+    "idealPaper": "Papel encolado de 80–90 g/m² para que el reactivo no traspase ni abra la fibra",
+    "compatibilityAlert": "El borrador químico NO borra tinta negra, roja, pigmentada ni tintas azules con mezcla de turquesa o negro-azulado; si lo aplicas sobre ellas, dejarás una mancha amarillenta irreversible."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tinta azul real borrable para pluma estilográfica no se elimina por fricción, sino mediante una reacción química de decoloración. El borratintas aplica una solución alcalina con sulfito de sodio que rompe la estructura cromófora del tinte azul triarilmetano y lo vuelve transparente (forma leuco), permitiendo corregir errores limpios en apuntes escolares sin raspar el papel.",
+  "comparisonTable": {
+    "caption": "Comportamiento de distintas tintas frente al borrador químico escolar",
+    "headers": [
+      "Tinta / Gama",
+      "Tipo de colorante",
+      "Respuesta al borratintas",
+      "Observaciones prácticas"
+    ],
+    "rows": [
+      [
+        "Pelikan 4001 Azul Real (Königsblau)",
+        "Tinte azul real clásico",
+        "Borrado completo y limpio",
+        "Referencia escolar europea; secado rápido"
+      ],
+      [
+        "Lamy T52 / T10 Azul",
+        "Tinte azul lavable",
+        "Borrado completo",
+        "Excelente flujo en plumines escolares y de oficina"
+      ],
+      [
+        "Waterman Azul Serenity",
+        "Tinte azul neutro seguro",
+        "Borrado casi total (halo mínimo)",
+        "Algo más saturada; puede requerir dos pasadas suaves"
+      ],
+      [
+        "Tinta Negra / Azul-Negro / Turquesa",
+        "Mezcla de colorantes o ferrogálica",
+        "No se borra (mancha amarilla)",
+        "Los componentes secundarios resisten al sulfito"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pelikan 4001 Azul Real (Königsblau) 30 ml",
+      "badge": "Estándar escolar europeo",
+      "bestFor": "Estudiantes y usuarios que necesitan una tinta segura, económica y 100 % borrable",
+      "category": "Tintero para pluma estilográfica",
+      "fillingSystem": "Compatible con cualquier convertidor, émbolo o recarga con jeringa",
+      "nibOrTip": "Flujo contenido, ideal para papeles escolares estándar",
+      "priceRange": "5–8 €",
+      "keySpecs": [
+        "Fórmula lavable en tejidos y sensible al borratintas químico",
+        "Comportamiento seco y controlado que evita traspasar el folio",
+        "Disponible también en cartuchos cortos y largos Pelikan GTP/5"
+      ],
+      "pros": [
+        "Se borra por completo sin dejar sombras grises",
+        "Muy segura incluso para estilográficas antiguas o de émbolo",
+        "Precio imbatible por mililitro"
+      ],
+      "cons": [
+        "Cero resistencia al agua: una gota corre el texto",
+        "El tono puede perder intensidad tras años de exposición a la luz"
+      ],
+      "analysis": "La Pelikan 4001 Azul Real es la fórmula de referencia en Europa. Su flujo contenido evita que el trazo se expanda en cuadernos escolares de 70 u 80 gramos y facilita que el borratintas actúe en superficie sin empapar la hoja.",
+      "queryES": "Pelikan 4001 azul real tintero",
+      "queryUS": "Pelikan 4001 royal blue ink"
+    },
+    {
+      "name": "Pelikan Super-Pirat Borratintas (Punta F/M)",
+      "badge": "Borrador químico de referencia",
+      "bestFor": "Corregir trazos de tinta azul real y reescribir encima con tinta resistente",
+      "category": "Rotulador borratintas de doble punta",
+      "fillingSystem": "Punta blanca reactiva + punta azul de reescritura",
+      "nibOrTip": "Punta biselada o fina según versión",
+      "priceRange": "4–8 € (blíster múltiple)",
+      "keySpecs": [
+        "Punta blanca con solución reductora para decolorar el azul real",
+        "Punta azul formulada con tinte resistente al reactivo para reescribir",
+        "No levanta ni raspa las fibras del papel como una goma abrasiva"
+      ],
+      "pros": [
+        "Corrección limpia e inmediata en exámenes y cuadernos",
+        "Permite corregir líneas completas o letras individuales según el grosor",
+        "No deja virutas sobre el escritorio"
+      ],
+      "cons": [
+        "La punta blanca se contamina si se presiona sobre tinta aún húmeda",
+        "No puedes volver a usar tinta azul borrable encima de la zona tratada"
+      ],
+      "analysis": "El clásico Super-Pirat resume perfectamente la ingeniería de este sistema: su extremo blanco neutraliza el azul real de la estilográfica y el extremo azul deposita una tinta distinta, insensible al reactivo remanente en el papel.",
+      "queryES": "Pelikan Super Pirat borratintas",
+      "queryUS": "Pelikan Super Pirat ink eradicator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-del-borratintas",
+      "heading": "Cómo funciona la reacción química del borratintas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un bolígrafo termocrómico tipo Pilot FriXion, la tinta azul real de estilográfica se borra mediante química pura. Estas tintas emplean colorantes sintéticos del grupo triarilmetano disueltos en agua.",
+        "La punta blanca del borratintas contiene sulfito o bisulfito de sodio en medio alcalino. Al aplicarlo, el reactivo rompe los dobles enlaces conjugados del cromóforo y transforma el tinte en su forma leuco: la molécula sigue en el papel, pero se vuelve transparente."
+      ]
+    },
+    {
+      "id": "que-tintas-se-borran",
+      "heading": "Qué tintas se borran de verdad y cuáles dejan manchas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tintas azules para pluma estilográfica reaccionan igual. Para que el borrado sea limpio, la fórmula debe basarse casi exclusivamente en ese colorante azul real lavable. Si una tinta azul incluye matices violetas, turquesas o negros para ganar profundidad, esos pigmentos adicionales no se decoloran con el sulfito.",
+        "Al aplicar el borratintas sobre tintas como el azul-negro, el negro estándar o los azules saturados modernos (como Pilot Iroshizuku Kon-Peki o Diamine Oxford Blue), el componente azul base desaparece pero los tintes secundarios permanecen, dejando una mancha amarillenta, verdosa o grisácea imposible de quitar."
+      ],
+      "bullets": [
+        "Funcionan bien: Pelikan 4001 Royal Blue, Lamy Blue (T10/T52), Herbin Bleu Myosotis y Parker Quink Washable Blue.",
+        "No funcionan: tintas negras, rojas, verdes, pigmentadas resistentes al agua y tintas ferrogálicas.",
+        "Truco rápido: si el envase indica 'Washable Blue', 'Royal Blue' o 'Königsblau', casi siempre es compatible con borrador químico."
+      ]
+    },
+    {
+      "id": "como-usar-borratintas-sin-errores",
+      "heading": "Cómo usar el borrador químico sin dañar el papel ni la punta",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es pasar la punta blanca con la tinta aún húmeda: el fieltro se tiñe de azul, pierde eficacia y emborrona la palabra. Espera diez segundos a que seque antes de corregir.",
+        "Tras borrar, el reactivo queda en el papel y decolorará cualquier tinta azul real que apliques encima con la pluma. Por eso el borratintas incluye una segunda punta azul resistente al sulfito para reescribir."
+      ],
+      "callout": {
+        "label": "Cuidado con el plumín",
+        "text": "Nunca toques la punta blanca del borratintas directamente con el plumín de la pluma ni escribas encima mientras la zona siga húmeda: podrías contaminar el alimentador con restos alcalinos y provocar cortes de flujo."
+      }
+    },
+    {
+      "id": "conservacion-y-cuando-evitarla",
+      "heading": "Conservación de documentos y cuándo evitar la tinta borrable",
+      "level": 2,
+      "paragraphs": [
+        "La misma fragilidad química que hace tan cómoda a la tinta azul real en clase la convierte en una pésima opción para documentos importantes. Al ser muy soluble en agua y sensible a cambios de pH y radiación ultravioleta, los apuntes escritos con ella se borran con cualquier salpicadura accidental y tienden a palidecer si quedan expuestos al sol.",
+        "Por seguridad y normativa, evita cualquier tinta azul borrable al firmar contratos, rellenar cheques, redactar actas o llevar diarios personales que quieras conservar durante décadas. Para esos usos conviene pasar a una tinta azul permanente, una tinta pigmentada nano-particulada o una fórmula azul-negro de archivo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no puedo escribir con la pluma encima de donde pasé el borratintas?",
+      "answer": "Porque el agente reductor del borrador permanece activo en las fibras del papel y decolorará la tinta azul borrable nueva en cuanto toque la superficie. Debes usar la punta azul de reescritura del propio borratintas o un bolígrafo."
+    },
+    {
+      "question": "¿La tinta azul borrable daña la pluma estilográfica?",
+      "answer": "Al contrario: las tintas azules reales borrables suelen ser las más suaves, neutras y fáciles de limpiar del mercado. Se disuelven en agua tibia con enorme facilidad y rara vez obstruyen un alimentador."
+    },
+    {
+      "question": "¿Puede reaparecer el texto borrado con el tiempo?",
+      "answer": "En condiciones extremas de acidez ambiental o exposición prolongada al aire y la luz, la forma leuco puede oxidarse ligeramente y dejar un rastro tenue o amarillento, aunque en cuadernos cerrados lo habitual es que permanezca invisible."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una tinta borrable de pluma y la de un Pilot FriXion?",
+      "answer": "La de pluma estilográfica desaparece por reacción química irreversible con sulfito de sodio; la de Pilot FriXion usa microcápsulas termocrómicas que se vuelven transparentes a unos 60 °C por fricción y pueden reaparecer con el frío extremo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

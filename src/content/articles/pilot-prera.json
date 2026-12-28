@@ -1,0 +1,241 @@
+{
+  "id": 131,
+  "slug": "pilot-prera",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estilograficas-iniciacion",
+  "title": "Pilot Prera: Análisis del Capuchón con Cierre de Precisión",
+  "metaDescription": "Análisis técnico de la Pilot Prera: cierre de capuchón con junta de precisión, plumines F, M y CM, compatibilidad con CON-40 y comparativa con Pilot Metropolitan y Kaweco Sport.",
+  "primaryKeyword": "pilot prera analisis opiniones",
+  "secondaryKeywords": [
+    "pilot prera",
+    "pilot metropolitan",
+    "kaweco classic sport",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Pilot Prera en Amazon",
+  "amazonBrandsModels": [
+    "Pilot Prera",
+    "Pilot Metropolitan",
+    "Kaweco Classic Sport"
+  ],
+  "penSpecBadge": {
+    "category": "Estilográfica compacta de resina japonesa",
+    "fillingSystem": "Cartucho propietario Pilot IC-50/IC-100 o convertidor Pilot CON-40",
+    "nibOrRefill": "Plumín de acero inoxidable Pilot (F, M y CM caligráfico)",
+    "idealPaper": "Papel satinado de 80 a 100 g/m² (el trazo F japonés funciona bien incluso en 70 g/m²)",
+    "compatibilityAlert": "Solo admite cartuchos y convertidores propietarios de Pilot. NO es compatible con cartuchos estándar internacionales ni con el convertidor largo CON-70."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1615,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Pilot Prera destaca entre las estilográficas de gama de entrada y media por su cierre de capuchón a presión con junta amortiguada, que produce un clic suave de alta precisión y mantiene el plumín húmedo durante semanas. Con sus 15 gramos y cuerpo compacto de resina, es ideal si buscas un instrumento ágil para llevar a diario con la fiabilidad de los plumines Pilot F, M o CM, aunque si prefieres cuerpo metálico más largo por menos dinero te convendrá más la Pilot Metropolitan.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Pilot Prera frente a Pilot Metropolitan y Kaweco Classic Sport",
+    "headers": [
+      "Modelo",
+      "Material del cuerpo",
+      "Longitud cerrada / posteada",
+      "Peso aprox.",
+      "Sistema de carga",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Pilot Prera",
+        "Resina acrílica (opaca o Iro-Ai)",
+        "120 mm / 134 mm",
+        "15 g",
+        "Cartucho Pilot / CON-40",
+        "35–55 €"
+      ],
+      [
+        "Pilot Metropolitan (MR)",
+        "Latón lacado con sección resina",
+        "138 mm / 153 mm",
+        "27 g",
+        "Cartucho Pilot / CON-40 (EU: Estándar)",
+        "20–28 €"
+      ],
+      [
+        "Kaweco Classic Sport",
+        "Plástico ABS octogonal",
+        "105 mm / 133 mm",
+        "11 g",
+        "Cartucho int. corto / Mini convertidor",
+        "22–28 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot Prera",
+      "badge": "Mejor cierre y control",
+      "bestFor": "Escritura diaria rápida, toma de notas y amantes de los plumines finos japoneses",
+      "category": "Estilográfica compacta de resina",
+      "fillingSystem": "Cartuchos Pilot IC-50 o convertidor CON-40 (incluido en versiones Iro-Ai)",
+      "nibOrTip": "Acero inoxidable Pilot (F, M o CM itálico 1,0 mm)",
+      "priceRange": "35–55 €",
+      "keySpecs": [
+        "Capuchón a presión con anillo elástico interno que amortigua el cierre",
+        "Cuerpo compacto de 120 mm cerrada que alcanza 134 mm con el capuchón posteado",
+        "Peso ligero de 15 gramos sin fatiga en sesiones prolongadas",
+        "Disponible en acabados opacos clásicos y versiones transparentes Iro-Ai"
+      ],
+      "pros": [
+        "Sensación mecánica del capuchón incomparable en su rango de precio",
+        "Sellado excelente que evita arranques en falso tras días sin escribir",
+        "Plumines intercambiables con Pilot Kaküno y Pilot Metropolitan"
+      ],
+      "cons": [
+        "El convertidor CON-40 tiene poca capacidad de tinta (~0,4 ml)",
+        "Para manos grandes requiere usarla casi siempre con el capuchón posteado"
+      ],
+      "analysis": "La Pilot Prera comparte exactamente el mismo plumín de acero y alimentador que la Kaküno y la Metropolitan, pero eleva el refinamiento de la carcasa. Su rasgo distintivo es el ajuste del capuchón: una junta interna frena suavemente el recorrido y encaja con un clic sordo y sólido. En su versión transparente Iro-Ai permite ver el nivel de tinta y suele incluir el convertidor CON-40.",
+      "queryES": "Pilot Prera pluma estilografica",
+      "queryUS": "Pilot Prera fountain pen"
+    },
+    {
+      "name": "Pilot Metropolitan",
+      "badge": "Mejor valor metálico",
+      "bestFor": "Quienes buscan una pluma más pesada, larga y económica con el mismo plumín",
+      "category": "Estilográfica de latón lacado",
+      "fillingSystem": "Cartucho Pilot / CON-40 (versión americana) o estándar internacional (versión europea)",
+      "nibOrTip": "Acero inoxidable Pilot F o M",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Barril y capuchón metálicos de latón con acabado satinado",
+        "Peso total de 27 gramos con sensación más robusta en mano",
+        "Longitud estándar de 138 mm cerrada apta para escribir sin postear",
+        "Capuchón a presión firme con clip clásico redondeado"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que una Prera manteniendo la misma suavidad de escritura",
+        "Tamaño completo más cómodo si tienes manos grandes",
+        "Muy resistente a golpes diarios en mochila o estuche"
+      ],
+      "cons": [
+        "El escalón entre el cuerpo de latón y la sección de agarre es bastante pronunciado",
+        "Su acabado metálico pesa casi el doble que la Prera"
+      ],
+      "analysis": "En escritura pura, la Pilot Metropolitan rinde igual que la Prera porque montan el mismo plumín y alimentador. La decisión es ergonómica: la Metropolitan ofrece un cuerpo largo de latón de 27 gramos a un precio muy agresivo, aunque su escalón en la empuñadura incomoda a algunos usuarios y la versión europea MR usa cartuchos estándar internacionales.",
+      "queryES": "Pilot Metropolitan MR pluma estilografica",
+      "queryUS": "Pilot Metropolitan fountain pen"
+    },
+    {
+      "name": "Kaweco Classic Sport",
+      "badge": "Máxima portabilidad",
+      "bestFor": "Llevarla suelta en el bolsillo del pantalón sin preocuparse por roturas",
+      "category": "Estilográfica de bolsillo octogonal",
+      "fillingSystem": "Cartucho estándar internacional corto o convertidor mini Kaweco",
+      "nibOrTip": "Plumín alemán Bock de acero (EF, F, M, B, BB)",
+      "priceRange": "22–28 €",
+      "keySpecs": [
+        "Cuerpo compacto de solo 105 mm cerrada con capuchón roscado de 8 caras",
+        "Construcción ligera en plástico ABS resistente a caídas",
+        "No incluye clip metálico de serie (se vende por separado)",
+        "Trazos europeos ligeramente más anchos que los japoneses de Pilot"
+      ],
+      "pros": [
+        "Cabe literalmente en cualquier bolsillo pequeño gracias a sus 10,5 cm cerrada",
+        "El capuchón a rosca no se abre accidentalmente en el bolso",
+        "Acepta cartuchos universales cortos fáciles de encontrar en cualquier papelería"
+      ],
+      "cons": [
+        "El control de calidad de sus plumines es menos uniforme que el de Pilot",
+        "El clip de quita y pon puede dejar pequeñas marcas en la resina"
+      ],
+      "analysis": "La Kaweco Classic Sport es la rival natural como pluma compacta de diario. Posteada alcanza casi la misma longitud que la Prera (133 mm), pero exige desenroscar el capuchón y monta plumines alemanes más anchos y húmedos frente a la apertura instantánea y precisión japonesa de Pilot.",
+      "queryES": "Kaweco Classic Sport pluma estilografica",
+      "queryUS": "Kaweco Classic Sport fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capuchon-cierre-precision",
+      "heading": "El cierre de precisión del capuchón y sellado del plumín",
+      "level": 2,
+      "paragraphs": [
+        "Quien prueba una Pilot Prera por primera vez suele quedar sorprendido antes incluso de tocar el papel. Al cerrar el capuchón, en lugar del chasquido seco y plástico habitual en plumas económicas, una junta elástica interna situada en el interior del capuchón frena los últimos milímetros de recorrido y produce un acoplamiento amortiguado, silencioso y hermético.",
+        "Ese mecanismo no es un mero detalle estético: cumple una función técnica vital. Al sellar de forma eficiente la cámara alrededor del alimentador, reduce al mínimo la evaporación del agua de la tinta. En la práctica, puedes dejar la Prera sobre el escritorio durante dos o tres semanas y volver a escribir al instante sin saltos ni tinta oscurecida en el primer trazo."
+      ],
+      "callout": {
+        "label": "Detalle constructivo",
+        "text": "Si notas que con los años el cierre pierde suavidad, evita lubricar el interior del capuchón con aceites; basta limpiar con un bastoncillo seco los restos de tinta acumulados en el borde de la junta."
+      }
+    },
+    {
+      "id": "ergonomia-compacta-iro-ai",
+      "heading": "Ergonomía compacta y diferencias entre Prera opaca e Iro-Ai",
+      "level": 2,
+      "paragraphs": [
+        "Con 120 mm de longitud cerrada, la Prera se sitúa a medio camino entre una pluma de bolsillo pura y un modelo estándar. Sin capuchón mide apenas 108 mm, por lo que casi todos los usuarios adultos preferirán encajar el capuchón en la parte trasera (postearla) para alcanzar los 134 mm. Al pesar el capuchón solo 6 gramos y el cuerpo 9 gramos, el centro de gravedad se mantiene muy equilibrado y no cabecea hacia atrás.",
+        "Existen dos grandes familias estéticas en el mercado: la gama opaca tradicional (en colores sólidos como marfil, gris pizarra o azul real con detalles cromados) y la serie Iro-Ai demonstrator, fabricada en resina transparente con remates translúcidos de color. Técnicamente comparten dimensiones y plumines, pero la versión Iro-Ai suele incluir el convertidor CON-40 en la caja y permite controlar visualmente la tinta restante."
+      ]
+    },
+    {
+      "id": "comportamiento-plumines-pilot",
+      "heading": "Rendimiento de los plumines F, M y CM (Caligráfico Medio)",
+      "level": 2,
+      "paragraphs": [
+        "Pilot fabrica sus propios plumines de acero inoxidable con un control de calidad ejemplar. En la Prera se ofrecen habitualmente tres puntos: Fino (F), Medio (M) y CM (Calligraphy Medium, un itálico suave de aproximadamente 1,0 mm).",
+        "Al seguir la escala japonesa, el punto F equivale aproximadamente a un EF europeo (unos 0,3 mm), perfecto para agendas, cuadros pequeños o papel de oficina absorbente. El punto M ronda los 0,45–0,5 mm y ofrece una suavidad notable con muy poca retroalimentación. Por su parte, el plumín CM es una joya poco común en este rango de precio: sus aristas ligeramente redondeadas aportan variación de trazo vertical y horizontal sin engancharse en el papel."
+      ],
+      "bullets": [
+        "Intercambiabilidad: los plumines y alimentadores van encajados a presión (friction-fit) y son intercambiables con los de Pilot Kaküno y Metropolitan.",
+        "Flujo de tinta: calibrado con precisión para tintas fluidas como Pilot Iroshizuku o Namiki.",
+        "Sin escalón molesto: la rosca entre cuerpo y sección queda muy al ras y no clava los dedos."
+      ]
+    },
+    {
+      "id": "sistema-carga-cartuchos-con40",
+      "heading": "Sistema de carga: cartuchos Pilot IC-50 y convertidor CON-40",
+      "level": 2,
+      "paragraphs": [
+        "El único punto débil real de la Pilot Prera es su capacidad de tinta si decides usar tintero. Debido a la longitud compacta del barril, no cabe el convertidor de botón CON-70 de mayor tamaño, por lo que queda limitada al convertidor de rosca Pilot CON-40 (unos 0,4 ml de capacidad útil) o a los cartuchos propietarios Pilot IC-50 / IC-100.",
+        "El CON-40 incorpora cuatro pequeñas bolas metálicas en su interior para romper la tensión superficial de la tinta y facilitar el flujo, aunque llenarlo al 100 % con el émbolo cuesta un par de ciclos. Muchos usuarios optan por rellenar un cartucho vacío Pilot con jeringa de punta roma, duplicando así la autonomía hasta casi 0,9 ml con total limpieza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir la Pilot Prera frente a sus rivales",
+    "paragraphs": [
+      "Elige la Pilot Prera si valoras la calidad de construcción, un cierre de capuchón ágil para notas frecuentes, ligereza extrema y un plumín japonés impecable desde la primera palabra. Es especialmente recomendable si escribes en libretas de formato A5 o agendas con cuadrícula estrecha y buscas un punto F o el expresivo CM caligráfico.",
+      "Por el contrario, si prefieres una pluma pesada de metal con tamaño estándar sin necesidad de postear el capuchón y con menor precio de entrada, la Pilot Metropolitan cumple con el mismo plumín por menos dinero. Y si tu prioridad es meter la pluma en el bolsillo del pantalón con tapón roscado y cartuchos universales fáciles de comprar en cualquier papelería europea, la Kaweco Classic Sport será más práctica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Pilot Prera sirve para escribir sin poner el capuchón atrás?",
+      "answer": "Sin capuchón mide unos 108 mm, por lo que solo resulta cómoda sin postear para manos pequeñas o anotaciones muy breves. Para sesiones largas está diseñada para usarse posteada, alcanzando 134 mm con un equilibrio muy ligero."
+    },
+    {
+      "question": "¿Incluye convertidor para tintero en la caja?",
+      "answer": "Las versiones transparentes Pilot Prera Iro-Ai suelen incluir el convertidor CON-40 de fábrica junto con un cartucho negro, mientras que algunas ediciones opacas estándar incluyen únicamente un cartucho. Conviene revisar la descripción del vendedor antes de comprar."
+    },
+    {
+      "question": "¿Le sirven los cartuchos estándar internacionales a la Pilot Prera?",
+      "answer": "No. Todas las versiones de la Pilot Prera utilizan el sistema propietario de boca ancha de Pilot (cartuchos IC-50/IC-100 y convertidor CON-40). Los cartuchos universales no encajan."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el plumín M y el CM de la Pilot Prera?",
+      "answer": "El plumín M es un punto medio redondo estándar japonés (unos 0,45 mm) pensado para escritura rápida cotidiana. El CM (Calligraphy Medium) es un plumín stub/itálico plano de ~1,0 mm que produce trazos verticales anchos y horizontales finos para dar carácter a la letra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": 204,
+  "slug": "como-alinear-gavilanes-plumin-lupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Plumín que Rasca el Papel: Cómo Comprobar y Alinear los Gavilanes con Lupa 10x",
+  "metaDescription": "Cómo comprobar y alinear los gavilanes de un plumín que rasca con lupa 10x: diagnóstico paso a paso, técnica segura sin alicates y errores a evitar.",
+  "primaryKeyword": "como alinear gavilanes plumin rasca papel",
+  "secondaryKeywords": [
+    "como alinear gavilanes",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como alinear gavilanes plumin rasca papel",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento y ajuste mecánico de plumines",
+    "fillingSystem": "Aplica a plumines de acero inoxidable y oro (14K / 18K / 21K)",
+    "nibOrRefill": "Requiere lupa triplete 10x y galgas de latón de 0,05 mm",
+    "idealPaper": "Probar el resultado sobre papel liso de 90 g/m² con tinta fluida",
+    "compatibilityAlert": "Nunca utilices alicates ni pinzas metálicas sin protección sobre el iridio o los gavilanes: puedes mellar el metal o partir la soldadura de la punta al instante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un plumín rasca el papel al trazar hacia un lado, casi siempre se debe a un desnivel vertical entre sus dos gavilanes. Para comprobarlo, mira la punta de frente con una lupa 10x bajo buena luz; si un gavilán está más bajo que el otro, empuja suavemente con la uña del pulgar hacia arriba desde debajo de la espalda del gavilán caído durante 3 segundos, nunca apretando el iridio, y vuelve a comprobar hasta ver ambas mitades perfectamente niveladas.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de síntomas en el trazo frente a causa mecánica del plumín",
+    "headers": [
+      "Síntoma al escribir",
+      "Qué muestra la lupa 10x",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Rasca hacia la derecha, suave a la izquierda",
+        "Gavilán derecho más bajo (o izquierdo levantado)",
+        "Empujar suavemente hacia arriba el gavilán derecho desde el hombro"
+      ],
+      [
+        "Rasca hacia la izquierda, suave a la derecha",
+        "Gavilán izquierdo más bajo",
+        "Empujar suavemente hacia arriba el gavilán izquierdo desde el hombro"
+      ],
+      [
+        "Trazo muy seco, corta al escribir rápido",
+        "Gavilanes pegados en la punta sin luz entre ellos",
+        "Pasar galga de latón de 0,05 mm o presionar suavemente los hombros hacia fuera"
+      ],
+      [
+        "Rasca en todas direcciones con ruido metálico",
+        "Fibras atrapadas o iridio asimétrico/mellado",
+        "Limpiar la hendidura con galga de latón; si persiste, micromalla 12000"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lupa de Joyero Triplete 10x con Iluminación LED",
+      "badge": "Herramienta esencial",
+      "bestFor": "Inspeccionar el iridio, la hendidura central y el nivel exacto de los gavilanes sin fatiga visual",
+      "category": "Óptica de precisión para ajuste de plumines",
+      "fillingSystem": "No aplica (óptica acromática con luz fría integrada)",
+      "nibOrTip": "Lente de vidrio de 20,5 mm con 10 aumentos reales",
+      "priceRange": "12–22 €",
+      "keySpecs": [
+        "Lente triplete que elimina la distorsión curva en los bordes",
+        "Luz LED blanca integrada para iluminar el iridio desde 2 cm",
+        "Cuerpo plegable metálico de bolsillo"
+      ],
+      "pros": [
+        "Permite detectar desniveles de apenas una décima de milímetro",
+        "La luz integrada evita tener que buscar un flexo de escritorio",
+        "Sirve también para revisar fisuras en boquillas antiguas o restos de tinta seca"
+      ],
+      "cons": [
+        "Una lupa 20x o 30x barata tiene distancia focal demasiado corta y resulta incómoda; quédate en 10x",
+        "Requiere apoyar la lupa casi pegada al ojo para enfocar correctamente"
+      ],
+      "analysis": "Intentar alinear un plumín a simple vista es trabajar a ciegas. Una lupa triplete de 10 aumentos es el punto dulce exacto: ofrece suficiente ampliación para ver si una mitad de la bola de iridio sobresale por encima de la otra, pero conserva un campo de visión amplio y cómodo para no perder el enfoque en cuanto mueves el dedo.",
+      "queryES": "lupa joyero triplete 10x led",
+      "queryUS": "10x triplet jeweler loupe led"
+    },
+    {
+      "name": "Galgas de Latón de 0,05 mm para Limpieza de Plumines (Brass Shims)",
+      "badge": "Complemento seguro",
+      "bestFor": "Retirar fibras de papel atrapadas y abrir ligeramente hendiduras demasiado apretadas",
+      "category": "Consumible de mantenimiento de plumines",
+      "fillingSystem": "Compatible con cualquier grosor de plumín de acero u oro",
+      "nibOrTip": "Láminas de latón blando de 0,02 a 0,05 mm de espesor",
+      "priceRange": "6–10 €",
+      "keySpecs": [
+        "Latón más blando que el acero y el iridio para no rayar el metal",
+        "Grosor calibrado para deslizarse entre los gavilanes sin forzarlos",
+        "Reutilizables decenas de veces"
+      ],
+      "pros": [
+        "Resuelve al instante falsos rascados causados por pelusa de papel verjurado",
+        "Evita deformar el plumín usando cuchillas o papel grueso",
+        "Permite comprobar que el canal está despejado hasta el alimentador"
+      ],
+      "cons": [
+        "Si se doblan por accidente pierden rigidez y deben recortarse",
+        "No sustituyen a la alineación vertical si un gavilán está doblado"
+      ],
+      "analysis": "Antes de aplicar fuerza sobre un plumín que rasca, conviene descartar que tenga una microfibra de papel atascada en la hendidura central. Pasar una galga de latón de 0,05 mm desde el respiradero hacia la punta limpia el canal en dos segundos sin arañar el oro ni el acero.",
+      "queryES": "galgas laton limpiar plumin estilografica",
+      "queryUS": "brass shim fountain pen nib cleaning"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-del-papel-y-diagnostico",
+      "heading": "Cómo saber si el problema es de alineación antes de tocar nada",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar herramientas, realiza una prueba direccional sobre papel liso con la pluma entintada y sin ejercer presión. Traza cuatro líneas horizontales hacia la derecha, cuatro hacia la izquierda, cuatro hacia arriba y cuatro hacia abajo, seguidas de ochos continuos.",
+        "Si el plumín se desliza como la seda hacia un lado pero rasca, chirría o engancha fibras al moverlo en la dirección contraria, tienes un desnivel claro entre los gavilanes. El borde interior del gavilán más bajo está actuando como un pequeño cuchillo al desplazarse lateralmente. Si en cambio rasca por igual en todas direcciones, primero limpia la hendidura con una galga de latón."
+      ]
+    },
+    {
+      "id": "inspeccion-con-lupa-10x",
+      "heading": "Cómo colocar la pluma y mirar el iridio con lupa 10x",
+      "level": 2,
+      "paragraphs": [
+        "Apoya los codos sobre la mesa para estabilizar el pulso. Sostén la lupa pegada al ojo dominante y acerca la estilográfica (con el capuchón quitado y preferiblemente limpia o con tinta reciente) a unos 2 centímetros de la lente. No mires el plumín desde arriba: inclínalo hasta apuntar la punta directamente hacia ti en un ángulo de unos 45 grados, que es el ángulo natural en el que apoya sobre el papel.",
+        "En esta vista frontal observarás las dos mitades de la bola de iridio separadas por la hendidura central. En un plumín bien ajustado, ambas mitades forman una línea horizontal continua e idéntica. Si ves una media luna más alta que la otra, ya has localizado al culpable."
+      ],
+      "callout": {
+        "label": "Seguridad óptica",
+        "text": "Si la pluma está recién cargada, ten cuidado de no inclinarla bruscamente o sacudirla frente a la cara para evitar salpicaduras de tinta hacia los ojos o la lente."
+      }
+    },
+    {
+      "id": "tecnica-segura-de-alineacion",
+      "heading": "Técnica paso a paso para alinear los gavilanes sin dañar el plumín",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja siempre con movimientos pequeños y progresivos: es mucho más fácil repetir un ajuste suave tres veces que enderezar un gavilán doblado en exceso hacia el lado opuesto. Recuerda que debes mover el gavilán que está más bajo hacia arriba, o el que está más alto ligeramente hacia abajo, buscando que ambos descansen alineados sobre el alimentador.",
+        "Coloca la uña del dedo pulgar justo debajo de la zona media o el hombro del gavilán caído (nunca sobre la bolita de iridio soldada en la punta, que podría desprenderse) y presiona suavemente hacia arriba contando hasta tres segundos. Suelta, vuelve a mirar por la lupa 10x y comprueba el cambio en el papel."
+      ],
+      "bullets": [
+        "Nunca utilices pinzas metálicas ni alicates sobre el plumín: concentran demasiada fuerza y marcan el acero o el oro.",
+        "Si el plumín es de oro de 18K o 21K, aplica la mitad de fuerza que en un plumín rígido de acero.",
+        "Si tras alinear los gavilanes queda un pequeño hueco entre el plumín y el alimentador, presiona suavemente todo el conjunto hacia abajo sobre la uña para devolver el contacto capilar."
+      ]
+    },
+    {
+      "id": "cuando-parar-y-cuando-pulir",
+      "heading": "Cuándo parar y por qué no debes usar lija (Micromesh) de primeras",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo de los aficionados que empiezan a ajustar plumas es recurrir directamente a almohadillas abrasivas de Micromesh (grano 12000) cuando el plumín rasca. Si lijas un plumín con los gavilanes desalineados, desgastarás el borde interno de forma asimétrica y arruinarás la geometría del punto para siempre.",
+        "El pulido con abrasivo ultrafino solo tiene sentido cuando la lupa 10x confirma que ambos gavilanes están perfectamente nivelados y, aun así, notas una aspereza pareja en todas las direcciones. Si se trata de una pluma antigua de valor o un plumín de oro con daño estructural tras una caída, lo más sensato es acudir a un especialista (nibmeister) antes de forzar el metal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo alinear los gavilanes con la pluma entintada?",
+      "answer": "Sí, aunque es más limpio hacerlo tras vaciarla o teniendo papel absorbente a mano. De hecho, probar un par de trazos con tinta tras cada microajuste es la forma más fiable de confirmar que el rascado ha desaparecido."
+    },
+    {
+      "question": "¿Qué aumento de lupa es mejor para revisar plumines: 10x o 20x?",
+      "answer": "La lupa triplete de 10x es la más recomendable. Las lupas de 20x o 30x tienen una distancia de enfoque mínima de apenas unos milímetros, oscurecen la escena y hacen muy difícil mantener estable el plumín."
+    },
+    {
+      "question": "¿Por qué vuelve a desalinearse un plumín después de ajustarlo?",
+      "answer": "Suele ocurrir si escribes ejerciendo demasiada presión con un plumín blando o si rotas la pluma al apoyar un solo gavilán en los trazos descendentes. Si el plumín está bien alineado, basta el propio peso de la pluma para que deposite tinta."
+    },
+    {
+      "question": "¿Sirve esta técnica para plumines encapuchados como el de la Lamy 2000?",
+      "answer": "En plumines encapuchados hay muy poco metal expuesto para apoyar la uña con seguridad. En esos casos es preferible desmontar la sección para acceder al plumín completo o acudir a un servicio técnico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

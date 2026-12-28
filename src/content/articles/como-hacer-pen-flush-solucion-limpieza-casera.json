@@ -1,0 +1,203 @@
+{
+  "id": 74,
+  "slug": "como-hacer-pen-flush-solucion-limpieza-casera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Cómo Preparar Solución Limpiadora Casera (Pen Flush) Segura para Alimentadores",
+  "metaDescription": "Guía práctica sobre como hacer solucion limpieza pluma pen flush: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "como hacer solucion limpieza pluma pen flush",
+  "secondaryKeywords": [
+    "como hacer solucion",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como hacer solucion limpieza pluma pen flush",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento y limpieza de alimentadores",
+    "fillingSystem": "Apto para cartucho/convertidor y émbolo integrado (con precaución de materiales)",
+    "nibOrRefill": "Fórmula estándar 10:1 (90 % agua destilada + 10 % amoníaco puro + 1 gota lavavajillas)",
+    "idealPaper": "No aplica (limpieza interna de canales capilares)",
+    "compatibilityAlert": "PROHIBIDO usar amoníaco en piezas de aluminio (Pilot Metropolitan, Kaweco AL Sport, Lamy AL-Star), celuloide, ebonita, caseína o sacos de látex vintage."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La receta segura de pen flush casero consiste en mezclar 9 partes de agua destilada (90 %) con 1 parte de amoníaco doméstico transparente sin perfumes ni detergentes añadidos (10 %), añadiendo una única gota de lavavajillas líquido neutro por cada 250 ml de mezcla. Esta solución disuelve tinta seca y pigmentos en alimentadores modernos de plástico ABS sin dañar los plumines de acero ni de oro.",
+  "comparisonTable": {
+    "caption": "Fórmulas de limpieza casera y compatibilidad según el material de la pluma",
+    "headers": [
+      "Tipo de solución",
+      "Proporción exacta",
+      "Apta para",
+      "Prohibida en",
+      "Tiempo máximo de remojo"
+    ],
+    "rows": [
+      [
+        "Pen Flush estándar (con amoníaco)",
+        "90 ml agua destilada + 10 ml amoníaco puro + 1 gota lavavajillas",
+        "Plásticos modernos (ABS, acrílico, resina), acero, oro",
+        "Aluminio, ebonita, celuloide, caseína, sacos vintage",
+        "30–60 minutos (enjuagar después)"
+      ],
+      [
+        "Solución suave sin amoníaco",
+        "100 ml agua destilada + 2 gotas lavavajillas neutro",
+        "Aluminio (Lamy AL-Star, Kaweco AL), ebonita, plumas vintage",
+        "Ninguna (segura salvo madera sin sellar)",
+        "1–2 horas"
+      ],
+      [
+        "Agua destilada pura",
+        "100 % agua destilada",
+        "Mantenimiento semanal y cambio de tinta dye normal",
+        "Ninguna",
+        "Hasta 12 horas en puntas muy secas"
+      ],
+      [
+        "Alcohol / Acetona (PROHIBIDO)",
+        "No usar nunca",
+        "Ninguna pluma estilográfica",
+        "Acrílico, policarbonato (TWSBI), celuloide, ABS",
+        "0 segundos (agrieta el plástico)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit de Pera de Goma + Jeringuillas Punta Roma",
+      "badge": "Imprescindible de mantenimiento",
+      "bestFor": "Inyectar el pen flush a presión controlada por los canales del alimentador",
+      "category": "Accesorios de limpieza para estilográficas",
+      "fillingSystem": "Presión manual por boquilla de cartucho o convertidor",
+      "nibOrTip": "Compatible con boquillas estándar internacionales, Pilot, Lamy y Sailor",
+      "priceRange": "8–14 €",
+      "keySpecs": [
+        "Pera de goma de 60 ml adaptable a la sección",
+        "Jeringuillas graduadas con aguja de punta roma",
+        "Permite medir mililitros exactos para el pen flush"
+      ],
+      "pros": [
+        "Multiplica la eficacia del lavado frente al simple remojo",
+        "Dura años con un aclarado tras cada uso"
+      ],
+      "cons": [
+        "Exige recortar la punta si se usa en boquillas gruesas",
+        "No sirve para plumas de émbolo integrado"
+      ],
+      "analysis": "Preparar pen flush sirve de poco sin presión suave por las aletas del alimentador. Combinar una jeringuilla roma (para dosificar agua y amoníaco) con una pera de goma limpia reduce el lavado de una pluma atascada a menos de dos minutos.",
+      "queryES": "pera goma limpieza pluma estilografica jeringuilla",
+      "queryUS": "fountain pen bulb syringe blunt needle kit"
+    },
+    {
+      "name": "Rohrer & Klingner Reiniger (Limpiador Comercial 45 ml)",
+      "badge": "Alternativa lista para usar",
+      "bestFor": "Desatascar tintas pigmentadas, ferrogálicas o resistentes al agua sin mezclar químicos",
+      "category": "Solución limpiadora comercial formulada para estilográficas",
+      "fillingSystem": "Uso directo en tintero o por aspiración con convertidor",
+      "nibOrTip": "Formulación equilibrada segura para alimentadores modernos",
+      "priceRange": "9–13 €",
+      "keySpecs": [
+        "Botella de 45 ml lista para usar sin diluciones",
+        "Formulada para tintas SketchINK y documentales",
+        "Boca ancha apta para sumergir el plumín"
+      ],
+      "pros": [
+        "Ahorra buscar amoníaco puro sin aditivos",
+        "Muy eficaz contra restos secos de tintas impermeables"
+      ],
+      "cons": [
+        "Coste por mililitro superior a la mezcla casera",
+        "No apta para remojos largos en aluminio o resinas vintage"
+      ],
+      "analysis": "Si usas tintas nanopigmentadas o ferrogálicas y no quieres manipular amoníaco en casa, el limpiador de Rohrer & Klingner es la referencia más práctica: carga el convertidor, espera diez minutos y aclara con agua destilada.",
+      "queryES": "Rohrer Klingner Reiniger limpiador plumas",
+      "queryUS": "Rohrer and Klingner Reiniger fountain pen cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "receta-exacta-pen-flush-casero",
+      "heading": "Receta exacta del pen flush casero y por qué cada ingrediente importa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pluma lleva meses olvidada con tinta seca o acumula residuos de tintas muy saturadas (con mucho brillo o partículas metálicas shimmer), el agua sola no logra disolver los colorantes cristalizados en los canales microscópicos del alimentador. Ahí es donde entra el pen flush alcalino.",
+        "Para preparar 100 ml de solución en un frasco de cristal limpio, mide exactamente 90 ml de agua destilada, añade 10 ml de amoníaco líquido doméstico puro (que suele venir concentrado al 3 %–5 %) y agrega una sola gota de lavavajillas líquido neutro. Mezcla suavemente sin agitar en exceso para no generar espuma."
+      ],
+      "bullets": [
+        "Agua destilada (90 %): evita que la cal y los minerales del agua del grifo se depositen dentro del alimentador o manchen el plumín.",
+        "Amoníaco puro sin aditivos (10 %): el medio alcalino rompe rápidamente los enlaces de los colorantes ácidos y tintas secas; comprueba en la etiqueta que NO contiene perfumes, jabones ni espumantes.",
+        "Lavavajillas neutro (1 gota por 100–250 ml): actúa como surfactante rompiendo la tensión superficial para que el líquido penetre en la ranura capilar."
+      ]
+    },
+    {
+      "id": "materiales-prohibidos-amoniaco-alcohol",
+      "heading": "Materiales incompatibles: dónde nunca usar amoníaco ni alcohol",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave al aplicar limpiadores caseros es tratar todas las plumas por igual. El amoníaco reacciona químicamente con ciertos metales y plásticos antiguos, causando daños irreversibles en cuestión de minutos.",
+        "En concreto, el amoníaco corroe el aluminio (presente en la rosca interna de la Pilot Metropolitan, el cuerpo de la Lamy AL-Star o la Kaweco AL Sport) y reseca o decolora la ebonita, el celuloide y los sacos de goma de las plumas vintage. Para cualquiera de esos casos, prepara una solución sin amoníaco usando únicamente agua destilada y un par de gotas de lavavajillas."
+      ],
+      "callout": {
+        "label": "Prohibición absoluta: alcohol y acetona",
+        "text": "Nunca utilices alcohol isopropílico, alcohol de 96° ni quitaesmaltes en una pluma estilográfica. El alcohol ataca al instante los plásticos acrílicos y policarbonatos transparentes (como TWSBI, Pilot Kaküno o Lamy Vista), provocando microfisuras internas y grietas por estrés químico. Tampoco mezcles jamás amoníaco con lejía, ya que genera gases tóxicos."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-limpieza",
+      "heading": "Protocolo paso a paso para desatascar un alimentador sin desmontar la pluma",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta sacar el plumín y el alimentador a tirones cada vez que limpias una pluma; de hecho, desmontar el conjunto por fricción repetidamente acaba holgando la boquilla. Sigue este ciclo rápido para limpiar a fondo con seguridad:",
+        "En plumas de cartucho o convertidor, acopla la pera de goma llena de pen flush en la parte trasera de la sección y presiona con firmeza controlada sobre el lavabo hasta que el líquido salga limpio. En plumas de émbolo integrado, aspira y expulsa la solución tres o cuatro veces."
+      ],
+      "bullets": [
+        "Paso 1: realiza un primer enjuague previo con agua tibia o destilada para arrastrar la tinta líquida suelta.",
+        "Paso 2: haz circular el pen flush y deja la punta sumergida en un vasito con la solución entre 15 y 30 minutos si el atasco es severo.",
+        "Paso 3 (obligatorio): aclara abundantemente con agua destilada pura hasta eliminar cualquier rastro de jabón o amoníaco antes de volver a entintar.",
+        "Paso 4: deja secar la sección en vertical con la punta apoyada sobre papel absorbente durante un par de horas."
+      ]
+    },
+    {
+      "id": "conservacion-frecuencia-uso",
+      "heading": "Cómo guardar la mezcla restante y cuándo usarla realmente",
+      "level": 2,
+      "paragraphs": [
+        "El pen flush casero cerrado en un frasco de vidrio opaco conserva su eficacia varios meses; etiquétalo con la fecha y mantenlo fuera del alcance de niños y mascotas.",
+        "Esta solución es un limpiador correctivo, no de uso diario. Para cambios rutinarios entre tintas fluidas basta el agua destilada; reserva el pen flush para plumas nuevas, tintas saturadas o recuperaciones de plumas olvidadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua del grifo en lugar de agua destilada si en mi ciudad el agua es blanda?",
+      "answer": "Para un aclarado puntual de emergencia no pasará nada, pero para preparar un bote de pen flush que vas a guardar y usar en alimentadores finos es muy recomendable usar agua destilada o desionizada, ya que evita precipitados minerales y residuos calcáreos."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco para limpiar plumas estilográficas?",
+      "answer": "No es recomendable como limpiador general. El vinagre es ácido y resulta menos eficaz que el amoníaco alcalino para disolver la mayoría de colorantes de tinta moderna; además, puede atacar recubrimientos metálicos delicados o dejar olor persistente en el alimentador."
+    },
+    {
+      "question": "¿Cómo limpio una pluma con partículas shimmer (purpurina) atascadas?",
+      "answer": "En tintas con purpurina, la solución de agua destilada con lavavajillas (o pen flush) ayuda a desprender los restos, pero la clave es el flujo mecánico con una pera de goma a presión suave y, si el modelo lo permite, limpiar los canales con un limpiador ultrasónico usando solo agua destilada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

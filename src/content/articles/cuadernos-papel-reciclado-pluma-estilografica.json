@@ -1,0 +1,203 @@
+{
+  "id": 234,
+  "slug": "cuadernos-papel-reciclado-pluma-estilografica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuadernos-papel-estilografica",
+  "title": "¿Sirve el Papel Reciclado para Pluma Estilográfica? Fibras Cortas y Trucos",
+  "metaDescription": "Guía práctica sobre papel reciclado sirve para pluma estilografica: explicación directa, tabla técnica, errores habituales y consejos de escritura fina.",
+  "primaryKeyword": "papel reciclado sirve para pluma estilografica",
+  "secondaryKeywords": [
+    "papel reciclado sirve",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre papel reciclado sirve para pluma estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Compatibilidad de papel reciclado y tintas de estilográfica",
+    "fillingSystem": "Aplica a tintas base agua estándar, pigmentadas y ferrogálicas",
+    "nibOrRefill": "Recomendado plumín EF o F japonés (evitar puntos M/B húmedos o flexibles)",
+    "idealPaper": "Papel reciclado con encolado superficial (surface sizing) o gramaje mínimo de 90–100 g/m²",
+    "compatibilityAlert": "El papel reciclado barato sin encolado suelta microfibras que se quedan atrapadas entre los gavilanes del plumín, provocando trazos dobles o manchas repentinas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, el papel reciclado puede servir para pluma estilográfica, pero solo si cuenta con un buen encolado superficial (sizing) que selle sus fibras. La mayoría de los cuadernos reciclados económicos tienen fibras de celulosa acortadas y porosas que absorben la tinta como papel secante, provocando ramificación del trazo (feathering), traspaso al reverso y acumulación de pelusa entre los gavilanes del plumín.",
+  "comparisonTable": {
+    "caption": "Comportamiento del papel reciclado frente a papel virgen satinado con pluma estilográfica",
+    "headers": [
+      "Tipo de papel",
+      "Longitud de fibra",
+      "Encolado habitual",
+      "Riesgo de feathering / pelusa",
+      "Plumín recomendado"
+    ],
+    "rows": [
+      [
+        "Reciclado genérico (70–80 g/m²)",
+        "Muy corta (varios ciclos)",
+        "Bajo o nulo en superficie",
+        "Muy alto (trazo borroso y pelusa)",
+        "No apto (solo EF con tinta seca)"
+      ],
+      [
+        "Reciclado satinado de marca (90–100 g/m²)",
+        "Corta pero compactada",
+        "Encolado interno + superficial",
+        "Bajo a moderado",
+        "EF, F y M de flujo contenido"
+      ],
+      [
+        "Papel de algodón / bagazo",
+        "Media-larga",
+        "Encolado específico",
+        "Bajo (tacto con textura)",
+        "EF, F, M"
+      ],
+      [
+        "Celulosa virgen satinada (Rhodia / Clairefontaine)",
+        "Larga y uniforme",
+        "Alto encolado superficial",
+        "Nulo",
+        "Cualquiera (EF hasta B, Stub y Flex)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Clairefontaine Forever Recycled A5 (90 g/m²)",
+      "badge": "Mejor papel reciclado apto para pluma",
+      "bestFor": "Quienes buscan papel 100% reciclado con buen encolado",
+      "category": "Cuaderno reciclado satinado",
+      "fillingSystem": "Apto para tintas estándar",
+      "nibOrTip": "Plumines EF, F y M de flujo normal",
+      "priceRange": "8–14 €",
+      "keySpecs": [
+        "Papel 100% reciclado de 90 g/m²",
+        "Certificación Ángel Azul sin blanqueadores agresivos",
+        "Encolado superficial Clairefontaine"
+      ],
+      "pros": [
+        "Controla el feathering mejor que cuadernos reciclados comunes",
+        "Tono natural sin reflejos",
+        "Apenas suelta pelusa"
+      ],
+      "cons": [
+        "Muestra menos brillo (sheen) que el papel virgen",
+        "Ligero traspaso con plumines B muy húmedos"
+      ],
+      "analysis": "La gama Forever de Clairefontaine demuestra que el encolado y calandrado permiten escribir con estilográfica sobre fibra 100% reciclada de 90 g/m² sin que se corra el trazo.",
+      "queryES": "clairefontaine forever cuaderno papel reciclado a5",
+      "queryUS": "Clairefontaine Forever recycled notebook A5"
+    },
+    {
+      "name": "Pilot Kaküno EF (Plumín extrafino japonés)",
+      "badge": "Mejor pluma para papeles difíciles",
+      "bestFor": "Escribir en cuadernos reciclados sin que se corra la tinta",
+      "category": "Estilográfica extrafina",
+      "fillingSystem": "Cartuchos Pilot o convertidor CON-40",
+      "nibOrTip": "Acero EF japonés (~0,25–0,3 mm)",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Plumín EF de flujo contenido",
+        "Mínima deposición de tinta por milímetro",
+        "Fácil de desmontar para limpiar fibras"
+      ],
+      "pros": [
+        "Secado instantáneo en papel poroso",
+        "Minimiza traspaso y ramificación",
+        "Económica para uso diario"
+      ],
+      "cons": [
+        "Algo de feedback táctil en papel rugoso",
+        "Sin convertidor incluido"
+      ],
+      "analysis": "Si no puedes cambiar de cuaderno, cambia de pluma. El EF de la Pilot Kaküno deposita tan poca tinta que la celulosa reciclada no tiene líquido suficiente para ramificar.",
+      "queryES": "pilot kakuno ef pluma estilografica",
+      "queryUS": "Pilot Kakuno EF fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-fibras-cortas-y-encolado",
+      "heading": "Por qué falla el papel reciclado barato: fibras cortas y falta de sizing",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que el papel se recicla y se somete a procesos mecánicos y químicos de destintado, sus fibras de celulosa se fracturan y se acortan. Una hoja fabricada con pasta reciclada de baja calidad presenta una red de fibras más suelta, porosa y con pequeños huecos microscópicos en la superficie.",
+        "Para que la tinta líquida de una estilográfica no se desparrame, el papel necesita un tratamiento llamado encolado superficial (sizing), una fina película que frena la absorción capilar. La mayoría de los cuadernos reciclados económicos omiten o reducen ese sellado porque están pensados para bolígrafo de pasta o lápiz, donde no hay tinta líquida que controlar."
+      ],
+      "callout": {
+        "label": "El enemigo oculto: la pelusa en los gavilanes",
+        "text": "Si notas que tu pluma empieza a escribir de repente mucho más grueso o deja un borrón al apoyar el plumín sobre papel reciclado, mira la punta a contraluz: es muy probable que haya atrapado una microfibra suelta entre los gavilanes."
+      }
+    },
+    {
+      "id": "sintomas-feathering-bleedthrough",
+      "heading": "Los tres síntomas en el papel: feathering, traspaso y secado lento inverso",
+      "level": 2,
+      "paragraphs": [
+        "Al apoyar un plumín húmedo sobre papel reciclado sin encolar aparecen tres problemas inmediatos. El primero es el feathering: las fibras sueltas actúan como mechas que tiran de la tinta hacia los lados, creando bordes dentados con aspecto de pluma de ave.",
+        "El segundo síntoma es el traspaso (bleed-through), que inutiliza el reverso de la hoja porque la tinta atraviesa todo el espesor del papel. Curiosamente, la tinta se seca en milisegundos por absorción pura, lo que elimina cualquier posibilidad de sombreado (shading) o brillo metálico (sheen) y apaga el color."
+      ]
+    },
+    {
+      "id": "como-identificar-reciclado-apto",
+      "heading": "Cómo saber si un cuaderno reciclado servirá antes de comprarlo",
+      "level": 2,
+      "paragraphs": [
+        "El gramaje por sí solo engaña: un papel reciclado de 100 g/m² sin encolado traspasa más que un papel virgen de 75 g/m² bien satinado. La pista clave está en el tacto y la marca fabricante.",
+        "Si pasas la yema del dedo y sientes una superficie lisa, compacta y ligeramente fría, el papel ha pasado por rodillos de calandrado y probablemente tenga encolado. Si al tacto recuerda al cartón fino o al papel de periódico áspero, descártalo para estilográfica. Marcas papeleras tradicionales como Clairefontaine (gama Forever) o ciertos bloques técnicos de Fabriano mantienen un encolado fiable incluso en sus líneas 100% recicladas."
+      ],
+      "bullets": [
+        "Busca acabados descritos como satinados o calandrados, nunca 'poroso' o 'alta absorción'.",
+        "Desconfía de libretas promocionales ecológicas con tapas de cartón kraft y hojas grisáceas sin marca.",
+        "Haz una prueba en la última esquina del cuaderno trazando una 'X' lenta antes de escribir todo un proyecto."
+      ]
+    },
+    {
+      "id": "trucos-pluma-y-tinta",
+      "heading": "Trucos técnicos: qué pluma y tinta usar sobre papel reciclado",
+      "level": 2,
+      "paragraphs": [
+        "Si en tu oficina o universidad te entregan cuadernos reciclados por defecto, puedes adaptar tu equipo para seguir usando estilográfica sin frustración. La combinación ganadora une tres factores: plumín fino o extrafino de flujo contenido, mano ligera y tinta de baja lubricación.",
+        "Evita tintas conocidas por su altísima fluidez o saturación (como muchas Iroshizuku o Diamine muy húmedas) y apuesta por tintas clásicas más secas como Pelikan 4001 Blue-Black, Lamy Azul/Negro, o tintas pigmentadas modernas como Platinum Carbon Black o Sailor Kiwaguro, cuyas partículas quedan fijadas en superficie con menos expansión lateral."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El papel reciclado puede estropear el plumín de mi pluma estilográfica?",
+      "answer": "No daña el metal del iridio de forma permanente, pero las fibras sueltas del papel reciclado de baja calidad se acumulan entre los gavilanes del plumín y bloquean el canal del alimentador, obligándote a limpiarlo con frecuencia."
+    },
+    {
+      "question": "¿Qué tinta funciona mejor en papel reciclado para evitar que se corra?",
+      "answer": "Las tintas más secas y de tensión superficial alta, como Pelikan 4001, Waterman Serenity Blue o tintas ferrogálicas suaves (como Rohrer & Klingner Salix), junto con tintas nanopigmentadas como Platinum Carbon Black o Sailor Souboku."
+    },
+    {
+      "question": "¿Es lo mismo el papel reciclado que el papel de caña de azúcar o piedra?",
+      "answer": "No. El papel de caña de azúcar (bagazo) suele tener fibras más largas y un comportamiento aceptable con plumines finos. El papel de piedra (carbonato cálcico con resina HDPE) es impermeable y suave, pero desgasta más la punta si se usa a diario y tarda mucho en secar la tinta base agua."
+    },
+    {
+      "question": "¿Un mayor gramaje en papel reciclado garantiza que no traspase?",
+      "answer": "No necesariamente. Un papel reciclado de 120 g/m² sin encolado superficial seguirá produciendo feathering en los bordes del trazo, aunque tardará un poco más en llegar al reverso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuadernos-papel-pluma-estilografica",
+    "rhodia-webnotebook-a5",
+    "midori-md-notebook-a5",
+    "encolado-papel-sizing-vs-gramaje",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

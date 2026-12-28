@@ -1,0 +1,206 @@
+{
+  "id": 118,
+  "slug": "compatibilidad-cartuchos-convertidores-platinum",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Guía de Compatibilidad Platinum y Uso del Adaptador a Estándar Internacional",
+  "metaDescription": "Guía práctica sobre compatibilidad cartuchos convertidores platinum adaptador: explicación directa, tabla técnica, errores habituales y consejos de.",
+  "primaryKeyword": "compatibilidad cartuchos convertidores platinum adaptador",
+  "secondaryKeywords": [
+    "compatibilidad cartuchos convertidores",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre compatibilidad cartuchos convertidores platinum adaptador",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Sistema de carga propietario Platinum",
+    "fillingSystem": "Cartucho Platinum SPSQ/SPN (1,2 ml) o convertidor Platinum 700A / 800A",
+    "nibOrRefill": "Compatible con Preppy, Prefounte, Plaisir, Procyon y #3776 Century",
+    "idealPaper": "80–90 g/m² para trazos finos japoneses Platinum",
+    "compatibilityAlert": "NO uses cartuchos estándar internacionales directamente en una Platinum sin el adaptador oficial CR-50: dañarás la boquilla o provocará fugas internas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las estilográficas Platinum utilizan un sistema de carga propietario incompatible de serie con cartuchos estándar internacionales, Pilot o Sailor. Para usar tinta de tintero necesitas un convertidor Platinum (modelo 700A u 800A), y si deseas aprovechar cartuchos cortos internacionales (Pelikan, Diamine, Kaweco) debes insertar primero el adaptador oficial Platinum CR-50 en la boquilla.",
+  "comparisonTable": {
+    "caption": "Compatibilidad real de cartuchos, convertidores y adaptadores en modelos Platinum",
+    "headers": [
+      "Modelo Platinum",
+      "Cartucho Platinum propietario",
+      "Convertidor Platinum 700A/800A",
+      "Adaptador CR-50 + Int. corto",
+      "Conversión a cuentagotas (Eyedropper)"
+    ],
+    "rows": [
+      [
+        "Platinum Preppy",
+        "Sí (1,2 ml)",
+        "Sí",
+        "Sí",
+        "Sí (con grasa de silicona + junta)"
+      ],
+      [
+        "Platinum Prefounte",
+        "Sí (1,2 ml)",
+        "Sí",
+        "Sí",
+        "Sí (con grasa de silicona + junta)"
+      ],
+      [
+        "Platinum Plaisir",
+        "Sí (1,2 ml)",
+        "Sí",
+        "Sí",
+        "No (cuerpo de aluminio)"
+      ],
+      [
+        "Platinum Procyon",
+        "Sí (1,2 ml)",
+        "Sí",
+        "Sí",
+        "No (cuerpo de aluminio)"
+      ],
+      [
+        "Platinum #3776 Century",
+        "Sí (1,2 ml)",
+        "Sí",
+        "Sí",
+        "No recomendado (rosca metálica)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Convertidor Platinum (Serie 700A / 800A)",
+      "badge": "Estándar de la marca",
+      "bestFor": "Cargar tinta de tintero en cualquier Platinum moderna desde Preppy hasta #3776",
+      "category": "Convertidor de émbolo roscado propietario",
+      "fillingSystem": "Émbolo giratorio con capacidad aprox. de 0,6 ml",
+      "nibOrTip": "Ajuste directo en todas las boquillas Platinum modernas",
+      "priceRange": "8–12 €",
+      "keySpecs": [
+        "Cuerpo transparente desmontable para limpieza profunda",
+        "Compatible con Preppy, Plaisir, Prefounte, Procyon y #3776 Century",
+        "Acabado metálico dorado (800A) o cromado (700A)"
+      ],
+      "pros": [
+        "Muy fiable, hermético y fácil de desmontar para lubricar",
+        "Un solo modelo sirve para toda la gama actual de Platinum"
+      ],
+      "cons": [
+        "Capacidad moderada frente a un cartucho Platinum",
+        "Cuesta más que una Platinum Preppy completa"
+      ],
+      "analysis": "A diferencia de Pilot, que divide su catálogo entre convertidores pequeños y grandes, Platinum simplifica la elección con un único convertidor estándar (conocido como Converter 500, 700A u 800A según el acabado metálico del anillo). Es robusto, permite desmontar la parte trasera para limpiar restos de tinta pigmentada y ajusta con firmeza en toda la gama actual.",
+      "queryES": "convertidor Platinum pluma estilografica",
+      "queryUS": "Platinum fountain pen converter"
+    },
+    {
+      "name": "Adaptador Platinum a Estándar Internacional (CR-50)",
+      "badge": "Solución universal",
+      "bestFor": "Usar cartuchos cortos europeos (Diamine, Pelikan, Kaweco) en plumas Platinum",
+      "category": "Adaptador de boquilla propietario",
+      "fillingSystem": "Pieza puente entre sección Platinum y cartucho internacional corto",
+      "nibOrTip": "Válido para Preppy, Plaisir, Prefounte y #3776",
+      "priceRange": "4–8 €",
+      "keySpecs": [
+        "Pieza rígida de polímero con doble extremo diferenciado",
+        "Permite acceso a cientos de colores en cartucho corto europeo",
+        "Reutilizable indefinidamente si se lava al cambiar de color"
+      ],
+      "pros": [
+        "Evita depender únicamente de la paleta de cartuchos Platinum",
+        "Muy práctico para viajes donde es más fácil encontrar cartuchos estándar"
+      ],
+      "cons": [
+        "Solo funciona con cartuchos cortos (38 mm), no con largos ni convertidores",
+        "Reduce ligeramente la capacidad total respecto al cartucho Platinum"
+      ],
+      "analysis": "El pequeño adaptador CR-50 es uno de los accesorios más útiles y desconocidos de la marca japonesa. Se inserta primero en la boquilla de la pluma como si fuera un cartucho Platinum y, en su extremo trasero, ofrece un cuello estándar europeo donde pinchar cualquier cartucho corto internacional.",
+      "queryES": "adaptador cartuchos Platinum estandar internacional",
+      "queryUS": "Platinum cartridge adapter international"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-cartucho-platinum",
+      "heading": "Cómo es el sistema propietario de Platinum y por qué es distinto",
+      "level": 2,
+      "paragraphs": [
+        "Las tres grandes firmas japonesas —Pilot, Sailor y Platinum— emplean sistemas propietarios incompatibles entre sí y distintos del estándar internacional europeo. En el caso de Platinum, la boquilla presenta un tubo ancho y plano que perfora un sello metálico mediante una pequeña bola de acero inoxidable alojada dentro del propio cartucho.",
+        "Ese diseño tiene dos ventajas claras: el cartucho Platinum almacena alrededor de 1,2 ml de tinta (casi el doble que un cartucho corto internacional de 0,7 ml) y la bola metálica actúa como agitador interno rompiendo la tensión superficial para que la tinta baje sin interrupciones hacia el alimentador. Sin embargo, su boca ancha impide encajar cartuchos europeos o de otras marcas japonesas directamente.",
+        "A diferencia de lo que ocurre con Pilot —que mantiene dos tamaños de convertidor según el modelo— o con Lamy —que diferencia entre los convertidores Z28 y Z27—, Platinum unifica toda su gama moderna bajo una misma boquilla. Eso simplifica mucho la compra de recambios una vez conoces la arquitectura de la marca."
+      ]
+    },
+    {
+      "id": "como-instalar-adaptador-cr50",
+      "heading": "Cómo usar el adaptador Platinum a estándar internacional paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres usar cartuchos cortos de marcas como Diamine, J. Herbin, Pelikan 4001 o Kaweco en tu Platinum Preppy, Plaisir o #3776 Century, necesitas el adaptador oficial Platinum (referencia CR-50). Su instalación es sencilla pero conviene respetar el orden para evitar derrames.",
+        "Primero, pincha el cartucho estándar internacional corto en el extremo estrecho del adaptador CR-50 hasta notar que se rompe la bolita de sellado. Después, introduce el conjunto completo dentro de la boquilla de la pluma Platinum presionando con firmeza en línea recta hasta el tope. De este modo evitas hacer fuerza lateral sobre el tubo perforador de la sección."
+      ],
+      "bullets": [
+        "Solo es compatible con cartuchos cortos internacionales (aprox. 38 mm); los cartuchos largos (como Pelikan GTP) no dejan cerrar el barril.",
+        "No intentes acoplar un convertidor estándar internacional al adaptador CR-50: ni entra por longitud ni sella de forma segura.",
+        "Si cambias de color, retira el adaptador y enjuágalo con agua limpia aparte para eliminar restos secos en su canal interno."
+      ]
+    },
+    {
+      "id": "convertidores-platinum-y-modelos-compatibles",
+      "heading": "Qué convertidor Platinum elegir y qué pasa con las plumas de bolsillo",
+      "level": 2,
+      "paragraphs": [
+        "Para el 95 % de las estilográficas Platinum actuales —incluyendo Preppy, Prefounte, Plaisir, Procyon, Balance y #3776 Century— el convertidor correcto es el mismo: el convertidor estándar Platinum de émbolo roscado (habitualmente listado como Converter 500, 700A o 800A según el color dorado o plateado del anillo).",
+        "La única excepción relevante dentro de la marca aparece en modelos de bolsillo ultracortos o vintage antiguos (como ciertas Platinum Pocket de los años setenta), cuyo cuerpo corto solo admite cartuchos Platinum o el antiguo convertidor corto de presión ya descatalogado. En esos casos, la alternativa más práctica es rellenar cartuchos Platinum vacíos con una jeringa de punta roma."
+      ],
+      "callout": {
+        "label": "Alternativa económica en Preppy y Prefounte",
+        "text": "Si tienes una Platinum Preppy o Prefounte de cuerpo plástico, puedes convertirla en pluma cuentagotas (eyedropper) aplicando grasa de silicona pura en las roscas y una junta tórica de goma, logrando más de 3 ml de tinta sin comprar convertidor. Nunca lo hagas en la Plaisir o Procyon porque son de aluminio y la tinta corroería el metal."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-cargar-platinum",
+      "heading": "Errores habituales con cartuchos Platinum y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en usuarios nuevos es intentar empujar un cartucho internacional sin adaptador hasta el fondo de la boquilla. Al ser mucho más estrecho, baila suelto o se queda encajado sin sellar, manchando todo el interior del cuerpo. Otro error frecuente es olvidar que los cartuchos Platinum llevan la bola metálica dentro: al agitar ligeramente la pluma notarás un clic suave que es completamente normal y forma parte del mecanismo.",
+        "Por último, si utilizas tintas pigmentadas resistentes al agua de la propia marca (como Platinum Carbon Black), conviene limpiar el convertidor o el adaptador CR-50 cada cuatro o seis semanas con agua templada, especialmente en modelos con menor sellado, aunque el famoso sistema Slip & Seal de capuchón presente en la #3776, Plaisir y Preppy retrasa muchísimo el secado.",
+        "Cuando viajes en avión con una Platinum cargada con cartucho o convertidor, llévala siempre con el plumín apuntando hacia arriba durante el despegue o asegúrate de que el depósito esté casi lleno para minimizar la expansión del aire atrapado en el interior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El convertidor Platinum 700A sirve para la Platinum Preppy?",
+      "answer": "Sí, encaja exactamente igual en una Preppy de 5 euros que en una Platinum #3776 Century de gama alta."
+    },
+    {
+      "question": "¿Puedo usar tinta de tintero en una Platinum sin comprar convertidor?",
+      "answer": "Sí. Puedes reutilizar el cartucho Platinum original vacío lavándolo con agua y rellenándolo con una jeringa de punta roma. Conserva la bola agitadora y ofrece mayor capacidad que el convertidor."
+    },
+    {
+      "question": "¿Sirven los cartuchos de Pilot o Sailor en una pluma Platinum?",
+      "answer": "No. Cada marca japonesa usa un diámetro y sistema de perforación propio, por lo que no son intercambiables entre sí."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": 252,
+  "slug": "como-usar-limpiador-ultrasonico-plumas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Limpiador Ultrasónico en Estilográficas: Qué Piezas Pueden Entrar y Cuáles No",
+  "metaDescription": "Guía técnica sobre limpiador ultrasónico para plumas estilográficas: qué materiales resisten la cavitación, tiempos seguros, ebonita, celuloide y errores.",
+  "primaryKeyword": "limpiador ultrasonico para plumas estilograficas",
+  "secondaryKeywords": [
+    "limpiador ultrasonico para",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre limpiador ultrasonico para plumas estilograficas",
+  "amazonBrandsModels": [
+    "Limpiador ultrasónico 600 ml acero inoxidable",
+    "Pera de goma para limpieza de plumas"
+  ],
+  "penSpecBadge": {
+    "category": "Mantenimiento avanzado y limpieza profunda por cavitación",
+    "fillingSystem": "Apto para secciones, plumines de acero/oro y alimentadores ABS desmontados",
+    "nibOrRefill": "Frecuencia recomendada de 40–42 kHz en ciclos breves de 180 segundos",
+    "idealPaper": "No aplica directamente; verifica flujo tras el secado en papel de 80–90 g/m²",
+    "compatibilityAlert": "NUNCA metas ebonita vintage, celuloide, caseína, lacas Urushi/maki-e, cuerpos chapados dañados ni plumas completas con mecanismos internos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un limpiador ultrasónico elimina tinta seca incrustada en los microcanales del alimentador mediante cavitación (burbujas microscópicas que implosionan en agua), pero NO debe usarse como limpieza rutinaria ni con la pluma entera montada. Solo debes introducir secciones modernas de resina o plástico ABS, plumines de acero u oro sólido y alimentadores de plástico, en ciclos cortos de 3 minutos con agua fría o tibia.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de materiales y piezas de estilográfica con el limpiador ultrasónico",
+    "headers": [
+      "Pieza o material",
+      "¿Puede entrar?",
+      "Riesgo principal",
+      "Alternativa segura"
+    ],
+    "rows": [
+      [
+        "Sección de plástico/resina moderna + plumín",
+        "Sí (ciclos de 3 min)",
+        "Ninguno si está bien sujeto en cesta",
+        "Pera de goma tras remojo"
+      ],
+      [
+        "Alimentador de plástico ABS desmontado",
+        "Sí",
+        "Posible pérdida si cae sin cesta",
+        "Agua tibia y cepillo muy suave"
+      ],
+      [
+        "Ebonita (especialmente vintage)",
+        "No",
+        "Decoloración irreversible a marrón verdoso",
+        "Remojo breve en agua fría + pera"
+      ],
+      [
+        "Celuloide, caseína o laca Urushi",
+        "No (prohibido)",
+        "Hinchamiento, grietas o desprendimiento",
+        "Paño húmedo exterior sin sumergir"
+      ],
+      [
+        "Piezas chapadas en oro con desgaste o fisuras",
+        "No",
+        "La cavitación levanta el chapado débil",
+        "Limpieza manual con paño microfibra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Limpiador Ultrasónico Digital 600 ml (40–42 kHz) con Cesta Plástica",
+      "badge": "Herramienta de taller",
+      "bestFor": "Desatascar alimentadores bloqueados por tintas pigmentadas, ferrogálicas o secas tras años de abandono",
+      "category": "Limpiador ultrasónico doméstico para plumines y gafas",
+      "fillingSystem": "Cubeta de acero inoxidable SUS304 con temporizador de 180 s",
+      "nibOrTip": "Incluye cesta plástica para evitar contacto directo del metal con el fondo",
+      "priceRange": "32–48 €",
+      "keySpecs": [
+        "Frecuencia estándar de 40–42 kHz suficiente para disgregar pigmentos secos",
+        "Temporizador automático en ciclos cortos desde 90 hasta 180 segundos",
+        "Cesta interior obligatoria para suspender la boquilla sin vibrar contra el acero"
+      ],
+      "pros": [
+        "Rescata alimentadores obstruidos donde la pera de goma ya no logra pasar agua",
+        "Reutilizable para limpiar gafas, relojes resistentes y herramientas metálicas",
+        "Evita desmontar plumines delicados a la fuerza cuando basta soltar el tapón de tinta"
+      ],
+      "cons": [
+        "Calienta el agua si encadenas varios ciclos seguidos",
+        "Mal utilizado sobre piezas vintage puede arruinar acabados en segundos"
+      ],
+      "analysis": "Un limpiador ultrasónico básico de 600 ml y 40 kHz cumple perfectamente para uso en estilográficas. No necesitas modelos industriales de alta potencia: de hecho, una potencia moderada (35–50 W) reduce el riesgo de fatigar soldaduras o levantamientos de chapado en anillos decorativos.",
+      "queryES": "limpiador ultrasonico 600ml cesta acero",
+      "queryUS": "ultrasonic cleaner 600ml stainless steel basket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-actua-la-cavitacion-en-la-tinta",
+      "heading": "Cómo actúa la cavitación dentro del alimentador",
+      "level": 2,
+      "paragraphs": [
+        "El limpiador ultrasónico no 'frota' la pieza: genera ondas sonoras de alta frecuencia (habitualmente 40 kHz) a través del agua. Esas ondas crean millones de microburbujas de vacío que colapsan instantáneamente contra las paredes sólidas del plumín y los canales capilares del alimentador.",
+        "Ese impacto microscópico fractura los depósitos sólidos de tinta seca, brillos (sheen) cristalizados o partículas de tintas con purpurina (shimmer) alojados en zonas donde ni el chorro del grifo ni una pera de goma consiguen llegar. Es la razón por la que resulta tan eficaz para recuperar plumas olvidadas en un cajón durante meses."
+      ]
+    },
+    {
+      "id": "reglas-estrictas-de-que-no-meter",
+      "heading": "Qué piezas y materiales jamás deben entrar en la cubeta",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro al estrenar un limpiador ultrasónico es sumergir una pluma completa creyendo que quedará impecable por dentro y por fuera. Las vibraciones destruyen sellos antiguos, introducen agua en mecanismos de émbolo sellados y pueden agrietar plásticos envejecidos.",
+        "Desmonta siempre la pluma hasta dejar únicamente la sección delantera (boquilla + alimentador + plumín), o el conjunto de plumín y alimentador sueltos si se extraen sin esfuerzo. Si la pluma es antigua o artesanal, comprueba el material antes de encender la máquina."
+      ],
+      "bullets": [
+        "Ebonita (caucho vulcanizado): la cavitación acelera la oxidación superficial y deja un tono marrón apagado irreversible.",
+        "Celuloide y caseína: absorben agua o sufren microfisuras por vibración y calor.",
+        "Lacas Urushi, raden o cuerpos pintados a mano: riesgo grave de descascarillado.",
+        "Plumas completas de émbolo o vacío: el agua queda atrapada detrás del pistón generando corrosión o condensación."
+      ]
+    },
+    {
+      "id": "protocolo-seguro-paso-a-paso",
+      "heading": "Protocolo seguro paso a paso para desatascar una boquilla",
+      "level": 2,
+      "paragraphs": [
+        "Antes de recurrir al ultrasonido, realiza siempre un lavado previo con pera de goma y agua del grifo para expulsar el grueso de la tinta líquida. Reservar la cubeta solo para los restos difíciles alarga la vida de tus piezas y evita manchar de golpe toda el agua de la máquina.",
+        "Llena la cubeta con agua destilada o filtrada a temperatura ambiente (nunca caliente) hasta la marca mínima. Coloca siempre la pieza dentro de la cesta de plástico —jamás apoyada directamente sobre el metal de la cubeta— para que el punto de iridio del plumín no golpee el acero inox 40.000 veces por segundo."
+      ],
+      "callout": {
+        "label": "Regla de los 3 minutos",
+        "text": "Programa un ciclo único de 180 segundos. Si sigue saliendo tinta oscura, cambia el agua, deja enfriar la cubeta cinco minutos y repite un segundo ciclo. Encadenar 15 minutos seguidos calienta el agua por encima de 45 °C y puede deformar plásticos finos."
+      }
+    },
+    {
+      "id": "soluciones-de-limpieza-y-secado",
+      "heading": "Qué añadir al agua y cómo secar después sin oxidar",
+      "level": 2,
+      "paragraphs": [
+        "En el 90 % de los casos basta agua destilada pura. Si te enfrentas a tintas ferrogálicas o pigmentadas muy resistentes, puedes añadir una única gota de lavavajillas neutro sin alcohol por cada 500 ml de agua, o unas gotas de limpiador específico comercial para estilográficas.",
+        "Evita a toda costa el vinagre, la lejía, el alcohol etílico o el amoníaco concentrado sobre piezas con resinas acrílicas o pegamentos internos. Al terminar el ciclo, aclara la boquilla bajo agua limpia, sacude con suavidad dentro de un paño y déjala en posición vertical con la punta apoyada sobre papel absorbente durante toda la noche antes de volver a entintar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con qué frecuencia conviene usar el limpiador ultrasónico?",
+      "answer": "Solo cuando hay atascos reales, cambios de tinta con purpurina o recuperación de plumas secas. Para cambios de color rutinarios, una pera de goma con agua basta y evita someter las piezas a vibraciones innecesarias."
+    },
+    {
+      "question": "¿Puedo meter un convertidor en el limpiador ultrasónico?",
+      "answer": "Sí, si es un convertidor moderno de plástico con restos secos imposibles de sacar, pero ten en cuenta que puede entrar agua por la parte trasera del pistón y tardar varios días en evaporarse por completo."
+    },
+    {
+      "question": "¿Sirve el limpiador ultrasónico para quitar manchas de tinta del capuchón?",
+      "answer": "Solo si el capuchón es de resina sólida o plástico liso sin adornos chapados frágiles ni piezas de fieltro/esponja en su interior. Muchos capuchones llevan un capuchón interno (inner cap) que retiene humedad si se sumerge."
+    },
+    {
+      "question": "¿Pasa algo si uso agua del grifo en lugar de agua destilada?",
+      "answer": "En zonas de agua blanda no hay problema puntual, pero en zonas con mucha cal, el agua destilada evita que queden residuos minerales blanquecinos dentro del alimentador al secarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

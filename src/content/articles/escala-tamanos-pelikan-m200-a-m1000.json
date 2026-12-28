@@ -1,0 +1,244 @@
+{
+  "id": 272,
+  "slug": "escala-tamanos-pelikan-m200-a-m1000",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Escala de Tamaños Pelikan (M200 a M1000) y Montblanc (145 a 149)",
+  "metaDescription": "Guía práctica sobre tamanos pelikan m200 m400 m600 m800 m1000: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "tamanos pelikan m200 m400 m600 m800 m1000",
+  "secondaryKeywords": [
+    "tamanos pelikan m200",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre tamanos pelikan m200 m400 m600 m800 m1000",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Escalas de tamaño en alta escritura alemana",
+    "fillingSystem": "Émbolo diferencial integrado (Pelikan M200–M1000 y Montblanc 146/149); convertidor/cartucho en MB 145",
+    "nibOrRefill": "Plumines roscados intercambiables en Pelikan (acero en M200; oro 14K/18K en Souverän)",
+    "idealPaper": "Papel de 90 a 120 g/m² para absorber el flujo generoso de los plumines alemanes",
+    "compatibilityAlert": "Solo los conjuntos de plumín de las series M200/M205 y M400/M405 comparten rosca y dimensiones compatibles; los de M600, M800 y M1000 no son intercambiables entre sí."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1122,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la escala Pelikan, las M200 y M400 comparten unas dimensiones compactas (~125 mm cerradas, ~11,7 mm de barril) pensadas para escribir con el capuchón posteado; la M600 es el tamaño medio universal (~133 mm); la M800 (~141 mm) añade un mecanismo interno de latón que eleva el peso hasta unos 29 g; y la M1000 (~147 mm) es un formato oversize con plumín de oro 18K elástico. Su equivalencia directa en Montblanc sitúa la 145 cerca de la M400, la 146 (LeGrand) a la par de la M800 y la 149 frente a la M1000.",
+  "comparisonTable": {
+    "caption": "Medidas aproximadas, peso y equivalencia entre Pelikan Classic/Souverän y Montblanc Meisterstück",
+    "headers": [
+      "Modelo",
+      "Longitud cerrada",
+      "Longitud sin capuchón",
+      "Diámetro barril",
+      "Peso total",
+      "Plumín y mecanismo"
+    ],
+    "rows": [
+      [
+        "Pelikan M200 / M205",
+        "~125 mm",
+        "~121 mm",
+        "~11,7 mm",
+        "~14 g",
+        "Acero inoxidable / émbolo resina"
+      ],
+      [
+        "Pelikan M400 / M405",
+        "~125 mm",
+        "~121 mm",
+        "~11,7 mm",
+        "~15 g",
+        "Oro 14K / émbolo resina"
+      ],
+      [
+        "Montblanc 145 (Classique)",
+        "~140 mm",
+        "~122 mm",
+        "~11,2 mm",
+        "~21 g",
+        "Oro 14K / cartucho o convertidor"
+      ],
+      [
+        "Pelikan M600 / M605",
+        "~133 mm",
+        "~126 mm",
+        "~12,4 mm",
+        "~18 g",
+        "Oro 14K / émbolo resina"
+      ],
+      [
+        "Pelikan M800 / M805",
+        "~141 mm",
+        "~128 mm",
+        "~13,1 mm",
+        "~29 g",
+        "Oro 18K / émbolo con eje de latón"
+      ],
+      [
+        "Montblanc 146 (LeGrand)",
+        "~146 mm",
+        "~125 mm",
+        "~13,2 mm",
+        "~26 g",
+        "Oro 14K / émbolo integrado"
+      ],
+      [
+        "Pelikan M1000 / M1005",
+        "~147 mm",
+        "~131 mm",
+        "~14,1 mm",
+        "~33 g",
+        "Oro 18K blando / émbolo latón"
+      ],
+      [
+        "Montblanc 149",
+        "~149 mm",
+        "~131 mm",
+        "~15,0 mm",
+        "~32 g",
+        "Oro 18K / émbolo integrado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pelikan Classic M200",
+      "badge": "Entrada al émbolo",
+      "bestFor": "Probar la ergonomía compacta de Pelikan y su sistema de émbolo sin superar los 150 euros",
+      "category": "Estilográfica de émbolo en resina",
+      "fillingSystem": "Émbolo diferencial integrado (~1,3 ml de capacidad)",
+      "nibOrTip": "Plumín de acero inoxidable chapado en oro (EF, F, M, B)",
+      "priceRange": "110–150 €",
+      "keySpecs": [
+        "Dimensiones idénticas a la Souverän M400 (~125 mm cerrada)",
+        "Ventana translúcida para controlar el nivel de tinta",
+        "Plumín roscado compatible con repuestos M400"
+      ],
+      "pros": [
+        "Émbolo suave y fiable para su rango de precio",
+        "Muy ligera (14 g) para largas sesiones posteada",
+        "Plumín de acero con ligera elasticidad y flujo generoso"
+      ],
+      "cons": [
+        "Corta sin capuchón atrás en manos grandes",
+        "Resina sensible a arañazos profundos"
+      ],
+      "analysis": "La M200 es la referencia para probar la escala Pelikan antes de pasar a la serie Souverän. Comparte cotas exactas con la M400, permitiendo comprobar si te acomodan sus 11,7 mm de diámetro.",
+      "queryES": "pelikan m200 pluma estilografica",
+      "queryUS": "Pelikan M200 fountain pen"
+    },
+    {
+      "name": "Pelikan Souverän M800",
+      "badge": "Referencia ejecutiva",
+      "bestFor": "Manos medianas o grandes que buscan equilibrio sólido, mecanismo metálico y presencia clásica",
+      "category": "Estilográfica de lujo con émbolo",
+      "fillingSystem": "Émbolo diferencial con mecanismo interno de latón",
+      "nibOrTip": "Plumín bicolor de oro 18K (EF, F, M, B)",
+      "priceRange": "420–560 €",
+      "keySpecs": [
+        "141 mm cerrada y diámetro de barril de 13,1 mm",
+        "Peso de ~29 g con equilibrio retrasado por el latón",
+        "Rayas icónicas de acetato de celulosa"
+      ],
+      "pros": [
+        "Longitud cómoda sin necesidad de postear el capuchón",
+        "Plumín de oro 18K muy estable y húmedo",
+        "Construcción robusta pensada para décadas de uso"
+      ],
+      "cons": [
+        "Resulta cabezona si colocas el capuchón atrás",
+        "Puntos M y B muy anchos para letra menuda"
+      ],
+      "analysis": "La M800 representa el punto dulce de la gama alta. Frente a la M600, da un salto notable en contundencia gracias a su pistón de latón, compitiendo directamente con la Montblanc 146 LeGrand.",
+      "queryES": "pelikan souveran m800 pluma estilografica",
+      "queryUS": "Pelikan Souveran M800 fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "logica-numeracion-pelikan-classic-souveran",
+      "heading": "1. Cómo funciona la numeración Pelikan (M200 a M1000)",
+      "level": 2,
+      "paragraphs": [
+        "En Pelikan, el número indica el tamaño del cuerpo y del plumín, mientras que la terminación en 0 o 5 señala los adornos: acabadas en 0 (M200, M400, M600, M800, M1000) llevan detalles dorados; acabadas en 5 (M205, M405, M605, M805, M1005) usan acabados plateados rodiados.",
+        "La M200 pertenece a la línea Classic (plumín de acero y resina lisa o marmolada). De la M400 a la M1000 entramos en la serie Souverän, con plumines de oro 14K o 18K y barriles rayados en acetato de celulosa.",
+        "Dimensionalmente, M200 y M400 son gemelas. El primer salto ocurre en la M600, el segundo en volumen y peso en la M800, y el tercero en la M1000."
+      ]
+    },
+    {
+      "id": "salto-ergonomico-entre-modelos-peso-laton",
+      "heading": "2. Dónde está el salto real de peso y ergonomía",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel las diferencias parecen graduales, pero en mano se notan dos saltos clave.",
+        "El primero es de M400 a M600: aunque suma solo unos 3 gramos, el diámetro extra de sección permite a muchas manos medianas escribir cómodamente sin encajar el capuchón atrás.",
+        "El segundo salto es drástico en la M800 y M1000, donde las piezas plásticas del émbolo se sustituyen por latón. Eso eleva el peso de 18 g (M600) a 29 g (M800) y 33 g (M1000), desplazando el centro de gravedad hacia atrás."
+      ],
+      "bullets": [
+        "M200 y M400: ideales para escribir posteadas en manos medianas o grandes.",
+        "M600: tamaño todoterreno, equilibrado con o sin capuchón atrás.",
+        "M800 y M1000: pensadas para usar sin postear por el peso trasero del latón."
+      ]
+    },
+    {
+      "id": "equivalencia-real-pelikan-vs-montblanc-meisterstuck",
+      "heading": "3. Equivalencia real frente a Montblanc 145, 146 y 149",
+      "level": 2,
+      "paragraphs": [
+        "La Montblanc 145 (Classique) es algo más larga cerrada que una M400 pero comparte sección fina; la diferencia clave es que la 145 carga por cartucho o convertidor frente al émbolo Pelikan.",
+        "La Montblanc 146 (LeGrand) es la rival directa de la M800, con un grosor casi idéntico (~13,2 mm frente a ~13,1 mm), aunque más ligera atrás al no usar eje de latón.",
+        "La Montblanc 149 compite con la M1000: ambas son piezas oversize de despacho, con cuerpo algo más grueso en la 149 (15 mm) y un plumín más largo y elástico en la M1000."
+      ]
+    },
+    {
+      "id": "elegir-plumin-m1000-elasticidad-flujo",
+      "heading": "4. Cómo cambia el plumín y el flujo a medida que sube la escala",
+      "level": 2,
+      "paragraphs": [
+        "En Pelikan también cambia el carácter del plumín según la serie. Los de M400 y M600 (oro 14K) son firmes y de trazo alemán generoso: un F suele equivaler a un M japonés.",
+        "La M800 pasa a oro 18K manteniendo rigidez predecible para escritura rápida, mientras que la M1000 monta un plumín gigante de 18K notablemente blando y húmedo.",
+        "Si pasas desde plumas japonesas a una M800 o M1000, conviene bajar un grado tu punto habitual y usar papel de al menos 90 g/m²."
+      ],
+      "callout": {
+        "label": "Nota sobre el plumín M1000",
+        "text": "El plumín de la Pelikan M1000 tiene tanta elasticidad y flujo que un punto F puede escribir tan ancho como un M estándar en papeles poco satinados."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner un plumín de oro de Pelikan M400 en una M200?",
+      "answer": "Sí. Las unidades de plumín roscadas de la M200/M205 y la M400/M405 tienen exactamente el mismo paso de rosca y tamaño de alimentador, por lo que son 100 % intercambiables."
+    },
+    {
+      "question": "¿Cuál es la Pelikan más cómoda para manos medianas?",
+      "answer": "La Pelikan M600 suele ser la más equilibrada para manos medianas porque ofrece mayor diámetro y longitud que la M400 sin llegar al peso elevado del mecanismo de latón de la M800."
+    },
+    {
+      "question": "¿Qué Pelikan equivale a la Montblanc 146 LeGrand?",
+      "answer": "Por grosor de agarre, diámetro del cuerpo (~13,1 mm) y presencia en mano, la equivalencia directa de la Montblanc 146 es la Pelikan Souverän M800."
+    },
+    {
+      "question": "¿Las Pelikan M200 a M1000 usan cartuchos?",
+      "answer": "No. Toda la serie Classic M200 y Souverän M400–M1000 funciona exclusivamente mediante émbolo diferencial integrado y requiere tinta de tintero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

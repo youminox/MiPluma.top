@@ -1,0 +1,209 @@
+{
+  "id": 194,
+  "slug": "laton-cobre-titanio-acero-boligrafos-edc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Titanio vs Latón vs Acero en Bolígrafos EDC: Peso, Olor Metálico y Pátina",
+  "metaDescription": "Guía técnica sobre titanio vs laton vs acero boligrafos edc: densidad real, evolución de la pátina, olor en las manos, resistencia a caídas y recambios compatibles.",
+  "primaryKeyword": "titanio vs laton vs acero boligrafos edc",
+  "secondaryKeywords": [
+    "titanio vs laton",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre titanio vs laton vs acero boligrafos edc",
+  "amazonBrandsModels": [
+    "Kaweco Brass Sport Bolígrafo",
+    "Bastion Bolt Action"
+  ],
+  "penSpecBadge": {
+    "category": "Metalurgia aplicada a bolígrafos EDC (Everyday Carry)",
+    "fillingSystem": "Habitualmente recambios Parker G2 (ISO 12757-2), Pilot G2 o formato corto D1",
+    "nibOrRefill": "Cuerpos mecanizados CNC con mecanismo bolt-action, pulsador o giro",
+    "idealPaper": "Papel de cualquier gramaje, libretas de campo resistentes al agua y papel térmico",
+    "compatibilityAlert": "El latón y el cobre sin lacar reaccionan con el pH ácido del sudor generando pátina oscura y olor metálico en los dedos; si buscas asepsia total y ligereza en bolsillo, elige titanio grado 5 o acero 316L."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1033,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al elegir entre titanio, latón, cobre o acero inoxidable en un bolígrafo EDC, la decisión depende de tres factores físicos: peso en mano, desarrollo de pátina y reactividad con la piel. El titanio grado 5 (Ti-6Al-4V) es un 45 % más ligero que el acero, no se oxida y no deja olor metálico; el acero inoxidable ofrece gran resistencia a arañazos a menor coste; mientras que el latón y el cobre pesan mucho más, desarrollan una pátina única con el uso y dejan un ligero aroma metálico en los dedos.",
+  "comparisonTable": {
+    "caption": "Propiedades físicas y de uso diario de los cuatro metales principales en bolígrafos EDC",
+    "headers": [
+      "Propiedad",
+      "Titanio (Grado 5)",
+      "Acero Inoxidable (304/316)",
+      "Latón macizo (C360)",
+      "Cobre puro (C110)"
+    ],
+    "rows": [
+      [
+        "Densidad aproximada",
+        "4,43 g/cm³ (ligero)",
+        "7,90 g/cm³ (pesado)",
+        "8,50 g/cm³ (muy pesado)",
+        "8,96 g/cm³ (el más pesado)"
+      ],
+      [
+        "Pátina con el tiempo",
+        "Nula (mantiene su tono)",
+        "Nula (resiste corrosión)",
+        "Alta (tono dorado envejecido)",
+        "Muy rápida (marrón/rojizo oscuro)"
+      ],
+      [
+        "Olor metálico en manos",
+        "Ninguno (biocompatible)",
+        "Mínimo o nulo",
+        "Moderado (por contenido en cobre)",
+        "Marcado tras sesiones largas"
+      ],
+      [
+        "Dureza frente a golpes",
+        "Muy alta (resistente a deformación)",
+        "Alta (cuesta abollarlo)",
+        "Media (puede marcarse al caer)",
+        "Baja (metal blando, se abolla fácil)"
+      ],
+      [
+        "Coste de mecanizado",
+        "Alto (desgasta herramientas CNC)",
+        "Medio",
+        "Bajo-medio (fácil de tornear)",
+        "Medio (material blando pero caro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kaweco Brass Sport Bolígrafo",
+      "badge": "Referencia en latón vivo",
+      "bestFor": "Amantes de la pátina progresiva que buscan un bolígrafo compacto para bolsillo delantero",
+      "category": "Bolígrafo EDC de latón macizo",
+      "fillingSystem": "Recambios estándar D1 (67 mm) en tinta pastosa, gel o presurizada",
+      "nibOrTip": "Pulsador mecánico silencioso de alta precisión",
+      "priceRange": "55–70 €",
+      "keySpecs": [
+        "Cuerpo octogonal de latón sin barniz protector",
+        "Longitud ultracompacta de 105 mm y peso de ~40 g",
+        "Apto para llevar junto a llaves sin temor a roturas"
+      ],
+      "pros": [
+        "Desarrolla un envejecido dorado único en semanas",
+        "Se siente extremadamente sólido pese a su tamaño corto",
+        "Mecanismo de pulsador muy limpio sin juego lateral"
+      ],
+      "cons": [
+        "Los recambios D1 tienen menor capacidad de tinta que un Parker G2",
+        "Transfiere un ligero olor metálico típico del latón al escribir mucho rato"
+      ],
+      "analysis": "El Kaweco Brass Sport muestra por qué el latón sigue siendo el favorito en EDC. Al no llevar lacado, el roce diario oscurece las aristas creando un contraste único. Si quieres recuperar el brillo de fábrica, basta frotarlo dos minutos con limpiametales.",
+      "queryES": "kaweco brass sport boligrafo",
+      "queryUS": "Kaweco Brass Sport ballpoint pen"
+    },
+    {
+      "name": "Bastion Bolt Action (Titanio)",
+      "badge": "Referencia en titanio CNC",
+      "bestFor": "Uso diario exigente sin olor metálico, con máxima durabilidad y recambios Parker G2",
+      "category": "Bolígrafo EDC de cerrojo en titanio",
+      "fillingSystem": "Recambios Parker G2 (ISO 12757-2)",
+      "nibOrTip": "Mecanismo bolt-action en ranura J",
+      "priceRange": "55–75 €",
+      "keySpecs": [
+        "Mecanizado en titanio grado 5 (Ti-6Al-4V)",
+        "Acabado microgranallado mate resistente a marcas",
+        "Clip de bolsillo fijado con tornillería Torx"
+      ],
+      "pros": [
+        "Cero oxidación y cero olor en los dedos incluso con sudor",
+        "Mucho más ligero en mano que un modelo equivalente en acero o latón",
+        "Compatible con recambios híbridos como Schmidt EasyFlow 9000"
+      ],
+      "cons": [
+        "El titanio con acabado liso puede mostrar marcas superficiales (snail trails) con llaves",
+        "Precio superior al de versiones idénticas en acero inoxidable"
+      ],
+      "analysis": "Frente al latón o el acero, el titanio grado 5 del Bastion Bolt Action destaca en sesiones largas o climas húmedos. Pesa casi la mitad que el latón, evita la fatiga en la muñeca y mantiene un tacto neutro sin olor metálico.",
+      "queryES": "bastion bolt action titanio boligrafo",
+      "queryUS": "Bastion Bolt Action titanium pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-densidad-y-fatiga-en-mano",
+      "heading": "Densidad real y fatiga: por qué el titanio se siente tan distinto",
+      "level": 2,
+      "paragraphs": [
+        "Dos bolígrafos con el mismo diámetro de 10 mm cambian por completo al sostenerlos. El titanio tiene una densidad de 4,43 g/cm³, frente a los 7,9 g/cm³ del acero y casi 9 g/cm³ del cobre.",
+        "Un bolígrafo largo de cobre o latón supera los 55 o 65 gramos: resulta agradable para notas rápidas, pero fatiga el pulgar tras veinte minutos seguidos. El titanio ofrece solidez metálica sin penalizar la agilidad."
+      ]
+    },
+    {
+      "id": "patina-y-olor-metalico",
+      "heading": "Pátina, corrosión y el mito del olor metálico",
+      "level": 2,
+      "paragraphs": [
+        "El olor de monedas o pomos de latón no viene del metal puro, sino de la reacción entre los iones de cobre (presentes en cobre y latón) y los lípidos de la piel, generando compuestos orgánicos volátiles.",
+        "Muchos disfrutan viendo cómo el latón o el cobre oscurecen con el uso, mientras otros prefieren evitar ese aroma en los dedos. El titanio y el acero inoxidable son inertes frente al sudor y mantienen su tono original."
+      ],
+      "bullets": [
+        "Latón (cobre + zinc): pátina dorada oscura progresiva, más dura que el cobre puro.",
+        "Cobre puro: cambia de color en cuestión de días y es el que más olor deja.",
+        "Titanio y acero 316L: cero pátina natural y cero transferencia de olor."
+      ]
+    },
+    {
+      "id": "resistencia-a-caidas-y-roscas",
+      "heading": "Comportamiento ante caídas y desgaste de roscas internas",
+      "level": 2,
+      "paragraphs": [
+        "Si un bolígrafo EDC cae de punta al suelo, el cobre puro es el más vulnerable: su boquilla blanda puede deformarse y bloquear la salida del recambio.",
+        "El latón resiste mejor, aunque se marca fácil; en cambio, el acero inoxidable y el titanio grado 5 absorben golpes sin deformar las roscas. En titanio, una pizca de grasa de silicona evita la fricción seca (galling) entre roscas."
+      ],
+      "callout": {
+        "label": "Dato técnico sobre acabados",
+        "text": "Los acabados microgranallados (bead-blasted) o lavados a la piedra (stonewashed) disimulan mucho mejor los arañazos del bolsillo que el titanio o el acero pulidos a espejo."
+      }
+    },
+    {
+      "id": "cual-elegir-segun-tu-uso",
+      "heading": "Qué metal elegir según tu rutina diaria",
+      "level": 2,
+      "paragraphs": [
+        "Si escribes muchas páginas seguidas, buscas ligereza y quieres olvidarte del mantenimiento, el titanio grado 5 es la inversión más equilibrada. Si priorizas la máxima resistencia a golpes con un presupuesto más ajustado y no te importa cargar unos gramos extra en el bolsillo, el acero inoxidable 304 o 316L es imbatible.",
+        "Reserva el latón y el cobre para piezas compactas de bolsillo o si disfrutas observando cómo el metal envejece y cambia de carácter con cada mes de uso. Además, ambos metales presentan propiedades antimicrobianas naturales en su superficie sin recubrimiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El latón y el cobre manchan las manos o el bolsillo?",
+      "answer": "No suelen manchar de forma visible salvo que haya mucha humedad y sudor ácido continuado, aunque sí transfieren un olor metálico perceptible a las yemas de los dedos y pueden oscurecer ligeramente telas claras si se frotan húmedos."
+    },
+    {
+      "question": "¿Por qué los bolígrafos de titanio son más caros que los de acero o latón?",
+      "answer": "El titanio grado 5 es más caro como materia prima y, al ser mal conductor del calor y muy tenaz, desgasta las fresas y brocas CNC mucho más rápido, requiriendo velocidades de mecanizado más lentas."
+    },
+    {
+      "question": "¿Se puede quitar la pátina de un bolígrafo de latón o cobre?",
+      "answer": "Sí, en un par de minutos. Basta aplicar una pequeña cantidad de limpiametales comercial o una mezcla suave de limón y bicarbonato con un paño de microfibra y secar bien después para devolverle el brillo original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

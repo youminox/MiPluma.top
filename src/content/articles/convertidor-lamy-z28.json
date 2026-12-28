@@ -1,0 +1,275 @@
+{
+  "id": 26,
+  "slug": "convertidor-lamy-z28",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Convertidor Lamy Z28 (y Z27): Compatibilidad Exacta y Cómo Montarlo",
+  "metaDescription": "Análisis técnico de Convertidor Lamy Z28 (y Z27): especificaciones, compatibilidad de cartuchos, pros, contras y alternativas reales en Amazon (Lamy Z28.",
+  "primaryKeyword": "convertidor lamy z28 z27 diferencia",
+  "secondaryKeywords": [
+    "lamy z28",
+    "lamy z27",
+    "lamy t10",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Lamy Z28 en Amazon",
+  "amazonBrandsModels": [
+    "Lamy Z28",
+    "Lamy Z27",
+    "Lamy T10"
+  ],
+  "penSpecBadge": {
+    "category": "Convertidor de émbolo para plumas estilográficas Lamy",
+    "fillingSystem": "Émbolo roscado manual (capacidad aproximada de 0,8 ml)",
+    "nibOrRefill": "Boquilla propietaria Lamy con dos tetones laterales de fijación (Z28)",
+    "idealPaper": "Depende de la tinta embotellada elegida; recomendado desde 80 g/m²",
+    "compatibilityAlert": "El Lamy Z28 (rojo) solo encaja en Safari, AL-Star, Vista, Joy, Nexx y ABC. Para Studio, CP1, Logo, Scala o Aion necesitas el Lamy Z27 (negro)."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1651,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia clave entre el convertidor Lamy Z28 (cabezal rojo, antes llamado Z24) y el Lamy Z27 (cabezal negro, antes Z26) reside en dos pequeños tetones laterales de plástico: el Z28 los incluye para bloquearse en las ranuras de las Lamy Safari, AL-Star, Vista, Joy, Nexx y ABC, mientras que el Z27 carece de ellos para encajar en modelos cilíndricos metálicos como Studio, Scala, CP1, Logo o Aion. El Z27 sí entra en una Safari, pero el Z28 no cabe en una Studio.",
+  "comparisonTable": {
+    "caption": "Lamy Z28 frente a Lamy Z27 y cartuchos Lamy T10 en Amazon",
+    "headers": [
+      "Accesorio",
+      "Color / Identificación",
+      "Tetones laterales",
+      "Capacidad aprox.",
+      "Modelos Lamy compatibles"
+    ],
+    "rows": [
+      [
+        "Lamy Z28 (antes Z24)",
+        "Rosca roja",
+        "Sí (2 guías laterales)",
+        "0,8 ml",
+        "Safari, AL-Star, Vista, Joy, Nexx, ABC"
+      ],
+      [
+        "Lamy Z27 (antes Z26)",
+        "Rosca negra + aro metálico",
+        "No (cuerpo liso)",
+        "0,8 ml",
+        "Studio, Scala, CP1, Logo, Aion, Pur, Dialog (y Safari)"
+      ],
+      [
+        "Cartuchos Lamy T10",
+        "Caja de 5 unidades",
+        "No aplica",
+        "1,15 ml",
+        "Todas las estilográficas Lamy de cartucho"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lamy Z28",
+      "badge": "Para Safari y AL-Star",
+      "bestFor": "Usuarios de Lamy Safari, AL-Star, Vista y Joy que quieren usar tinta de tintero",
+      "category": "Convertidor de émbolo propietario",
+      "fillingSystem": "Émbolo helicoidal manual",
+      "nibOrTip": "Boca propietaria con doble guía lateral",
+      "priceRange": "5–8 € por unidad",
+      "keySpecs": [
+        "Cabezal giratorio de color rojo fácil de identificar",
+        "Dos tetones laterales que encajan en las muescas de la sección",
+        "Capacidad útil cercana a 0,8 ml de tinta",
+        "Desmontable para limpieza profunda (sujetando la camisa metálica)"
+      ],
+      "pros": [
+        "Fijación rígida sin holguras ni riesgo de soltarse por golpes",
+        "Permite usar miles de tintas de cualquier marca en tintero",
+        "Facilita enormemente el lavado del alimentador tras cambiar de color"
+      ],
+      "cons": [
+        "No encaja en modelos metálicos delgados como Lamy Studio, CP1 o Logo",
+        "Menor capacidad que un cartucho Lamy T10 desechable"
+      ],
+      "analysis": "El Lamy Z28 (antiguo Z24) es el accesorio imprescindible si ya tienes una Lamy Safari, AL-Star, Vista o Joy y quieres salir de los siete colores básicos de cartucho. Sus dos pequeños salientes laterales encajan en las ranuras de la boquilla de estas plumas, asegurando que el convertidor quede bloqueado en su posición y no gire al accionar el pistón. Aunque su capacidad de 0,8 ml es algo inferior a la de un cartucho T10, recargarlo directamente desde el tintero cuesta segundos y reduce residuos plásticos.",
+      "queryES": "Lamy Z28 convertidor",
+      "queryUS": "Lamy Z28 fountain pen converter"
+    },
+    {
+      "name": "Lamy Z27",
+      "badge": "El más polivalente",
+      "bestFor": "Lamy Studio, CP1, Scala, Logo, Aion y usuarios con varias Lamy distintas",
+      "category": "Convertidor de émbolo propietario",
+      "fillingSystem": "Émbolo helicoidal manual",
+      "nibOrTip": "Boca propietaria lisa sin salientes laterales",
+      "priceRange": "5–9 € por unidad",
+      "keySpecs": [
+        "Cabezal giratorio en color negro con anillo metálico en la base",
+        "Diseño cilíndrico liso sin tetones laterales",
+        "Misma capacidad interna (~0,8 ml) y rosca que el Z28",
+        "Compatible con prácticamente toda la gama Lamy de cartucho"
+      ],
+      "pros": [
+        "Compatible con gamas media y alta (Studio, Scala, Aion, Dialog, CP1)",
+        "Funciona también dentro de una Safari o AL-Star sin problema",
+        "Aro metálico robusto en la unión con la boquilla"
+      ],
+      "cons": [
+        "En una Safari no queda bloqueado por las guías laterales, aunque ajusta firme a presión",
+        "Suele ser un poco más difícil de encontrar en packs múltiples que el Z28"
+      ],
+      "analysis": "El Lamy Z27 (anteriormente conocido como Z26) es el hermano elegante del Z28. Al prescindir de los dos tetones plásticos laterales y sustituir el collarín plástico por un refuerzo metálico, logra entrar en los barriles más estrechos y en las secciones metálicas de modelos como la Lamy Studio, CP1, Logo, Pur, Aion o Dialog 3. Como dato práctico, si tienes tanto una Lamy Safari como una Lamy Studio en casa, comprar convertidores Z27 te sirve para ambas plumas sin limitaciones.",
+      "queryES": "Lamy Z27 convertidor",
+      "queryUS": "Lamy Z27 fountain pen converter"
+    },
+    {
+      "name": "Lamy T10",
+      "badge": "Máxima comodidad en viaje",
+      "bestFor": "Exámenes, viajes en avión y máxima autonomía sin tintero",
+      "category": "Cartuchos de tinta propietarios",
+      "fillingSystem": "Cartucho desechable (5 unidades por caja)",
+      "nibOrTip": "Boca propietaria Lamy",
+      "priceRange": "3–5 € (caja de 5) / 10–15 € (pack ahorro)",
+      "keySpecs": [
+        "Capacidad aproximada de 1,15 ml por cartucho (40 % más que el Z28)",
+        "Compatibilidad universal dentro de todas las Lamy de cartucho",
+        "Disponibles en azul real borrable, negro, azul-negro, rojo, verde, turquesa y violeta",
+        "Sellado hermético ideal para llevar repuestos en el estuche"
+      ],
+      "pros": [
+        "Mayor autonomía de escritura que cualquier convertidor Lamy",
+        "Limpieza instantánea: insertar y escribir sin mancharse los dedos",
+        "Pueden reutilizarse rellenándolos con jeringuilla de punta roma"
+      ],
+      "cons": [
+        "Gama de colores limitada frente a las tintas embotelladas",
+        "Generan residuo plástico si no se rellenan manualmente"
+      ],
+      "analysis": "Aunque el convertidor abre todo el universo de tintas embotelladas, los cartuchos Lamy T10 conservan dos ventajas objetivas: contienen cerca de 1,15 ml de tinta frente a los 0,8 ml del Z28, y permiten llevar recambios sellados en el bolsillo durante un viaje o un examen. Además, el plástico del T10 es lo bastante grueso para reutilizarse varias veces lavándolo y rellenándolo con jeringuilla si algún día necesitas esa capacidad extra con tu tinta de tintero favorita.",
+      "queryES": "Lamy T10 cartuchos tinta",
+      "queryUS": "Lamy T10 ink cartridges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-compatibilidad-lamy-z28-z27",
+      "heading": "Tabla de compatibilidad exacta: qué convertidor usa cada Lamy",
+      "paragraphs": [
+        "Lamy renombró hace unos años sus dos convertidores (el Z24 pasó a llamarse Z28 y el Z26 pasó a ser Z27) sin alterar sus dimensiones, lo que todavía genera confusión en algunas fichas antiguas de Amazon. La regla práctica es sencilla: las plumas escolares y de iniciación con cuerpo de plástico ABS o aluminio ligero usan el Z28 rojo; las gamas ejecutivas metálicas usan el Z27 negro.",
+        "Ten muy presente que la Lamy 2000 —el buque insignia de la marca— NO utiliza cartuchos ni convertidores, sino un sistema de émbolo integrado en el propio cuerpo, por lo que ni el Z28 ni el Z27 son compatibles con ella."
+      ],
+      "table": {
+        "caption": "Compatibilidad por modelo de estilográfica Lamy",
+        "headers": [
+          "Modelo Lamy",
+          "Convertidor oficial",
+          "¿Admite Z27?",
+          "¿Admite Z28?"
+        ],
+        "rows": [
+          [
+            "Lamy Safari / Vista / AL-Star",
+            "Z28 (rojo)",
+            "Sí (sin bloqueo lateral)",
+            "Sí (encaje exacto)"
+          ],
+          [
+            "Lamy Joy / Nexx / ABC",
+            "Z28 (rojo)",
+            "Sí (sin bloqueo lateral)",
+            "Sí (encaje exacto)"
+          ],
+          [
+            "Lamy Studio / Scala / Aion",
+            "Z27 (negro)",
+            "Sí (encaje exacto)",
+            "No (bloquean los tetones)"
+          ],
+          [
+            "Lamy CP1 / Logo / Pur / Dialog",
+            "Z27 (negro)",
+            "Sí (encaje exacto)",
+            "No (bloquean los tetones)"
+          ],
+          [
+            "Lamy 2000",
+            "Ninguno (émbolo interno)",
+            "No",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-montar-y-cargar-z28",
+      "heading": "Cómo montar y cargar correctamente el convertidor Lamy Z28",
+      "paragraphs": [
+        "Montar el Lamy Z28 por primera vez es muy sencillo, pero conviene asegurarse de que queda asentado hasta el fondo para evitar entradas de aire o fugas dentro del cuerpo. Primero, desenrosca el barril de tu pluma y retira el cartucho viejo o el anillo de cartón protector que Lamy incluye en las plumas nuevas.",
+        "Gira el cabezal rojo del convertidor hasta llevar el émbolo negro abajo del todo. Introduce la boca del convertidor en la parte trasera de la sección alineando los dos tetones rojos con las muescas laterales de la boquilla y presiona con firmeza hasta notar un clic suave."
+      ],
+      "bullets": [
+        "Sumerge el plumín completo en el tintero hasta cubrir el orificio respiradero y unos milímetros del borde de la sección.",
+        "Gira la rosca roja en sentido horario para subir el pistón y aspirar la tinta lentamente.",
+        "Saca la pluma, expulsa 2 o 3 gotas de vuelta al tintero y vuelve a aspirar aire hasta arriba: así eliminas el exceso acumulado en las aletas del alimentador.",
+        "Limpia la boquilla con un pañuelo de papel absorbente antes de enroscar el cuerpo."
+      ]
+    },
+    {
+      "id": "limpieza-y-lubricacion-piston",
+      "heading": "Limpieza del convertidor y truco si el émbolo se endurece",
+      "paragraphs": [
+        "Una ventaja oculta del Lamy Z28 frente a un cartucho es que funciona como una bomba de lavado excelente. Cada vez que cambies de color de tinta, sumerge el plumín en un vaso con agua tibia limpia y sube y baja el émbolo cinco o seis veces hasta que el agua salga transparente.",
+        "Con el paso de los años o tras usar tintas muy saturadas, el émbolo interno de goma negra puede perder suavidad al girar. Si ocurre, puedes desenroscar con cuidado el casquillo metálico superior (tira o gira según el lote) para limpiar el interior y aplicar una mínima gota de grasa de silicona pura en las paredes internas del tubo."
+      ],
+      "callout": {
+        "label": "Evita burbujas atrapadas",
+        "text": "Si notas que queda tinta pegada al fondo del convertidor y no baja hacia el plumín, golpea suavemente el barril con el dedo o gira un milímetro el émbolo para romper la tensión superficial."
+      }
+    },
+    {
+      "id": "merece-la-pena-frente-a-rellenar-t10",
+      "heading": "Convertidor Z28 frente a rellenar cartuchos T10 con jeringuilla",
+      "paragraphs": [
+        "Muchos aficionados dudan entre comprar el convertidor Lamy Z28 o reutilizar el cartucho Lamy T10 que viene de regalo con la pluma rellenándolo con una jeringuilla de aguja roma. Ambas opciones son válidas, pero resuelven necesidades distintas.",
+        "El cartucho T10 ofrece casi un 40 % más de tinta y resulta más barato, aunque requiere tener siempre una jeringuilla a mano y lavarlo por separado. El convertidor Z28 te permite cargar en diez segundos directamente desde cualquier frasco sin accesorios adicionales y facilita muchísimo la limpieza periódica del plumín."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de pedir tu convertidor Lamy en Amazon",
+    "paragraphs": [
+      "Lo más importante es verificar el modelo exacto de tu pluma Lamy. Si tienes una Safari, AL-Star, Vista o Joy, pide el Lamy Z28 (cabezal rojo). Si posees una Studio, CP1, Scala, Logo o Aion —o si tienes varias Lamy de distintas gamas y quieres un único modelo que encaje en todas—, elige directamente el Lamy Z27 (cabezal negro).",
+      "Comprueba también que el anuncio corresponda al producto original de Lamy fabricado en Alemania, ya que existen copias genéricas sin marca con juntas de goma que pierden estanqueidad tras pocos usos. Por apenas 6 o 7 euros, el convertidor original amortiza su coste en dos o tres recargas frente a la compra de cajas de cartuchos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el convertidor Lamy Z24 y el Z28?",
+      "answer": "Son exactamente el mismo convertidor. Lamy cambió la denominación comercial de Z24 a Z28 hace varios años, manteniendo el cabezal rojo, las guías laterales y las mismas medidas."
+    },
+    {
+      "question": "¿Puedo usar un convertidor Lamy Z27 dentro de una Lamy Safari?",
+      "answer": "Sí. El Lamy Z27 encaja por presión en la boquilla de la Lamy Safari, AL-Star, Vista y Joy sin problemas; simplemente no utiliza las dos muescas laterales de bloqueo que aprovecha el Z28."
+    },
+    {
+      "question": "¿Por qué no entra el Lamy Z28 en mi Lamy Studio o Lamy CP1?",
+      "answer": "Porque los dos tetones laterales de plástico del Z28 chocan contra el borde metálico interno de la sección en modelos como Studio, CP1, Logo o Scala. Para esas plumas es obligatorio usar el Lamy Z27."
+    },
+    {
+      "question": "¿Cuánta tinta cabe en un convertidor Lamy Z28?",
+      "answer": "Su capacidad efectiva es de aproximadamente 0,8 mililitros, algo inferior a los 1,15 mililitros de un cartucho desechable Lamy T10, pero suficiente para escribir entre 10 y 15 páginas A4 con un plumín F."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "sistemas-de-carga-plumas-estilograficas",
+    "marcas-cartucho-estandar-internacional-vs-propietario",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 59,
+  "slug": "tintas-colorante-dye-vs-pigmentadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "Tintas de Colorante (Dye) vs Pigmentadas para Estilográfica: Pros y Cuidados",
+  "metaDescription": "Guía técnica sobre tintas dye vs pigmentadas para estilográfica: diferencias químicas, resistencia al agua, mantenimiento del alimentador y modelos recomendados.",
+  "primaryKeyword": "tintas dye vs pigmentadas estilografica",
+  "secondaryKeywords": [
+    "tintas dye vs",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre tintas dye vs pigmentadas estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Química de tintas para estilográfica",
+    "fillingSystem": "Cartucho, convertidor o émbolo (evitar sacos de látex con ciertas fórmulas)",
+    "nibOrRefill": "Aptas para acero inoxidable y oro; pigmentadas requieren flujo húmedo",
+    "idealPaper": "80–100 g/m² satinado (Rhodia, Clairefontaine, Midori MD)",
+    "compatibilityAlert": "Nunca uses tinta china, acrílica ni tinta pigmentada de dibujo técnico (Rotring/Isograph) en una pluma estilográfica: contienen aglutinantes gomosos que obstruyen el alimentador de forma irreversible."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tintas de colorante (dye) disuelven sus moléculas cromáticas por completo en agua, lo que garantiza un flujo fluido, colores vibrantes y limpieza sencilla, pero las vuelve vulnerables al agua y a la luz solar. Las tintas pigmentadas para estilográfica suspenden micropartículas sólidas insolubles: ofrecen resistencia total al agua, a los rotuladores fluorescentes y al paso del tiempo, a cambio de exigir lavados periódicos cada 3 o 4 semanas para que no se sequen en el alimentador.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre tintas de colorante (dye) y tintas pigmentadas modernas",
+    "headers": [
+      "Parámetro",
+      "Tintas de colorante (Dye)",
+      "Tintas pigmentadas (Nano-pigmento)"
+    ],
+    "rows": [
+      [
+        "Estado químico",
+        "Solución homogénea en agua",
+        "Suspensión coloidal de micropartículas"
+      ],
+      [
+        "Resistencia al agua",
+        "Baja o nula (salvo fórmulas concretas)",
+        "Alta o total tras el secado"
+      ],
+      [
+        "Resistencia UV (archivo)",
+        "Moderada; tiende a decolorarse en años",
+        "Muy alta; apta para documentos legales"
+      ],
+      [
+        "Mantenimiento",
+        "Mínimo; se disuelve con agua tibia",
+        "Requiere limpieza cada 3–4 semanas"
+      ],
+      [
+        "Uso con acuarela",
+        "Se corre al pasar el pincel húmedo",
+        "No se mueve bajo aguadas ni rotulador"
+      ],
+      [
+        "Gama cromática",
+        "Inmensa, con efectos sheen y shimmer",
+        "Más limitada (negros, azules, sepias)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Platinum Carbon Black",
+      "badge": "Referencia pigmentada",
+      "bestFor": "Dibujo con acuarela, documentos permanentes y negro opaco",
+      "category": "Tinta pigmentada de archivo (60 ml)",
+      "fillingSystem": "Compatible con convertidor, émbolo y cartucho",
+      "nibOrTip": "Ideal para puntos EF, F y M en plumas bien selladas",
+      "priceRange": "20–26 €",
+      "keySpecs": [
+        "Pigmento de carbón ultrafino en suspensión acuosa estable",
+        "Negro mate intenso sin subtonos grises ni verdosos",
+        "Impermeable al agua y a rotuladores subrayadores en segundos"
+      ],
+      "pros": [
+        "Estándar indiscutible para ilustradores urbanos y urban sketching",
+        "Flujo sorprendentemente lubricado para ser una tinta de partículas",
+        "Excelente comportamiento incluso en papel poroso de cuaderno"
+      ],
+      "cons": [
+        "Deja una ligera película oscura en convertidores transparentes",
+        "No conviene olvidarla cargada durante meses en plumas sin buen cierre"
+      ],
+      "analysis": "Platinum Carbon Black demuestra que una tinta pigmentada puede fluir casi como una dye bien formulada. Su secreto radica en el tamaño nanométrico de las partículas de carbón, que atraviesan sin atascar los microcanales del alimentador siempre que el capuchón cierre herméticamente (como en las Platinum Preppy o 3776 Century). Una vez seca sobre papel de algodón, resiste pinceladas directas de acuarela sin emborronar la línea.",
+      "queryES": "Platinum Carbon Black tinta estilografica 60ml",
+      "queryUS": "Platinum Carbon Black fountain pen ink 60ml"
+    },
+    {
+      "name": "Pilot Iroshizuku Kon-Peki",
+      "badge": "Referencia colorante",
+      "bestFor": "Escritura diaria suave, sombreado y limpieza sin esfuerzo",
+      "category": "Tinta de colorante (dye) de alta fluidez (50 ml)",
+      "fillingSystem": "Apta para cualquier pluma estilográfica",
+      "nibOrTip": "Compatible con cualquier grosor, desde EF hasta Stub",
+      "priceRange": "26–34 €",
+      "keySpecs": [
+        "Colorante alcalino suave de altísima solubilidad en agua",
+        "Lubricación superior que reduce la fricción del plumín",
+        "Frasco de vidrio soplado con pocillo interno de apurado"
+      ],
+      "pros": [
+        "Arranque instantáneo y cero riesgo de obstrucción del alimentador",
+        "Se elimina de la pluma en dos enjuagues con agua del grifo",
+        "Sombreado azul cerúleo muy limpio con ligero halo rojizo en papel satinado"
+      ],
+      "cons": [
+        "Se borra por completo si cae agua o humedad sobre el papel",
+        "Precio por mililitro superior al de tintas europeas clásicas"
+      ],
+      "analysis": "En el extremo opuesto del espectro químico, Pilot Iroshizuku Kon-Peki representa la máxima expresión de las tintas de colorante. Al carecer de sólidos en suspensión, nunca se sedimenta en el depósito ni forma costras difíciles de retirar en las aletas del alimentador. Es la opción segura para plumas vintage con mecanismos delicados o para usuarios que cambian de color cada semana.",
+      "queryES": "Pilot Iroshizuku Kon-Peki tinta 50ml",
+      "queryUS": "Pilot Iroshizuku Kon-Peki fountain pen ink 50ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-quimica-colorante-pigmento",
+      "level": 2,
+      "heading": "Diferencia química: solución frente a suspensión",
+      "paragraphs": [
+        "Para entender por qué dos frascos de tinta negra se comportan de forma tan distinta en el mismo plumín, hay que mirar su estructura microscópica. En una tinta de colorante (dye), las moléculas de tinte están completamente disueltas en agua junto con humectantes y biocidas. Es análogo a disolver azúcar en agua: no hay partículas flotando que puedan decantar con el tiempo.",
+        "Las tintas pigmentadas formuladas específicamente para pluma estilográfica —como Platinum Carbon Black o la serie Sailor Nano (Kiwaguro y Seiboku)— emplean partículas sólidas microscópicas encapsuladas en un polímero dispersante. Estas partículas no se disuelven, sino que permanecen suspendidas gracias a su tamaño nanométrico y a su carga electrostática. Cuando la tinta toca la celulosa del papel, el agua se evapora o es absorbida y el pigmento queda anclado mecánicamente a las fibras."
+      ],
+      "callout": {
+        "label": "Alerta de compatibilidad",
+        "text": "Tinta pigmentada para estilográfica no es sinónimo de tinta china o tinta acrílica de caligrafía. Las tintas de dibujo con goma laca o resinas acrílicas se solidifican dentro del alimentador y destruyen la pluma."
+      }
+    },
+    {
+      "id": "ventajas-limitaciones-dye",
+      "level": 2,
+      "heading": "Cuándo elegir tintas de colorante (dye)",
+      "paragraphs": [
+        "Más del 90 % de las tintas comerciales de marcas como Waterman, Diamine, Pelikan, Herbin o Pilot pertenecen a la familia de los colorantes. Su principal virtud es la seguridad operativa: si te olvidas una pluma cargada en un cajón durante cuatro meses y la tinta se evapora, basta sumergir la boquilla en agua tibia durante unas horas para disolver el residuo seco y recuperar el flujo original.",
+        "Además, los colorantes permiten formulaciones imposibles para el pigmento, como las tintas con brillo metálico (sheen) o gran sombreado cromático. Su única debilidad estructural es la fragilidad ante la humedad: una gota de lluvia, café o sudor basta para reactivar el tinte y volver ilegible una anotación."
+      ],
+      "bullets": [
+        "Ideales para plumas antiguas con sistemas de carga difíciles de desmontar.",
+        "Seguras para usuarios esporádicos que pasan semanas sin escribir.",
+        "Aportan mayor variedad de tonos, desde pasteles hasta saturaciones intensas."
+      ]
+    },
+    {
+      "id": "ventajas-cuidados-pigmentadas",
+      "level": 2,
+      "heading": "Ventajas y cuidados de las tintas pigmentadas",
+      "paragraphs": [
+        "Las tintas de nano-pigmento nacieron para resolver la falta de permanencia del colorante sin recurrir a la acidez de las fórmulas ferrogálicas. Su pH suele ser neutro o ligeramente alcalino, por lo que no corroen plumines de acero ni atacan piezas metálicas internas. Por eso son la herramienta predilecta de arquitectos, ilustradores que trabajan con aguadas de acuarela, médicos y notarios.",
+        "El peaje a pagar es el mantenimiento disciplinado. Si una tinta pigmentada se seca por completo en las finas ranuras del alimentador, el agua por sí sola no disuelve el pigmento sólido; necesitarás una solución limpiadora específica (pen flush con amoniaco muy diluido) o un baño ultrasónico para desprender los agregados."
+      ],
+      "bullets": [
+        "Elige plumas con capuchón de cierre hermético (por ejemplo, sistema Slip & Seal de Platinum o tapas a rosca con junta tórica).",
+        "Enjuaga la pluma con agua destilada o filtrada cada 3 o 4 cargas completas.",
+        "Evita cargar tintas pigmentadas en plumas demostradoras si te molesta que el plástico transparente adquiera un ligero velo opaco."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-cambio-tinta",
+      "level": 2,
+      "heading": "Protocolo práctico de limpieza y cambio entre tipos",
+      "paragraphs": [
+        "Nunca mezcles restos de una tinta pigmentada con una tinta de colorante dentro del mismo convertidor sin haber realizado un lavado previo exhaustivo. Las diferencias de pH y los agentes dispersantes pueden reaccionar entre sí, provocando que el pigmento flocule y forme grumos dentro del depósito.",
+        "Cuando cambies de tinta pigmentada a dye, vacía el convertidor, aspira y expulsa agua tibia unas diez veces hasta que salga transparente, y deja la boquilla en remojo si notas restos en el cuello del plumín. Un truco eficaz consiste en apoyar la punta del plumín sobre papel absorbente durante diez minutos tras el lavado para extraer por capilaridad el agua residual atrapada en el alimentador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las tintas pigmentadas atascan siempre la pluma estilográfica?",
+      "answer": "No, siempre que estén etiquetadas explícitamente para pluma estilográfica (como Platinum Carbon Black o Sailor Kiwaguro) y uses la pluma con regularidad. Solo atascan el alimentador si la tinta se evapora por completo dentro de una pluma con mal cierre o tras meses de abandono."
+    },
+    {
+      "question": "¿Puedo usar subrayador fluorescente encima de una tinta de colorante?",
+      "answer": "En la mayoría de los casos, el rotulador fluorescente arrastra el colorante húmedo y mancha el texto. Para subrayar sin esperar ni emborronar la página, necesitas una tinta pigmentada o una tinta de archivo resistente al agua."
+    },
+    {
+      "question": "¿Qué tinta es mejor para empezar: dye o pigmentada?",
+      "answer": "Para empezar o para escritura cotidiana en cuadernos, conviene usar una tinta dye de flujo equilibrado como Waterman Serenity Blue o Pilot Iroshizuku. Reserva las tintas pigmentadas para cuando necesites impermeabilidad real en documentos o dibujo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 202,
+  "slug": "papel-verjurado-laid-vs-liso-caligrafia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuadernos-papel-estilografica",
+  "title": "Papel Verjurado (Laid Paper) con Estilográfica: Qué Plumines se Deslizan Mejor",
+  "metaDescription": "Cómo se comporta el papel verjurado con pluma estilográfica: por qué rascan los plumines extrafinos, qué puntos usar y comparativa frente al papel liso.",
+  "primaryKeyword": "papel verjurado pluma estilografica",
+  "secondaryKeywords": [
+    "papel verjurado pluma",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre papel verjurado pluma estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Papelería clásica y correspondencia epistolar",
+    "fillingSystem": "Compatible con tintas de flujo medio y saturación controlada",
+    "nibOrRefill": "Óptimo en plumines M (0,6 mm), B (0,8 mm) o Stub 1.1",
+    "idealPaper": "Papel verjurado de 90 a 120 g/m² con encolado interno (G. Lalo, Crown Mill)",
+    "compatibilityAlert": "Los plumines extrafinos japoneses (EF) o de aguja pueden engancharse en los surcos horizontales del verjurado y arrastrar fibras de algodón al escribir rápido."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1323,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El papel verjurado (laid paper) presenta marcas paralelas en relieve producidas por los rodillos metálicos durante su fabricación, lo que aporta un tacto clásico y fricción controlada. Para escribir con pluma estilográfica sin saltos ni enganches, los plumines que mejor se deslizan son los puntos M, B o Stub (1.1 mm) con buen flujo, mientras que los trazos EF o muy secos tienden a tropezar en los valles de la textura.",
+  "comparisonTable": {
+    "caption": "Comportamiento de distintos plumines sobre papel verjurado frente a papel satinado liso",
+    "headers": [
+      "Tipo de plumín",
+      "En papel verjurado (90–100 g/m²)",
+      "En papel satinado liso (Rhodia / Clairefontaine)"
+    ],
+    "rows": [
+      [
+        "Extrafino japonés (EF / 0,25 mm)",
+        "Sensación de rascado alto; posible arrastre de fibras",
+        "Preciso, con feedback ligero y trazo limpio"
+      ],
+      [
+        "Fino europeo (F / 0,40 mm)",
+        "Feedback agradable pero menor velocidad de trazo",
+        "Muy suave y veloz para notas largas"
+      ],
+      [
+        "Medio (M / 0,60 mm)",
+        "Deslizamiento fluido; puentea bien los surcos",
+        "Deslizamiento casi sin fricción, secado más lento"
+      ],
+      [
+        "Grueso / Stub (B / 1.1 mm)",
+        "Excelente control y absorción rápida sin deslizar de más",
+        "Máximo brillo y sheen, riesgo de borrones con la mano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bloc G. Lalo Vergé de France A4 (100 g/m² con Sobres)",
+      "badge": "Referencia clásica",
+      "bestFor": "Correspondencia formal, cartas manuscritas y pruebas con plumines M, B o Stub",
+      "category": "Papel verjurado francés con un 25 % de algodón",
+      "fillingSystem": "Apto para toda clase de tintas de pluma estilográfica",
+      "nibOrTip": "Recomendado para puntos F europeo en adelante",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Textura verjurada auténtica obtenida mediante cilindro marcador (dandy roll)",
+        "25 % de fibra de algodón que aporta cuerpo y tacto cálido",
+        "Incluye hoja pautada de guía para colocar debajo al escribir",
+        "Encolado resistente que evita el traspaso (bleeding) incluso con trazos húmedos"
+      ],
+      "pros": [
+        "Cero ramificación (feathering) gracias a su encolado tradicional francés",
+        "El secado de la tinta es bastante más rápido que en papel satinado",
+        "Aspecto ceremonial insuperable para cartas y agradecimientos"
+      ],
+      "cons": [
+        "Los plumines EF muy afilados transmiten vibración constante al cruzar las líneas",
+        "Las tintas con sheen intenso muestran menos reflejo metálico que en papel liso recubierto"
+      ],
+      "analysis": "G. Lalo Vergé de France es el estándar histórico del papel verjurado para estilográfica. A diferencia de papeles texturizados baratos de oficina que absorben la tinta como un secante y abren el trazo, su encolado interno mantiene los bordes de cada letra nítidos mientras ofrece esa fricción táctil que frena ligeramente la mano y mejora la caligrafía.",
+      "queryES": "papel g lalo verge de france a4",
+      "queryUS": "G. Lalo Verge de France A4 pad"
+    },
+    {
+      "name": "Papel Verjurado Original Crown Mill A5 (100 g/m²)",
+      "badge": "Formato epistolar",
+      "bestFor": "Escribir notas personales rápidas o correspondencia en formato compacto A5",
+      "category": "Papel verjurado belga de alta calidad",
+      "fillingSystem": "Compatible con tintas estándar y ferrogálicas suaves",
+      "nibOrTip": "Excelente con plumines M y caligráficos de cinta",
+      "priceRange": "10–15 €",
+      "keySpecs": [
+        "Textura verjurada algo más suave y uniforme que el Vergé de France",
+        "Blanco crema o marfil agradable a la vista sin blanqueadores agresivos",
+        "Gramaje de 100 g/m² apto para escribir por una cara o ambas según la tinta"
+      ],
+      "pros": [
+        "Permite usar plumines F con menos vibración que otros verjurados más marcados",
+        "Precio contenido y fácil de encontrar en blocs encolados por la cabecera",
+        "Sobres a juego disponibles para envío postal"
+      ],
+      "cons": [
+        "Menor contenido de algodón que el G. Lalo",
+        "Con tintas muy fluidas en punto B puede notarse ligero sombreado en el reverso"
+      ],
+      "analysis": "Original Crown Mill ofrece un término medio muy equilibrado entre el relieve pronunciado del verjurado tradicional y la suavidad necesaria para la escritura cotidiana. Si te gusta la estética clásica del papel rayado al trasluz pero no quieres renunciar a un punto fino europeo, este bloc belga responde con mucha nobleza.",
+      "queryES": "papel crown mill verjurado a5",
+      "queryUS": "Original Crown Mill laid paper A5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-papel-verjurado",
+      "heading": "Qué es el papel verjurado y por qué cambia la sensación del plumín",
+      "level": 2,
+      "paragraphs": [
+        "El papel verjurado (conocido en inglés como laid paper) recibe su nombre de los hilos metálicos de la malla o del rodillo marcador (dandy roll) que presionan la pulpa húmeda durante su fabricación. Esto crea un patrón visible al trasluz formado por líneas horizontales muy juntas llamadas corondeles y líneas verticales más separadas llamadas puntizones.",
+        "Al pasar la punta de una estilográfica sobre esa superficie, el iridio del plumín no recorre un plano uniforme como en el papel satinado, sino una sucesión de micro-crestas y valles. Esa geometría reduce la superficie de contacto instantáneo, aporta un control táctil muy valorado en caligrafía y acelera la absorción controlada de la tinta en la fibra."
+      ]
+    },
+    {
+      "id": "plumines-que-mejor-funcionan",
+      "heading": "Qué plumines se deslizan mejor (y cuáles debes evitar)",
+      "level": 2,
+      "paragraphs": [
+        "La regla física es sencilla: cuanto mayor es la superficie redondeada del iridio en contacto con el papel, más fácilmente puentea los valles entre corondeles sin caer en ellos. Por eso un plumín medio (M, en torno a 0,6 mm) o grueso (B, 0,8 mm) se desliza con una suavidad sedosa y constante sobre el verjurado.",
+        "También destacan los plumines Stub (1.1 mm) e itálicos suaves, ya que su punta ancha y plana apoya simultáneamente sobre varias crestas de la textura, logrando variaciones de grosor muy definidas sin que la tinta resbale sin control. Por el contrario, un plumín extrafino japonés (EF, 0,25 mm) o un plumín de aguja tiene un punto de apoyo tan estrecho que entra literalmente en cada surco, produciendo vibración sonora, saltos en los trazos ascendentes y acumulación de microfibras entre los gavilanes."
+      ],
+      "callout": {
+        "label": "Consejo de orientación",
+        "text": "Si notas demasiada fricción con un punto F en papel verjurado, prueba a girar ligeramente la hoja unos grados o escribe en sentido paralelo a las líneas principales del relieve en lugar de cruzarlas en ángulo recto."
+      }
+    },
+    {
+      "id": "verjurado-vs-liso-caligrafia",
+      "heading": "Papel verjurado frente a papel satinado liso en caligrafía y tinta",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre papel verjurado y papel satinado liso (como Rhodia, Clairefontaine o Tomoe River) depende del resultado visual y del control que busques. El papel satinado lleva un recubrimiento superficial que mantiene la tinta en la superficie durante más tiempo: eso multiplica los brillos metálicos (sheen) y el sombreado extremo, pero hace que plumines muy pulidos patinen en exceso.",
+        "El papel verjurado de calidad absorbe el disolvente de forma más equilibrada y seca en la mitad de tiempo, evitando borrones accidentales con el canto de la mano. Además, su ligera fricción ayuda a frenar los trazos rápidos en letra cursiva o itálica, aunque atenúa los efectos de sheen y puede mostrar el trazo ligeramente más ancho si la tinta es muy fluida."
+      ],
+      "bullets": [
+        "Para cartas personales, invitaciones y caligrafía formal: papel verjurado de 90–120 g/m² con punto M o Stub 1.1.",
+        "Para probar tintas con sheen, purpurina o trazos extrafinos: papel satinado liso de alta densidad.",
+        "Para plumillas flexibles de inmersión (Nikko G, Brause): el papel liso o de algodón prensado en caliente evita que los gavilanes abiertos rasguen la fibra."
+      ]
+    },
+    {
+      "id": "cuidado-encolado-gramaje",
+      "heading": "Por qué el encolado importa más que el gramaje en el verjurado",
+      "level": 2,
+      "paragraphs": [
+        "Un error común es comprar cartulinas o papeles verjurados de papelería general de 120 o 160 g/m² pensados para impresión láser o tarjetería, asumiendo que soportarán bien la pluma estilográfica. Sin embargo, muchos papeles de oficina carecen de encolado superficial adecuado para tinta líquida.",
+        "Cuando el papel verjurado no está encolado para escritura húmeda, los canales de la textura actúan como mechas capilares y provocan ramificación inmediata (feathering) a lo largo de las líneas horizontales. Busca siempre referencias pensadas específicamente para correspondencia con estilográfica, como G. Lalo, Original Crown Mill o Fabriano Medioevalis."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede escribir con plumín fino (F) en papel verjurado?",
+      "answer": "Sí, especialmente con un punto F europeo bien pulido y tinta fluida, aunque notarás más vibración y feedback que sobre papel satinado. Donde aparecen problemas reales de enganche es con puntos EF japoneses o plumines secos."
+    },
+    {
+      "question": "¿Por qué se me ramifica la tinta en un papel verjurado grueso?",
+      "answer": "Porque ese papel probablemente está formulado para impresión o tarjetería y no tiene suficiente encolado interno para tinta base agua. El grosor en gramos no garantiza resistencia al feathering; busca marcas específicas de correspondencia como G. Lalo o Crown Mill."
+    },
+    {
+      "question": "¿Qué tinta funciona mejor sobre papel verjurado?",
+      "answer": "Las tintas de flujo medio y saturación equilibrada como Waterman Serenity Blue, Pilot Iroshizuku o Pelikan 4001 ofrecen líneas nítidas y secado rápido. Las tintas extremadamente húmedas pueden ensanchar ligeramente el trazo en papeles con alto porcentaje de algodón."
+    },
+    {
+      "question": "¿Para qué sirve la hoja rayada que suele venir dentro de los blocs verjurados?",
+      "answer": "Es una pauta guía (falsilla) para colocarla justo debajo de la hoja en blanco. Como el papel verjurado tradicional suele ser liso sin renglones impresos, sus líneas oscuras se transparentan lo suficiente para mantener la escritura recta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuadernos-papel-pluma-estilografica",
+    "rhodia-webnotebook-a5",
+    "midori-md-notebook-a5",
+    "encolado-papel-sizing-vs-gramaje",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

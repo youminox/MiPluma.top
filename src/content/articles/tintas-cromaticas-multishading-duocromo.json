@@ -1,0 +1,204 @@
+{
+  "id": 260,
+  "slug": "tintas-cromaticas-multishading-duocromo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "Tintas Cromáticas y Multishading: Cómo Logran Dos Colores en un Mismo Trazo",
+  "metaDescription": "Guía práctica sobre tintas multishading cromaticas estilografica: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "tintas multishading cromaticas estilografica",
+  "secondaryKeywords": [
+    "tintas multishading cromaticas",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre tintas multishading cromaticas estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Tintas especiales de base acuosa (cromashading)",
+    "fillingSystem": "Compatibles con cartuchos recargados, convertidores y émbolos",
+    "nibOrRefill": "Rendimiento óptimo en plumines M, B, BB y Stub 1.1–1.5 mm",
+    "idealPaper": "Papel poco absorbente de 52 a 100 g/m² (Tomoe River, Midori MD, Clairefontaine)",
+    "compatibilityAlert": "Suelen ser tintas de flujo seco o medio-seco; en plumines EF muy secos pueden verse pálidas o mostrar cortes de trazo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tintas cromáticas o multishading logran mostrar dos o incluso tres tonalidades distintas dentro de un mismo trazo mediante un fenómeno de cromatografía sobre el papel: combinan colorantes hidrosolubles con distinto peso molecular y diferente velocidad de absorción. Al depositarse una gota generosa de tinta sobre un papel poco poroso, los pigmentos más ligeros migran hacia los bordes del trazo mientras los más densos se concentran en el centro o al final de cada letra.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre tipos de comportamiento cromático en tintas de estilográfica",
+    "headers": [
+      "Tipo de tinta",
+      "Mecanismo visual",
+      "Papel necesario",
+      "Plumín recomendado",
+      "Fluidez habitual"
+    ],
+    "rows": [
+      [
+        "Estándar monocromática",
+        "Un solo color uniforme en todo el trazo",
+        "Cualquiera (70–90 g/m²)",
+        "EF, F, M, B",
+        "Media a húmeda"
+      ],
+      [
+        "Shading clásico",
+        "Gradiente claro-oscuro del mismo tono",
+        "Poco absorbente (80+ g/m²)",
+        "F húmedo, M, B",
+        "Media"
+      ],
+      [
+        "Sheen (brillo metálico)",
+        "Cristalización superficial por saturación",
+        "Satinado muy cerrado",
+        "M, B, Stub",
+        "Alta saturación, secado lento"
+      ],
+      [
+        "Multishading / Duocromo",
+        "Separación de dos o más tintes distintos",
+        "Satinado o recubierto (Tomoe, Iroful)",
+        "M, B, Stub 1.1 o pincel",
+        "Seca a media-seca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sailor Manyo Haha (Tintero de 50 ml)",
+      "badge": "Referencia multishading",
+      "bestFor": "Conseguir separación azul-rosa-lavanda muy marcada en trazos anchos",
+      "category": "Tinta cromática japonesa de base acuosa",
+      "fillingSystem": "Apta para cualquier estilográfica de convertidor o émbolo",
+      "nibOrTip": "Brilla especialmente en plumines M, B, Zoom o Stub",
+      "priceRange": "22–28 €",
+      "keySpecs": [
+        "Formulación dual en tonos azul pastel, malva y gris rosado",
+        "Baja saturación intencionada para favorecer el gradiente",
+        "Frasco cuadrado de vidrio de 50 ml estable al recargar"
+      ],
+      "pros": [
+        "Efecto duocromo evidente sin necesidad de partículas de purpurina",
+        "Muy segura para alimentadores estándar al carecer de brillos sólidos",
+        "Limpieza sencilla con agua templada"
+      ],
+      "cons": [
+        "En plumines extrafinos resulta demasiado pálida para lectura prolongada",
+        "Exige papel de calidad; en folio común pierde el segundo color"
+      ],
+      "analysis": "Sailor Manyo Haha popularizó el fenómeno multishading moderno. Su mezcla de tintes cian y magenta se separa mientras permanece húmeda sobre el papel, dejando halos rosados alrededor de un núcleo celeste. Exige plumines anchos, pero resulta irrepetible para títulos y cartas.",
+      "queryES": "Sailor Manyo Haha tinta estilografica",
+      "queryUS": "Sailor Manyo Haha fountain pen ink"
+    },
+    {
+      "name": "Diamine Celadon Cat (Tintero de 30 ml / 80 ml)",
+      "badge": "Opción accesible",
+      "bestFor": "Probar el efecto duocromo con mayor legibilidad diaria y menor coste",
+      "category": "Tinta multishading inglesa",
+      "fillingSystem": "Compatible con todos los sistemas de carga de estilográfica",
+      "nibOrTip": "Rendimiento equilibrado desde punto M en adelante",
+      "priceRange": "6–14 €",
+      "keySpecs": [
+        "Base verde celadón con separación hacia gris azulado y matices malva",
+        "Flujo ligeramente más húmedo que las tintas pastel japonesas",
+        "Disponible en formato económico de 30 ml para pruebas"
+      ],
+      "pros": [
+        "Legibilidad superior en apuntes frente a tintas muy claras",
+        "Precio muy contenido por mililitro",
+        "Comportamiento noble en plumas de gama de entrada"
+      ],
+      "cons": [
+        "El contraste duocromo es más sutil que en Sailor Ink Studio 123 o Haha",
+        "El frasco plástico de 30 ml tiene boca estrecha para plumas grandes"
+      ],
+      "analysis": "Diamine Celadon Cat demuestra que no hace falta gastar mucho para disfrutar del sombreado cromático. Ofrece un verde grisáceo elegante que, en trazos generosos sobre papel satinado, revela bordes violáceos y azulados sin comprometer la lectura de páginas completas.",
+      "queryES": "Diamine Celadon Cat tinta estilografica",
+      "queryUS": "Diamine Celadon Cat fountain pen ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-cromatografia-en-papel",
+      "heading": "La química detrás del duocromo: cromatografía sobre el papel",
+      "paragraphs": [
+        "A diferencia de las tintas con brillo metálico (sheen), que dependen de una concentración extrema de colorante que cristaliza en la superficie, las tintas multishading suelen ser relativamente poco saturadas y muy acuosas. Su secreto reside en combinar dos o tres colorantes solubles con distinta afinidad por la celulosa.",
+        "Cuando el plumín deposita la tinta, esta forma un pequeño charco líquido durante un par de segundos antes de secar. En ese intervalo, el agua arrastra con mayor facilidad el tinte de moléculas más pequeñas hacia el perímetro de la letra, mientras que el segundo colorante —más pesado o con menor movilidad— permanece en el centro o se acumula donde levantas el plumín. El resultado es un trazo con núcleo de un color y halo de otro."
+      ],
+      "bullets": [
+        "Sin partículas en suspensión: no contienen mica ni purpurina, por lo que no obstruyen los canales del alimentador.",
+        "Dependencia del tiempo de secado: cuanto más tarda la tinta en penetrar, más nítida es la separación cromática.",
+        "Efecto variable: una misma tinta puede verse grisácea en papel poroso y verde-violácea en papel estucado."
+      ]
+    },
+    {
+      "id": "papel-imprescindible-para-multishading",
+      "heading": "Por qué el papel decide el 70 % del resultado cromático",
+      "paragraphs": [
+        "Si cargas una tinta multishading y escribes sobre un folio estándar de 80 g/m² de oficina, las fibras abiertas de celulosa absorberán el líquido de forma instantánea. Al no haber tiempo de reposo superficial, los tintes no llegan a separarse y obtendrás un color plano, apagado e incluso con ligero ramificado.",
+        "Para observar la transición de dos colores necesitas papeles con un encolado cerrado que mantengan la tinta en superficie de 15 a 30 segundos, como Tomoe River (52 o 68 g/m²), Midori MD, Clairefontaine Triomphe o Rhodia."
+      ],
+      "callout": {
+        "label": "Prueba rápida de papel",
+        "text": "Haz un trazo ancho con un bastoncillo de algodón sobre tu cuaderno habitual; si aparecen dos tonos en el borde del charco al secar, ese papel sirve para tintas multishading."
+      }
+    },
+    {
+      "id": "eleccion-plumin-y-flujo",
+      "heading": "Qué plumín y alimentador sacan partido a las tintas duocromo",
+      "paragraphs": [
+        "Un plumín extrafino (EF) o fino (F) europeo estándar deposita una película de tinta tan delgada que se seca casi al contacto con el papel. En esas condiciones, una tinta cromática pierde su magia y puede resultar demasiado clara para leer con comodidad.",
+        "Lo ideal es trabajar con plumines medios generosos (M), anchos (B), dobles anchos (BB) o Stub de 1.1 mm, que depositan suficiente líquido para que los pigmentos se separen. Si tu pluma tiene flujo seco, un ligero ajuste de gavilanes o un alimentador de ebonita marcará la diferencia."
+      ],
+      "bullets": [
+        "Plumines Stub 1.1 mm: maximizan la variación entre trazos finos horizontales y gruesos verticales cargados de tinta.",
+        "Plumines flexibles o pincel: crean charcos controlados ideales para mostrar halos rosas, verdes o turquesas.",
+        "Evita dejar la pluma destapada: la evaporación rápida concentra la tinta y vuelve el tono más oscuro y uniforme."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-usar-tintas-cromaticas",
+      "heading": "Errores habituales que arruinan el efecto multishading",
+      "paragraphs": [
+        "El fallo más frecuente es añadir agua destilada al tintero o convertidor pensando que así se separará mejor. Diluir en exceso reduce la tensión superficial necesaria y rompe la lubricación del alimentador, provocando escritura rasposa.",
+        "Tampoco conviene mezclar dos tintas multishading distintas en el mismo convertidor: los diferentes pH y tensioactivos pueden precipitar sólidos y arruinar el equilibrio cromático."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las tintas multishading dañan o atascan las plumas estilográficas?",
+      "answer": "No. A diferencia de las tintas shimmer con purpurina o las tintas pigmentadas resistentes al agua, las tintas cromáticas multishading están formuladas con colorantes totalmente disueltos. Se limpian con agua templada y no requieren desmontar el alimentador."
+    },
+    {
+      "question": "¿Se puede usar una tinta duocromo con un plumín F o EF?",
+      "answer": "Técnicamente funciona sin problemas de flujo si la pluma es húmeda, pero apenas apreciarás la separación de dos colores. Además, muchas tintas multishading (como Sailor Manyo Haha o Nekoyanagi) tienen baja saturación y se verán muy tenues en trazos finos."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre shading, multishading y sheen?",
+      "answer": "El shading muestra tonos claros y oscuros de un mismo color; el multishading separa dos colores distintos en el trazo mediante cromatografía; el sheen es un reflejo metálico (por ejemplo, rojo sobre tinta azul) causado por la cristalización del exceso de tinte en la superficie."
+    },
+    {
+      "question": "¿Pierden intensidad con la luz solar estas tintas?",
+      "answer": "Sí. Al estar basadas en colorantes hidrosolubles suaves y poco saturados, no tienen resistencia de archivo ni protección UV. Conviene guardar los cuadernos escritos con ellas lejos de la luz solar directa para conservar los matices originales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

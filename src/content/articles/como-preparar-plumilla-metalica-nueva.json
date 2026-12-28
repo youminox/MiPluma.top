@@ -1,0 +1,210 @@
+{
+  "id": 120,
+  "slug": "como-preparar-plumilla-metalica-nueva",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "caligrafia-lettering",
+  "title": "Cómo Preparar una Plumilla Metálica Nueva (Quitar Aceite sin Quemar el Temple)",
+  "metaDescription": "Aprende a preparar una plumilla metálica nueva de caligrafía: métodos seguros para retirar el aceite protector de fábrica sin dañar el temple del acero.",
+  "primaryKeyword": "como preparar plumilla caligrafia nueva",
+  "secondaryKeywords": [
+    "como preparar plumilla",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como preparar plumilla caligrafia nueva",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Mantenimiento de plumillas de inmersión (dip pens)",
+    "fillingSystem": "Inmersión en tintero (sin alimentador ni depósito)",
+    "nibOrRefill": "Acero al carbono o cromado (Nikko G, Zebra G, Hunt 101, Brause)",
+    "idealPaper": "Papel satinado de 90–120 g/m² para pruebas iniciales sin enganches",
+    "compatibilityAlert": "Nunca apliques llama directa ni mecheros sobre plumillas finas: destemplarás el acero y perderás la elasticidad de los gavilanes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una plumilla metálica nueva debes eliminar la fina película de aceite anticorrosivo de fábrica lavándola con agua tibia y unas gotas de lavavajillas neutro, o frotándola suavemente con pasta de dientes blanca y un cepillo suave, antes de secarla por completo con papel absorbente. Evita pasarla por la llama de un mechero, ya que el calor altera el temple del acero, vuelve frágiles los gavilanes y acorta su vida útil.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para limpiar una plumilla metálica nueva",
+    "headers": [
+      "Método",
+      "Eficacia contra el aceite",
+      "Riesgo para el acero",
+      "Tiempo estimado",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Agua tibia + lavavajillas neutro",
+        "Alta",
+        "Nulo si se seca de inmediato",
+        "1–2 minutos",
+        "Método de referencia para cualquier plumilla"
+      ],
+      [
+        "Pasta de dientes blanca (sin gel)",
+        "Muy alta (microabrasión suave)",
+        "Muy bajo",
+        "2 minutos",
+        "Ideal para plumillas cromadas muy resbaladizas"
+      ],
+      [
+        "Patata cruda (pinchar 5 minutos)",
+        "Media-alta (almidón)",
+        "Nulo",
+        "5–10 minutos",
+        "Útil sin jabón, aunque requiere aclarado posterior"
+      ],
+      [
+        "Alcohol isopropílico",
+        "Alta",
+        "Nulo",
+        "30 segundos",
+        "Rápido y sin residuos de agua en el metal"
+      ],
+      [
+        "Llama directa (mechero o vela)",
+        "Alta (quema el aceite)",
+        "Alto (destempla el metal)",
+        "5 segundos",
+        "Desaconsejado: arruina la flexibilidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zebra G Plumillas de Caligrafía (Pack de 10)",
+      "badge": "Estándar versátil",
+      "bestFor": "Caligrafía Copperplate, dibujo manga y práctica diaria con palillo",
+      "category": "Plumilla puntiaguda flexible de inmersión",
+      "fillingSystem": "Inmersión en tintero",
+      "nibOrTip": "Punta fina cromada con flexibilidad media",
+      "priceRange": "14–20 €",
+      "keySpecs": [
+        "Acabado cromado resistente a la oxidación temprana",
+        "Recubrimiento protector de fábrica que exige limpieza previa",
+        "Compatible con palillos rectos y oblicuos estándar"
+      ],
+      "pros": [
+        "Excelente equilibrio entre finura de trazo ascendente y apertura controlada",
+        "Mayor durabilidad por unidad que las plumillas sin recubrimiento",
+        "Fácil de limpiar con lavavajillas o alcohol"
+      ],
+      "cons": [
+        "Su capa protectora es algo más persistente que en una Nikko G",
+        "No encaja en plumas estilográficas convencionales"
+      ],
+      "analysis": "La Zebra G es una plumilla de referencia para trazo modulado y entintado técnico. Por su baño cromado y el aceite de fábrica, si la mojas sin prepararla, la tinta se recoge en gotas y cae de golpe. Un lavado rápido con detergente líquido basta para que cubra todo el respiradero.",
+      "queryES": "plumillas zebra g caligrafia",
+      "queryUS": "zebra g nib calligraphy"
+    },
+    {
+      "name": "Nikko G Plumillas Cromadas (Caja)",
+      "badge": "Ideal principiantes",
+      "bestFor": "Quienes buscan control firme sin abrir los gavilanes por error",
+      "category": "Plumilla puntiaguda de dureza media-firme",
+      "fillingSystem": "Inmersión en tintero",
+      "nibOrTip": "Acero japonés con punta muy pulida",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Menor sensibilidad al exceso de presión inicial",
+        "Flujo muy estable tras una limpieza suave con agua y jabón",
+        "Deslizamiento fluido sobre papeles satinados de 90–120 g/m²"
+      ],
+      "pros": [
+        "No se engancha con facilidad en los trazos ascendentes",
+        "Mantiene la punta alineada durante semanas de práctica",
+        "Acepta tanto tintas acuosas como acrílicas fluidas"
+      ],
+      "cons": [
+        "Ofrece menos contraste extremo que una Hunt 101",
+        "Requiere secado minucioso tras cada sesión para evitar óxido en la ranura"
+      ],
+      "analysis": "Si empiezas con el palillo oblicuo, la Nikko G perdona mucho mejor las variaciones de presión. Lavarla con agua tibia y lavavajillas deja la superficie lista en menos de dos minutos sin alterar el pulido original.",
+      "queryES": "plumillas nikko g caligrafia",
+      "queryUS": "nikko g calligraphy nibs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-traen-aceite-las-plumillas",
+      "level": 2,
+      "heading": "Por qué las plumillas nuevas repelen la tinta al sacarlas de la caja",
+      "paragraphs": [
+        "Las plumillas de inmersión se fabrican mediante estampado de fleje de acero al carbono o aleaciones cromadas. Antes del empaquetado, los fabricantes aplican una capa microscópica de aceite industrial para evitar la oxidación durante el almacenaje.",
+        "Ese recubrimiento es hidrófobo: al sumergir una plumilla nueva sin limpiar en tinta, la tensión superficial retrae el líquido en bolitas aisladas en lugar de formar una película continua hasta la punta, provocando trazos cortados y borrones repentinos."
+      ],
+      "callout": {
+        "label": "Señal visual inequívoca",
+        "text": "Si al mojar la plumilla la tinta se agrupa en la parte trasera del orificio respirador y deja la punta seca, todavía queda aceite protector sobre el acero."
+      }
+    },
+    {
+      "id": "metodos-seguros-limpieza",
+      "level": 2,
+      "heading": "Métodos seguros para retirar el aceite sin dañar el metal",
+      "paragraphs": [
+        "El objetivo es desengrasar la superficie sin doblar los gavilanes ni corroer el acero. El procedimiento más fiable consiste en mojar la punta en agua tibia con una gota de lavavajillas líquido neutro, frotar suavemente con las yemas de los dedos o un cepillo de cerdas blandas desde la base hacia la punta, aclarar con agua limpia y secar al instante con papel de cocina sin pelusa.",
+        "En plumillas con recubrimientos más tenaces, como algunas Brause o Zebra G, funciona muy bien aplicar una pizca de pasta de dientes blanca tradicional (no de gel), que aporta una abrasión mínima para romper la película oleosa. Otra opción rápida y sin humedad es pasar un bastoncillo humedecido en alcohol isopropílico, que disuelve la grasa y se evapora en segundos."
+      ],
+      "bullets": [
+        "Frota siempre en el sentido del eje longitudinal hacia la punta, nunca en perpendicular, para no desalinear los gavilanes.",
+        "Seca por completo el interior de la ranura central (slit) presionando suavemente el papel absorbente contra el dorso.",
+        "Si usas el método tradicional de pinchar la plumilla en una patata cruda durante cinco minutos, aclara siempre el almidón después."
+      ]
+    },
+    {
+      "id": "por-que-no-quemar-el-temple",
+      "level": 2,
+      "heading": "El mito del mechero: qué ocurre cuando quemas el temple del acero",
+      "paragraphs": [
+        "Uno de los consejos más repetidos en tutoriales antiguos consiste en pasar la plumilla un par de segundos sobre la llama de un mechero o una vela para quemar el aceite. Aunque el calor elimina la grasa, el precio técnico es demasiado alto para las plumillas modernas de caligrafía.",
+        "Las plumillas flexibles deben su capacidad de abrirse bajo presión y volver a cerrarse con precisión a un tratamiento térmico llamado temple y revenido. Al someter una punta tan fina a la llama directa, el acero supera con facilidad los 250–300 °C en décimas de segundo, pierde su estructura cristalina original y cambia de color hacia tonos azulados o violáceos. Una plumilla destemplada queda blanda o quebradiza, pierde respuesta elástica y se desgasta en pocas líneas."
+      ]
+    },
+    {
+      "id": "primer-entintado-y-conservacion",
+      "level": 2,
+      "heading": "Primer entintado, prueba en papel y conservación tras la sesión",
+      "paragraphs": [
+        "Una vez limpia y seca, monta la plumilla y sumérgela hasta cubrir el orificio respirador. Retira el exceso en el borde del tintero y realiza trazos de prueba en papel satinado (Rhodia de 80 g/m² o Clairefontaine de 90 g/m²) para comprobar el flujo.",
+        "Al terminar la sesión, limpia la tinta de inmediato con agua —o limpiador específico si usaste tinta acrílica— y sécala por completo. Guardarla húmeda o con tinta ferrogálica acelera la oxidación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar saliva para preparar una plumilla nueva?",
+      "answer": "Es un truco de emergencia habitual entre ilustradores porque las enzimas ayudan a romper parte de la grasa superficial, pero es mucho menos higiénico y menos eficaz que lavar con agua tibia y lavavajillas o alcohol isopropílico."
+    },
+    {
+      "question": "¿Qué hago si después de lavarla la tinta sigue cayendo a goterones?",
+      "answer": "Repite la limpieza con pasta de dientes blanca o alcohol isopropílico insistiendo alrededor del orificio respirador y la cara inferior de la plumilla. Si el problema persiste, verifica que la tinta no esté demasiado diluida o que no haya fibras de papel atrapadas entre los gavilanes."
+    },
+    {
+      "question": "¿Hay que preparar también los plumines de pluma estilográfica?",
+      "answer": "En una estilográfica nueva conviene realizar un primer enjuague del conjunto plumín-alimentador con agua templada y una gota mínima de lavavajillas (usando el convertidor o una pera de goma) y aclarar bien antes de entintar, pero nunca se debe desmontar ni frotar con abrasivos."
+    },
+    {
+      "question": "¿Cuánto dura una plumilla metálica de caligrafía bien cuidada?",
+      "answer": "Depende de la presión, la textura del papel y la acidez de la tinta. Una Zebra G o Nikko G sobre papel liso puede durar entre 15 y 30 horas de escritura efectiva antes de que el desgaste de la punta haga ásperos los trazos finos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sets-plumas-caligrafia",
+    "mejores-rotuladores-lettering-brush-pen",
+    "pilot-parallel-pen",
+    "lamy-joy-caligrafia",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

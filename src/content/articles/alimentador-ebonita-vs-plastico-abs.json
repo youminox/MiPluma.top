@@ -1,0 +1,198 @@
+{
+  "id": 128,
+  "slug": "alimentador-ebonita-vs-plastico-abs",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Alimentador de Ebonita vs Plástico Inyectado: Capilaridad y Flujo Real",
+  "metaDescription": "Guía práctica sobre alimentador ebonita vs plastico pluma: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "alimentador ebonita vs plastico pluma",
+  "secondaryKeywords": [
+    "alimentador ebonita vs",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre alimentador ebonita vs plastico pluma",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Ingeniería interna de estilográficas (alimentadores)",
+    "fillingSystem": "Aplica a sistemas de émbolo, vacío, convertidor y cuentagotas",
+    "nibOrRefill": "Canales capilares de 0,1 a 0,3 mm bajo el plumín",
+    "idealPaper": "Papel de 90 g/m² en adelante para flujos húmedos de ebonita",
+    "compatibilityAlert": "Nunca sumerjas un alimentador de ebonita en agua hirviendo ni lo dejes al sol directo durante días: puede decolorarse a marrón o deformarse."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1230,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El alimentador de ebonita (caucho duro vulcanizado) es naturalmente hidrofílico, lo que permite que la tinta fluya de forma más rápida, húmeda y constante hacia el plumín, especialmente en plumines flexibles o de trazo ancho. El alimentador de plástico ABS inyectado es hidrofóbico de origen y requiere tratamientos superficiales, pero ofrece una precisión milimétrica de fabricación en serie, mayor resistencia térmica y un coste mucho menor.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre alimentador de ebonita y plástico ABS inyectado",
+    "headers": [
+      "Propiedad técnica",
+      "Ebonita (caucho vulcanizado)",
+      "Plástico ABS inyectado"
+    ],
+    "rows": [
+      [
+        "Afinidad con el agua (mojabilidad)",
+        "Hidrofílica natural (excelente capilaridad)",
+        "Hidrofóbica (requiere grabado o plasma)"
+      ],
+      [
+        "Flujo habitual de tinta",
+        "Húmedo, generoso y rápido en recuperación",
+        "Controlado, estable y más contenido"
+      ],
+      [
+        "Ajuste térmico al plumín (heat-setting)",
+        "Sí, moldeable en agua caliente (~80 °C)",
+        "No (riesgo de deformación irreversible)"
+      ],
+      [
+        "Tolerancia y uniformidad de fábrica",
+        "Mecanizado (puede variar ligeramente)",
+        "Moldeado de alta precisión idéntica"
+      ],
+      [
+        "Resistencia a luz UV y agua muy caliente",
+        "Se oxida/amarillea con UV y agua prolongada",
+        "Muy estable ante luz y lavados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot Custom 743 (con alimentador compatible en ebonita aftermarket o versión FA)",
+      "badge": "Referencia de flujo",
+      "bestFor": "Comprobar cómo un plumín japonés exigente responde cuando aumenta la alimentación",
+      "category": "Estilográfica de gama alta en resina",
+      "fillingSystem": "Convertidor Pilot CON-70 de gran capacidad",
+      "nibOrTip": "Plumín de oro 14K #15 (excelente base para flujo húmedo)",
+      "priceRange": "280–340 €",
+      "keySpecs": [
+        "Plumín tamaño #15 de gran superficie de contacto con el alimentador",
+        "Sistema de carga CON-70 de 1,1 ml por pulsación",
+        "Construcción desmontable por fricción para limpieza o ajuste"
+      ],
+      "pros": [
+        "Plumín de oro con respuesta extraordinariamente suave",
+        "Admite alimentadores de ebonita de dos y tres canales de fabricantes especializados",
+        "Equilibrio clásico para sesiones largas de escritura"
+      ],
+      "cons": [
+        "El alimentador de serie sigue siendo de plástico inyectado",
+        "Precio elevado para quienes solo escriben notas breves"
+      ],
+      "analysis": "La Pilot Custom 743 ilustra perfectamente el debate entre plástico y ebonita. De fábrica monta un alimentador de plástico ABS muy bien calibrado para trazos finos y medios; sin embargo, cuando se equipa su versión flexible (FA) con un alimentador artesanal de ebonita de dos o tres canales, desaparece el temido corte de flujo ('railroading') al abrir los gavilanes.",
+      "queryES": "pilot custom 743 pluma estilografica",
+      "queryUS": "Pilot Custom 743 fountain pen"
+    },
+    {
+      "name": "Lamy 2000 (Makrolon y alimentador técnico)",
+      "badge": "Plástico de precisión",
+      "bestFor": "Ver hasta dónde llega un alimentador moderno de plástico inyectado bien diseñado",
+      "category": "Estilográfica de émbolo integrado de gama alta",
+      "fillingSystem": "Émbolo integrado en cuerpo de Makrolon",
+      "nibOrTip": "Plumín encapuchado de oro 14K rodiado",
+      "priceRange": "190–250 €",
+      "keySpecs": [
+        "Alimentador de plástico técnico con microcanales ocultos bajo la sección",
+        "Flujo generoso que rivaliza con muchos alimentadores de ebonita",
+        "Estabilidad total frente a cambios térmicos por diseño encapuchado"
+      ],
+      "pros": [
+        "Arranque instantáneo incluso tras varios días sin usar",
+        "Cero variación de calidad entre unidades gracias al moldeado alemán",
+        "Mantenimiento sencillo y larga vida útil"
+      ],
+      "cons": [
+        "No permite hacer heat-setting si se cambia el plumín por uno artesanal",
+        "El desmontaje requiere cuidar la pequeña arandela metálica del clip/embrague"
+      ],
+      "analysis": "La Lamy 2000 demuestra que el plástico inyectado, cuando cuenta con ingeniería seria detrás, no es sinónimo de flujo seco. Gracias a un diseño capilar muy depurado y a un plumín encapuchado que minimiza la evaporación, entrega tinta con una fluidez envidiable sin necesitar ebonita.",
+      "queryES": "lamy 2000 pluma estilografica",
+      "queryUS": "Lamy 2000 fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-alimentador-y-como-funciona",
+      "heading": "Qué hace realmente el alimentador bajo el plumín",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el plumín se lleva todo el protagonismo visual, el alimentador es el verdadero corazón hidráulico de una estilográfica. Cumple dos funciones simultáneas y opuestas: llevar tinta líquida hacia la punta por capilaridad y dejar entrar burbujas de aire hacia el depósito para evitar que se forme un vacío que corte la escritura.",
+        "Además, las aletas transversales que ves en la parte inferior actúan como un depósito tampón ('buffer'). Cuando el calor de tu mano dilata el aire dentro del cartucho o del cuerpo de la pluma y empuja tinta de más, esas aletas retienen el exceso por tensión superficial para que no caiga una gota sobre el papel."
+      ]
+    },
+    {
+      "id": "por-que-la-ebonita-moja-mejor-la-tinta",
+      "heading": "Por qué la ebonita tiene mejor capilaridad natural que el ABS",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia física clave está en el ángulo de contacto del agua con el material. El plástico ABS estándar es hidrofóbico: si dejas caer una gota de agua sobre plástico liso, la gota tiende a formar una bolita compacta en lugar de extenderse. Para que un alimentador de plástico transporte tinta, el fabricante debe grabar microtexturas en los canales o aplicar tratamientos químicos y de plasma.",
+        "La ebonita (caucho natural vulcanizado con azufre) presenta una superficie ligeramente más porosa a escala microscópica y más afín al agua. La tinta se adhiere a las paredes del canal y avanza con menor resistencia, logrando un flujo más húmedo y una recuperación inmediata tras trazos rápidos o variaciones de presión."
+      ],
+      "bullets": [
+        "Ventaja en plumines flexibles y musicales: suministra mayor caudal al abrir los gavilanes sin quedarse seco a mitad de trazo.",
+        "Posibilidad de heat-setting: al calentarse en agua a unos 80 °C, la ebonita se ablanda ligeramente y se adapta al contorno exacto del plumín.",
+        "Tacto y olor característico: al frotar ebonita caliente o húmeda se percibe un leve aroma a caucho y azufre."
+      ]
+    },
+    {
+      "id": "ventajas-del-plastico-abs-inyectado",
+      "heading": "Cuándo gana el plástico inyectado en precisión y fiabilidad diaria",
+      "level": 2,
+      "paragraphs": [
+        "Sería un error pensar que la ebonita es siempre superior en cualquier pluma. La ebonita se fabrica mediante torneado y fresado mecánico, un proceso más lento y caro que deja tolerancias algo mayores que un molde de inyección moderno.",
+        "Un alimentador de plástico ABS (como los de Pilot, Sailor, Pelikan o Lamy) sale del molde con aletas ultrafinas idénticas a la décima de milímetro. Eso permite crear reguladores de flujo mucho más complejos y compactos, resistir mejor los lavados frecuentes con limpiadores de plumas y evitar que el material se decolore con el paso de los años."
+      ],
+      "callout": {
+        "label": "Mito común sobre las plumas modernas",
+        "text": "Un buen alimentador de plástico ABS actual supera sin problemas a una ebonita mal mecanizada. La marca que marca la diferencia es la profundidad, limpieza y geometría del canal central, no solo el material."
+      }
+    },
+    {
+      "id": "cuidados-especificos-de-la-ebonita",
+      "heading": "Cuidados esenciales si tu pluma lleva alimentador de ebonita",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una estilográfica vintage, una pluma artesanal india o una japonesa de alta gama con alimentador de ebonita (como ciertos modelos de Platinum, Sailor King of Pen o Pilot Custom Urushi), conviene respetar dos reglas de mantenimiento.",
+        "Primero, limpia el alimentador con agua templada o a temperatura ambiente, nunca con agua hirviendo ni en baños ultrasónicos prolongados con calor, o podrías borrar la curvatura del ajuste original. Segundo, evita dejar la pluma abierta o en remojo prolongado bajo luz solar directa: la radiación UV oxida el azufre de la ebonita y vuelve el negro intenso en un tono marrón verdoso apagado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cambiar el alimentador de plástico de mi pluma por uno de ebonita?",
+      "answer": "Solo en modelos muy concretos cuyo diámetro y longitud sean estándar (por ejemplo, plumines JoWo #6, Bock #6 o Pilot #15 mediante piezas aftermarket de fabricantes como Flexible Nib Factory). En la mayoría de plumas comerciales, el alimentador es propietario y no admite sustitución directa."
+    },
+    {
+      "question": "¿Qué es el heat-setting en un alimentador de ebonita?",
+      "answer": "Es la técnica de sumergir el conjunto de plumín y alimentador de ebonita en agua caliente (unos 75–85 °C) durante 20–30 segundos y presionar ambos suavemente entre sí con un paño hasta que enfríen, eliminando cualquier hueco de aire entre el metal y la ebonita."
+    },
+    {
+      "question": "¿Por qué casi todas las plumas modernas de lujo usan plástico en vez de ebonita?",
+      "answer": "Por precisión de moldeo en serie, estabilidad dimensional ante cambios de temperatura y coste industrial. Hoy solo reservan la ebonita algunas ediciones insignia (como Pilot Custom Urushi o Sailor King of Pen) y marcas artesanales especializadas en plumines flexibles."
+    },
+    {
+      "question": "¿Un alimentador de ebonita hace que cualquier pluma escriba más grueso?",
+      "answer": "No ensancha el punto de iridio del plumín, pero al entregar un flujo ligeramente más húmedo de tinta, el trazo puede verse algo más saturado y ligeramente más ancho en papeles absorbentes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

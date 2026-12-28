@@ -1,0 +1,247 @@
+{
+  "id": 177,
+  "slug": "pelikan-jazz",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estilograficas-iniciacion",
+  "title": "Pelikan Jazz Elegance: Análisis de la Pluma Metálica Económica",
+  "metaDescription": "Análisis técnico de la pluma Pelikan Jazz Elegance: plumín de acero M, compatibilidad con cartuchos largos y convertidores, y comparativa con Waterman Allure y Parker Jotter.",
+  "primaryKeyword": "pelikan jazz pluma estilografica",
+  "secondaryKeywords": [
+    "pelikan jazz",
+    "waterman allure",
+    "parker jotter",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Pelikan Jazz en Amazon",
+  "amazonBrandsModels": [
+    "Pelikan Jazz",
+    "Waterman Allure",
+    "Parker Jotter"
+  ],
+  "penSpecBadge": {
+    "category": "Estilográfica metálica económica de iniciación",
+    "fillingSystem": "Cartucho internacional estándar (corto o largo Pelikan GTP/5) y convertidor estándar",
+    "nibOrRefill": "Plumín de acero inoxidable punto medio (M) europeo",
+    "idealPaper": "Papel de 80 a 90 g/m² (cuadernos Oxford, Clairefontaine o papel de oficina)",
+    "compatibilityAlert": "Admite cartuchos internacionales estándar cortos y largos (Pelikan 4001), pero su sección metálica lisa carece de estrías y puede resbalar si sudan los dedos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1525,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Pelikan Jazz Elegance es una de las estilográficas metálicas más económicas del mercado (entre 10 y 18 €) y cumple con soltura si buscas estética de oficina discreta, peso contenido en latón lacado y compatibilidad con cartuchos internacionales largos. Su plumín de acero en punto medio (M) escribe suave desde el primer trazo, aunque la ausencia de talla F de serie y su sección de agarre metálica completamente lisa la sitúan un paso por detrás de la Waterman Allure si prefieres trazos más finos o mayor control ergonómico.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Pelikan Jazz Elegance frente a sus rivales metálicas económicas en Amazon",
+    "headers": [
+      "Modelo",
+      "Material cuerpo / agarre",
+      "Tallas de plumín habituales",
+      "Sistema de carga",
+      "Peso aprox. con capuchón"
+    ],
+    "rows": [
+      [
+        "Pelikan Jazz Elegance",
+        "Latón lacado / sección cromada lisa",
+        "Principalmente M (europeo)",
+        "Cartucho internacional corto o largo",
+        "24–26 g"
+      ],
+      [
+        "Waterman Allure",
+        "Latón lacado / sección plástica negra",
+        "F y M",
+        "Cartucho Waterman / internacional largo",
+        "21–23 g"
+      ],
+      [
+        "Parker Jotter Estilográfica",
+        "Acero inoxidable / sección plástica",
+        "F y M",
+        "Cartucho propietario Parker Quink",
+        "19–21 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pelikan Jazz Elegance (Pluma Estilográfica)",
+      "badge": "Más económica en latón",
+      "bestFor": "Regalo corporativo asequible, notas de oficina y quienes quieren cuerpo metálico por menos de 20 €",
+      "category": "Estilográfica metálica de iniciación",
+      "fillingSystem": "Cartucho internacional estándar corto/largo o convertidor estándar",
+      "nibOrTip": "Plumín de acero inoxidable punto M",
+      "priceRange": "10–18 €",
+      "keySpecs": [
+        "Cuerpo de latón lacado en acabado perlado o mate",
+        "Clip curvo clásico Pelikan con resorte integrado",
+        "Capuchón a presión firme",
+        "Compatible con cartuchos Pelikan 4001 GTP/5 largos"
+      ],
+      "pros": [
+        "Precio muy competitivo para una pluma construida en metal",
+        "Admite cartuchos largos internacionales sin problemas de espacio",
+        "Clip con resorte funcional que no se deforma en bolsillos"
+      ],
+      "cons": [
+        "Sección de agarre cromada y lisa que puede resbalar en sesiones largas",
+        "Escasa variedad de puntos de fábrica (casi siempre punto M)"
+      ],
+      "analysis": "La Pelikan Jazz Elegance destaca por ofrecer una presencia visual superior a su precio real. Su cuerpo de latón lacado aporta un peso cercano a los 25 gramos que transmite solidez frente a plumas escolares de plástico, mientras que su plumín de acero M desliza con fluidez usando tinta Pelikan 4001 azul real.",
+      "queryES": "pelikan jazz elegance pluma estilografica",
+      "queryUS": "pelikan jazz elegance fountain pen"
+    },
+    {
+      "name": "Waterman Allure (Pluma Estilográfica)",
+      "badge": "Mejor alternativa en punto F",
+      "bestFor": "Estudiantes y opositores que prefieren trazo fino y agarre menos resbaladizo",
+      "category": "Estilográfica metálica económica",
+      "fillingSystem": "Cartucho Waterman largo o internacional estándar",
+      "nibOrTip": "Plumín de acero en punto F o M",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Cuerpo metálico esbelto de latón lacado",
+        "Sección de agarre en resina negra mate",
+        "Disponibilidad habitual en punto Fino (F)",
+        "Incluye cartucho largo azul de fábrica"
+      ],
+      "pros": [
+        "La sección plástica ofrece mejor agarre que el cromo pulido",
+        "Disponible fácilmente en punto F para letra pequeña",
+        "Flujo muy regular sobre papel convencional de 80 g/m²"
+      ],
+      "cons": [
+        "Capuchón algo flojo al postear en la parte trasera en algunas unidades",
+        "El lacado de colores claros puede marcarse si roza con llaves"
+      ],
+      "analysis": "La Waterman Allure compite en el mismo escalón de precio que la Pelikan Jazz, pero resuelve el punto débil más evidente de esta última: cambia la boquilla metálica resbaladiza por una sección de plástico mate y permite elegir punto F, algo muy valorado para tomar apuntes rápidos.",
+      "queryES": "waterman allure pluma estilografica",
+      "queryUS": "waterman allure fountain pen"
+    },
+    {
+      "name": "Parker Jotter Estilográfica (Acero Inoxidable)",
+      "badge": "Diseño icónico más estrecho",
+      "bestFor": "Quienes ya usan el bolígrafo Parker Jotter y buscan una pluma resistente a golpes",
+      "category": "Estilográfica compacta de acero",
+      "fillingSystem": "Cartucho propietario Parker Quink o convertidor Parker",
+      "nibOrTip": "Plumín de acero inoxidable (F o M)",
+      "priceRange": "20–30 €",
+      "keySpecs": [
+        "Barril en acero inoxidable cepillado sin laca que pueda saltar",
+        "Clip de flecha clásico de gran rigidez",
+        "Perfil muy delgado (alrededor de 9,5 mm)",
+        "Cierre de capuchón con clic nítido"
+      ],
+      "pros": [
+        "Acero cepillado prácticamente indestructible frente a arañazos",
+        "Muy ligera y manejable para llevar en agendas pequeñas",
+        "Plumín rígido fiable para escribir rápido"
+      ],
+      "cons": [
+        "Solo acepta cartuchos y convertidores propietarios de Parker",
+        "Demasiado delgada para manos grandes en sesiones prolongadas"
+      ],
+      "analysis": "La Parker Jotter estilográfica apuesta por el acero cepillado desnudo en lugar del latón pintado de la Pelikan Jazz. Su perfil es más fino y su resistencia a los roces diarios es mayor, aunque obliga a comprar cartuchos Parker en lugar de utilizar el estándar internacional universal.",
+      "queryES": "parker jotter pluma estilografica",
+      "queryUS": "parker jotter fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-metalica-y-ergonomia",
+      "heading": "Construcción metálica, lacado y ergonomía de la Pelikan Jazz Elegance",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la serie escolar Pelikan Twist o Pelikano, fabricadas en plástico, la Jazz Elegance apuesta por un cuerpo de latón lacado que ronda los 25 gramos con el capuchón puesto y unos 17 gramos al escribir sin postear. Ese reparto de peso la hace sentir como una pluma de escritorio seria pese a costar menos de veinte euros.",
+        "El clip curvo en forma de pico de pelícano incorpora un pequeño muelle interno que facilita sujetarla al bolsillo de la camisa o a la cubierta de un cuaderno sin forzar el metal. No obstante, su mayor compromiso ergonómico está en la sección de agarre: es metálica, cromada y completamente lisa, por lo que si tienes dedos húmedos o sujetas la pluma muy cerca del plumín puedes notar cierto deslizamiento."
+      ],
+      "bullets": [
+        "Acabado lacado en tonos sobrios (negro, blanco perlado, azul petróleo, plata) aptos para entorno laboral.",
+        "Capuchón a presión con cierre firme que evita que se suelte en la mochila.",
+        "El capuchón se puede postear atrás, aunque añade peso en la cola y eleva el centro de gravedad."
+      ]
+    },
+    {
+      "id": "comportamiento-plumin-acero-m",
+      "heading": "Comportamiento del plumín M de acero y flujo con tintas Pelikan 4001",
+      "level": 2,
+      "paragraphs": [
+        "La Pelikan Jazz Elegance se comercializa de manera generalizada con un plumín de acero inoxidable en punto medio (M). Al tratarse de un fabricante alemán, su trazo M es ligeramente más ancho y húmedo que un equivalente japonés, situándose en torno a los 0,55 milímetros reales dependiendo de la absorción del papel.",
+        "Combinada con los cartuchos Pelikan 4001 (una tinta intencionadamente seca y equilibrada), la pluma arranca a la primera sin necesidad de presionar y ofrece un deslizamiento limpio. Si decides cargarla con tintas muy fluidas como Iroshizuku o Diamine, conviene utilizar papel de al menos 90 g/m² para evitar ramificaciones en papel de fotocopiadora."
+      ],
+      "callout": {
+        "label": "Nota sobre el punto de fábrica",
+        "text": "Aunque en catálogos antiguos existieron variantes puntuales, la inmensa mayoría de las Pelikan Jazz Elegance vendidas en Amazon España montan únicamente plumín M."
+      }
+    },
+    {
+      "id": "compatibilidad-cartuchos-y-convertidores",
+      "heading": "Compatibilidad de cartuchos largos y convertidores en su barril",
+      "level": 2,
+      "paragraphs": [
+        "Una gran ventaja práctica de la Pelikan Jazz frente a modelos de Parker, Lamy o Pilot es su adherencia estricta al estándar internacional. Esto significa que puedes utilizar tanto cartuchos cortos universales de cualquier marca como cartuchos largos Pelikan 4001 GTP/5, que duplican la autonomía de escritura.",
+        "El barril metálico es lo bastante largo y ancho en su interior como para alojar sin roces un convertidor internacional estándar (como el propio Pelikan C499 o un Schmidt K5). Si vas a usar tintero en casa, invertir unos cinco euros en un convertidor te permitirá probar decenas de tintas económicas sin depender de cartuchos desechables."
+      ]
+    },
+    {
+      "id": "pelikan-jazz-vs-waterman-allure-vs-parker-jotter",
+      "heading": "Pelikan Jazz frente a Waterman Allure y Parker Jotter Estilográfica",
+      "level": 2,
+      "paragraphs": [
+        "En la franja de los 12 a 28 euros, los tres modelos más comparados en Amazon son la Pelikan Jazz Elegance, la Waterman Allure y la Parker Jotter. Si priorizas el presupuesto mínimo y un aspecto clásico de oficina con clip articulado, la Pelikan Jazz ofrece la mejor relación entre acabado metálico y precio.",
+        "Sin embargo, si escribes con letra pequeña, llenas márgenes estrechos o pasas más de media hora seguida tomando apuntes, la Waterman Allure en punto F aporta un agarre plástico mucho más estable y menos resbaladizo. Por su parte, la Parker Jotter en acero cepillado aguanta mejor los golpes en estuches compartidos con llaves o reglas, a cambio de exigir cartuchos propietarios."
+      ]
+    },
+    {
+      "id": "puntos-debiles-uso-diario",
+      "heading": "Puntos débiles reales tras semanas de uso diario",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna pluma económica es perfecta y en la Pelikan Jazz conviene tener presentes tres limitaciones antes de comprar. La primera es la ya mencionada sección cromada: con los meses, si no se seca tras limpiar tinta del plumín, pueden quedar huellas visibles. La segunda es la rigidez absoluta del plumín de acero, que no busca variación de trazo sino resistencia al uso rápido.",
+        "Por último, el lacado exterior, aunque correcto para su rango de precio, puede astillarse si cae sobre suelo cerámico o convive suelta junto a objetos metálicos. Guardarla en una funda sencilla alargará mucho su aspecto original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar la Pelikan Jazz Elegance (y cuándo elegir otra)",
+    "paragraphs": [
+      "Compra la Pelikan Jazz Elegance si quieres gastar entre 10 y 18 euros en una pluma estilográfica de metal elegante, compatible con cartuchos largos Pelikan 4001 y con un trazo M suave para firmas, diarios o notas en papel de calidad media.",
+      "Elige en cambio la Waterman Allure (punto F) si tienes letra pequeña o prefieres una sección de agarre de plástico mate que no resbale.",
+      "Opta por la Lamy Safari o la Kaweco Classic Sport si valoras la ergonomía guiada o un cuerpo plástico ligero que soporte caídas sin marcar la laca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Pelikan Jazz Elegance admite convertidor para usar tinta de tintero?",
+      "answer": "Sí. Su boquilla y su barril aceptan convertidores de formato internacional estándar, como el Pelikan C499 o los modelos Schmidt K2/K5, permitiendo cargar cualquier tinta apta para pluma estilográfica."
+    },
+    {
+      "question": "¿Se pueden usar cartuchos largos en la Pelikan Jazz?",
+      "answer": "Sí, admite perfectamente los cartuchos largos Pelikan 4001 GTP/5 y otros cartuchos largos de estándar internacional, además de los cartuchos cortos universales."
+    },
+    {
+      "question": "¿Qué grosor de trazo tiene el plumín de la Pelikan Jazz?",
+      "answer": "Se vende de forma estándar con plumín de acero inoxidable en tamaño M (medio europeo), que produce un trazo fluido y ligeramente grueso, ideal para escritura normal o grande."
+    },
+    {
+      "question": "¿Es buena opción para regalar a alguien que nunca ha usado pluma?",
+      "answer": "Sí, siempre que no le moleste el agarre metálico liso. Al usar cartuchos universales y un plumín M muy tolerante con el ángulo de escritura, resulta fácil de usar desde el primer día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

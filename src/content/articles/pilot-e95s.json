@@ -1,0 +1,277 @@
+{
+  "id": 167,
+  "slug": "pilot-e95s",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estilograficas-lujo-coleccion",
+  "title": "Pilot E95s (Elite 95S): Análisis de la Pluma de Bolsillo con Oro 14k",
+  "metaDescription": "Análisis técnico de la Pilot E95s (Elite 95S): plumín integrado de oro 14k, ergonomía de bolsillo, compatibilidad con CON-40 y alternativas en Amazon.",
+  "primaryKeyword": "pilot e95s elite 95s analisis",
+  "secondaryKeywords": [
+    "pilot e95s",
+    "kaweco brass sport",
+    "pilot custom 74",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Reseña comercial profunda del modelo Pilot E95s en Amazon",
+  "amazonBrandsModels": [
+    "Pilot E95s",
+    "Kaweco Brass Sport",
+    "Pilot Custom 74"
+  ],
+  "penSpecBadge": {
+    "category": "Estilográfica de bolsillo de gama alta",
+    "fillingSystem": "Propietario Pilot: cartuchos IC-50 / IC-100 o convertidor CON-40",
+    "nibOrRefill": "Plumín integrado (inlaid) de oro macizo de 14k (EF, F, M)",
+    "idealPaper": "80–100 g/m² satinado (Midori MD, Tomoe River, Rhodia)",
+    "compatibilityAlert": "NO admite el convertidor Pilot CON-70 ni cartuchos estándar internacionales. Por la longitud reducida del barril, solo acepta convertidor CON-40 o cartuchos Pilot."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1606,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Pilot E95s (comercializada como Elite 95S en Japón) es una de las mejores estilográficas de bolsillo con plumín de oro de 14k por debajo de 160 €. Cerrada mide solo 119 mm, pero al colocar su largo capuchón detrás alcanza el tamaño de una pluma completa con apenas 17 gramos de peso. Su punto débil es la escasa capacidad del convertidor CON-40, algo fácilmente resoluble recargando cartuchos Pilot.",
+  "comparisonTable": {
+    "caption": "Pilot E95s frente a sus competidoras de bolsillo y gama oro de acceso",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Plumín",
+      "Longitud cerrada / posteada",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Pilot E95s (Elite 95S)",
+        "Resina acrílica y aluminio",
+        "Oro 14k integrado (EF, F, M)",
+        "119 mm / 147 mm",
+        "130–165 €"
+      ],
+      [
+        "Pilot Custom 74",
+        "Resina acrílica",
+        "Oro 14k #5 estándar",
+        "143 mm / 159 mm",
+        "145–185 €"
+      ],
+      [
+        "Kaweco Brass Sport",
+        "Latón macizo",
+        "Acero Bock 060",
+        "105 mm / 133 mm",
+        "70–90 €"
+      ],
+      [
+        "Sailor Pro Gear Slim",
+        "Resina PMMA",
+        "Oro 14k H-MF / F",
+        "124 mm / 142 mm",
+        "140–180 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pilot E95s (Elite 95S)",
+      "badge": "Modelo analizado",
+      "bestFor": "Escritura diaria portátil con la suavidad y rebote de un plumín de oro 14k",
+      "category": "Estilográfica de bolsillo con plumín de oro",
+      "fillingSystem": "Cartuchos Pilot o convertidor Pilot CON-40",
+      "nibOrTip": "Oro 14k integrado (EF, F, M)",
+      "priceRange": "130–165 €",
+      "keySpecs": [
+        "Diseño de 'pluma larga-corta' (long-short): 119 mm cerrada y 147 mm posteada",
+        "Plumín de oro 14k pegado al perfil de la boquilla sin escalones",
+        "Peso ultraligero de 17 g totales (10 g sin capuchón)",
+        "Capuchón a presión silencioso con clip con muelle articulado"
+      ],
+      "pros": [
+        "Suavidad extraordinaria del plumín de oro con ligera amortiguación elástica",
+        "Cero roscas o escalones molestos bajo los dedos gracias al diseño continuo",
+        "Estética retro japonesa inconfundible en burdeos/marfil o negro/dorado"
+      ],
+      "cons": [
+        "El convertidor CON-40 tiene muy poca capacidad de tinta (~0,4 ml)",
+        "El capuchón a presión depende del ajuste interno con los años si se fuerza"
+      ],
+      "analysis": "Inspirada en la Pilot Elite de los años sesenta, la E95s resuelve el formato de bolsillo sin sacrificar ergonomía. Al postear el capuchón de aluminio sobre el barril de resina, parece una estilográfica completa. Su plumín de oro 14k aporta un punto dulce generoso y ligera elasticidad frente a cualquier plumín de acero.",
+      "queryES": "Pilot E95s Elite 95s pluma estilografica",
+      "queryUS": "Pilot E95s fountain pen"
+    },
+    {
+      "name": "Pilot Custom 74",
+      "badge": "Alternativa de tamaño completo",
+      "bestFor": "Quienes prefieren cuerpo de tamaño estándar y gran capacidad con CON-70",
+      "category": "Estilográfica clásica de gama alta",
+      "fillingSystem": "Cartuchos Pilot o convertidor CON-70 (1,1 ml)",
+      "nibOrTip": "Oro 14k #5 (amplia variedad de grosores)",
+      "priceRange": "145–185 €",
+      "keySpecs": [
+        "Barril completo de resina acrílica con cierre a rosca",
+        "Admite el convertidor de pulsación CON-70 de 1,1 ml",
+        "Disponible en versiones translúcidas y negras clásicas"
+      ],
+      "pros": [
+        "Casi el triple de autonomía de tinta que la E95s con convertidor",
+        "Mayor abanico de plumines especiales (SF, SFM, SM, BB)",
+        "Capuchón a rosca muy seguro para evitar evaporación"
+      ],
+      "cons": [
+        "Menos compacta para llevar en el bolsillo del pantalón",
+        "Diseño más convencional frente a la personalidad retro de la E95s"
+      ],
+      "analysis": "La Pilot Custom 74 cuesta casi lo mismo y monta oro de 14k, pero sigue el formato clásico de escritorio. Si priorizas autonomía mediante el convertidor CON-70 y capuchón a rosca, es la alternativa lógica.",
+      "queryES": "Pilot Custom 74 pluma estilografica",
+      "queryUS": "Pilot Custom 74 fountain pen"
+    },
+    {
+      "name": "Kaweco Brass Sport",
+      "badge": "Alternativa indestructible",
+      "bestFor": "Transporte diario exigente (EDC) sin preocuparse por golpes o caídas",
+      "category": "Estilográfica de bolsillo en metal macizo",
+      "fillingSystem": "Cartucho estándar internacional corto o mini convertidor Kaweco",
+      "nibOrTip": "Acero inoxidable Bock 060 intercambiable",
+      "priceRange": "70–90 €",
+      "keySpecs": [
+        "Construcción mecanizada en latón macizo que desarrolla pátina natural",
+        "Cierre de capuchón a rosca imposible de abrir en el bolsillo",
+        "Peso contundente de 44 g"
+      ],
+      "pros": [
+        "Prácticamente irrompible frente a llaves o caídas",
+        "Acepta cartuchos estándar internacionales fáciles de encontrar",
+        "Plumines roscados muy fáciles de sustituir"
+      ],
+      "cons": [
+        "Plumín de acero mucho más rígido y menos refinado que el oro 14k de Pilot",
+        "Peso elevado que puede fatigar en textos muy largos"
+      ],
+      "analysis": "Mientras la Pilot E95s es ligera y elegante para camisa o cuaderno, la Kaweco Brass Sport es una herramienta de latón macizo. Es más económica y resistente a golpes, pero el oro 14k de la Pilot ofrece una suavidad muy superior.",
+      "queryES": "Kaweco Brass Sport pluma estilografica",
+      "queryUS": "Kaweco Brass Sport fountain pen"
+    },
+    {
+      "name": "Sailor Pro Gear Slim",
+      "badge": "Rival con retroalimentación",
+      "bestFor": "Amantes del tacto preciso con ligero feedback tipo lápiz afilado",
+      "category": "Estilográfica compacta de oro 14k",
+      "fillingSystem": "Cartuchos Sailor o convertidor propietario Sailor",
+      "nibOrTip": "Oro 14k Sailor con marcado feedback controlado",
+      "priceRange": "140–180 €",
+      "keySpecs": [
+        "Cuerpo compacto de resina PMMA con remates planos",
+        "Plumín de oro 14k tallado para ofrecer precisión milimétrica",
+        "Amplia gama de colores y ediciones especiales"
+      ],
+      "pros": [
+        "Control excepcional del trazo en escritura pequeña o kanjis/números",
+        "Construcción impecable con capuchón a rosca",
+        "Convertidor Sailor ligeramente más capaz que el CON-40"
+      ],
+      "cons": [
+        "El feedback característico de Sailor puede parecer áspero si buscas deslizamiento mantecoso",
+        "Cuerpo corto si se usa sin postear"
+      ],
+      "analysis": "La Sailor Pro Gear Slim compite directamente en precio con la E95s en plumas compactas con oro de 14k. La diferencia clave está en el tacto: Pilot ofrece un deslizamiento sedoso y húmedo, mientras Sailor aporta una vibración táctil precisa tipo portaminas.",
+      "queryES": "Sailor Pro Gear Slim pluma estilografica",
+      "queryUS": "Sailor Pro Gear Slim fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-long-short-pilot-e95s",
+      "heading": "Arquitectura Long-Short: Cómo Funciona la Geometría de la E95s",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo definitorio de la Pilot E95s es la proporción entre un capuchón largo de aluminio cepillado y un barril corto de resina acrílica. Cerrada mide 119 mm, pero al postear el capuchón alcanza 147 mm y se transforma en una pluma completa con agarre amplio.",
+        "Sin roscas en la boquilla, los dedos apoyan sobre una superficie continua. Pesa apenas 17 gramos totales, permitiendo escribir páginas enteras sin fatiga trasera, a diferencia de las plumas de bolsillo metálicas."
+      ],
+      "bullets": [
+        "Longitud cerrada: 119 mm — cabe en bolsillos pequeños o fundas de agenda A6.",
+        "Longitud sin capuchón: 105 mm — apta solo para notas breves si no se postea.",
+        "Longitud posteada: 147 mm — diámetro de agarre de ~10,8 mm muy cómodo."
+      ]
+    },
+    {
+      "id": "plumin-oro-14k-integrado",
+      "heading": "El Plumín Integrado de Oro 14k: Trazos EF, F y M",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los plumines estándar encajados por fricción, el plumín de la Pilot E95s va adherido al perfil superior de la boquilla en forma de punta de flecha estilizada. Esta geometría alarga visualmente la pieza y ofrece una respuesta ligeramente elástica bajo presión moderada, suavizando la escritura sin llegar a ser un plumín flexible de caligrafía.",
+        "Como ocurre en toda la gama Pilot japonesa, los grosores son más finos que los equivalentes europeos. El punto EF traza líneas ultrafinas (~0,25 mm) ideales para anotaciones densas, el F se sitúa en torno a 0,32 mm con un flujo sorprendentemente húmedo para su tamaño, y el M ronda los 0,50 mm, ofreciendo una sensación sumamente sedosa sobre papel satinado."
+      ],
+      "callout": {
+        "label": "Nota sobre el nombre del modelo",
+        "text": "Pilot E95s es la denominación comercial para Europa y América, mientras que Elite 95S es el nombre del mismo modelo en el mercado japonés (donde el capuchón luce la inscripción 'Elite' en lugar de la letra 'E'). Mecánica y plumín son idénticos."
+      }
+    },
+    {
+      "id": "sistema-carga-con40-vs-cartuchos",
+      "heading": "Sistema de Carga: El Límite del CON-40 y la Solución Práctica",
+      "level": 2,
+      "paragraphs": [
+        "Por su barril acortado, la Pilot E95s no tiene espacio interno para alojar el popular convertidor CON-70 de Pilot. El único convertidor compatible es el Pilot CON-40, un modelo de rosca con cuatro pequeñas bolas metálicas agitadoras que, en la práctica, apenas permite aspirar unos 0,4 ml de tinta y cuesta llenar por completo sin dejar una burbuja de aire.",
+        "Muchos usuarios experimentados prefieren conservar el cartucho Pilot IC-50 incluido y recargarlo con una jeringuilla de punta roma. De este modo se aprovechan los 0,9 ml íntegros del cartucho —más del doble de autonomía que con el CON-40— manteniendo la libertad de usar cualquier tinta de tintero, incluida la gama Pilot Iroshizuku."
+      ]
+    },
+    {
+      "id": "comparativa-e95s-alternativas-oro",
+      "heading": "Pilot E95s frente a Custom 74, Sailor Pro Gear Slim y Kaweco Brass Sport",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas tu primer plumín de oro 14k japonés alrededor de 150 €, la comparación inevitable es con la Pilot Custom 74 y la Sailor Pro Gear Slim. La Custom 74 ofrece mayor capacidad de tinta y cuerpo tradicional con rosca, mientras que la Sailor aporta un tacto más firme y con ligera resistencia acústica. La E95s destaca por su ligereza extrema, la comodidad de su agarre sin roscas y la rapidez de apertura mediante capuchón a presión.",
+        "Frente a plumas de bolsillo metálicas como la Kaweco Brass Sport, la Pilot es menos resistente a los golpes si la llevas suelta con llaves, pero ofrece un salto abismal en suavidad de plumín y ergonomía para escritura continua."
+      ]
+    },
+    {
+      "id": "cuidados-capuchon-limpieza",
+      "heading": "Cuidados del Capuchón a Presión y Limpieza del Alimentador",
+      "level": 2,
+      "paragraphs": [
+        "El capuchón desliza sobre lengüetas internas que generan fricción suave. Para no marcar la resina del barril, apoya el capuchón detrás sin apretar con fuerza.",
+        "Al ir adherido a la boquilla, nunca intentes extraer el plumín tirando de él. Limpia la boquilla con una pera de goma y agua templada entre cambios de tinta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Qué Acabado y Punto Elegir en la Pilot E95s",
+    "paragraphs": [
+      "La versión Burdeos con capuchón Champán/Marfil (Burgundy & Ivory) es la más emblemática y la que mejor disimula las microhuellas en el cuerpo acrílico, mientras que la edición Negra con detalles dorados ofrece un perfil más discreto para entorno formal. Ambas comparten exactamente el mismo plumín de oro 14k.",
+      "Si escribes sobre papel estándar de oficina o agendas con poco gramaje, elige el punto Fino (F). Si utilizas cuadernos de calidad (Midori MD, Rhodia, Tomoe River) y quieres sentir al máximo la suavidad y el brillo de la tinta Iroshizuku, el punto Medio (M) saca todo el potencial de este plumín."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Pilot E95s y Pilot Elite 95S?",
+      "answer": "Es exactamente la misma pluma fabricada en Japón. La única diferencia estética es el grabado del capuchón: 'E' en la versión occidental (E95s) y 'Elite' en la versión del mercado doméstico japonés (Elite 95S)."
+    },
+    {
+      "question": "¿Cabe el convertidor Pilot CON-70 en la Pilot E95s?",
+      "answer": "No. El barril de la E95s es demasiado corto para el CON-70. Solo admite el convertidor Pilot CON-40 o cartuchos propietarios Pilot (IC-50 / IC-100)."
+    },
+    {
+      "question": "¿Se puede escribir con la Pilot E95s sin poner el capuchón detrás?",
+      "answer": "Para apuntar un teléfono o una firma rápida sí, pero con 105 mm sin capuchón resulta demasiado corta para sesiones largas. Su diseño está pensado específicamente para usarse con el capuchón posteado detrás."
+    },
+    {
+      "question": "¿Cómo talla el plumín de la Pilot E95s frente a marcas europeas?",
+      "answer": "Talla más fino, siguiendo el estándar japonés. El punto M de la Pilot E95s equivale aproximadamente a un F europeo (como Lamy o Waterman), y el F japonés es más fino que un EF europeo habitual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-lujo",
+    "lamy-2000",
+    "twsbi-eco",
+    "pelikan-souveran-m800",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

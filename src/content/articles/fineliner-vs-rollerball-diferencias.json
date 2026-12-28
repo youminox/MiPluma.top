@@ -1,0 +1,194 @@
+{
+  "id": 210,
+  "slug": "fineliner-vs-rollerball-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "boligrafos-rollerballs-premium",
+  "title": "Fineliner de Fibra vs Rollerball de Bola: Precisión, Desgaste y Recambios",
+  "metaDescription": "Diferencia entre fineliner y rollerball: mecanismo de punta, flujo de tinta, desgaste en papel rugoso, compatibilidad de recambios y usos ideales.",
+  "primaryKeyword": "diferencia entre fineliner y rollerball",
+  "secondaryKeywords": [
+    "diferencia entre fineliner",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre diferencia entre fineliner y rollerball",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Comparativa técnica de puntas (fibra vs bola)",
+    "fillingSystem": "Tinta base agua o pigmentada en depósito de fieltro (fineliner) o tubo líquido/gel (rollerball)",
+    "nibOrRefill": "Punta de fibra sintética/POM (0,05–1,0 mm) frente a bola de carburo de tungsteno (0,38–1,0 mm)",
+    "idealPaper": "Papel satinado de 80 a 100 g/m² para prolongar la vida útil de la punta de fibra",
+    "compatibilityAlert": "Algunos cuerpos europeos (como Lamy o Montblanc) admiten indistintamente su recambio de rollerball o de fineliner, pero las dimensiones no son universales entre marcas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1136,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia fundamental entre un fineliner y un rollerball reside en la física de su punta: el fineliner utiliza una punta rígida de fibra sintética o plástico poroso (POM) que deposita tinta por capilaridad directa sin piezas móviles, ofreciendo un trazo uniforme y sin deslizamiento lateral; el rollerball emplea una bola giratoria de carburo de tungsteno o cerámica que dosifica tinta líquida o gel mediante rodadura, logrando mayor suavidad en escritura rápida y mejor resistencia al desgaste por presión.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre fineliner de fibra y rollerball de bola",
+    "headers": [
+      "Parámetro técnico",
+      "Fineliner (punta de fibra/POM)",
+      "Rollerball (bola giratoria)"
+    ],
+    "rows": [
+      [
+        "Mecanismo de entrega",
+        "Capilaridad directa a través de canales porosos",
+        "Rodadura mecánica de esfera en alojamiento"
+      ],
+      [
+        "Sensación sobre el papel",
+        "Ligero feedback táctil, control milimétrico",
+        "Deslizamiento fluido con mínima fricción"
+      ],
+      [
+        "Resistencia a la presión",
+        "Media-baja (la fibra se abre o aplasta)",
+        "Alta (la bola soporta carga vertical)"
+      ],
+      [
+        "Comportamiento con regla",
+        "Excelente en modelos con collarín metálico",
+        "Bueno, aunque puede acumular tinta en el borde"
+      ],
+      [
+        "Tiempo de secado habitual",
+        "Muy rápido (1–3 segundos)",
+        "Medio (3–7 segundos según flujo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sakura Pigma Micron (Set de grosores 005 a 08)",
+      "badge": "Estándar en fineliner",
+      "bestFor": "Dibujo técnico, bocetos con regla, caligrafía fina y archivo documental",
+      "category": "Fineliner desechable de tinta pigmentada",
+      "fillingSystem": "Depósito interno de fieltro sellado (no recargable)",
+      "nibOrTip": "Punta de fibra/poliacetal con collarín metálico protector",
+      "priceRange": "12–18 € (pack)",
+      "keySpecs": [
+        "Tinta Pigma de archivo resistente al agua y a la decoloración UV",
+        "Calibres precisos desde 0,20 mm (005) hasta 0,50 mm (08)",
+        "No traspasa papeles de 80 g/m² en trazos normales"
+      ],
+      "pros": [
+        "Trazo negro mate muy denso y estable desde el primer milímetro",
+        "Secado casi instantáneo apto para zurdos y acuarela posterior",
+        "Collarín largo ideal para usar con plantillas y escuadras"
+      ],
+      "cons": [
+        "La punta fina (005/01) se dobla si escribes con mano pesada",
+        "No admite recambios; al agotarse se sustituye la unidad"
+      ],
+      "analysis": "El Sakura Pigma Micron ejemplifica las virtudes del fineliner técnico puro. Su tinta pigmentada base agua queda fijada sobre la celulosa sin expandirse en exceso, permitiendo líneas limpias bajo rotuladores de alcohol o acuarelas.",
+      "queryES": "Sakura Pigma Micron set fineliner",
+      "queryUS": "Sakura Pigma Micron fineliner pen set"
+    },
+    {
+      "name": "Uni-ball Vision Elite UB-200 (Rollerball 0.8 mm)",
+      "badge": "Referencia en rollerball",
+      "bestFor": "Escritura continua de apuntes, firmas y viajes en avión",
+      "category": "Rollerball de tinta líquida directa",
+      "fillingSystem": "Sistema de flujo regulado por láminas (Airplane Safe)",
+      "nibOrTip": "Bola de carburo de tungsteno de 0,8 mm",
+      "priceRange": "10–15 € (pack)",
+      "keySpecs": [
+        "Tinta Super Ink pigmentada resistente al agua y disolventes",
+        "Válvula compensadora de presión para evitar fugas en cabina",
+        "Visor de nivel de tinta en el cuerpo"
+      ],
+      "pros": [
+        "Deslizamiento sumamente suave sin saltos ni interrupciones",
+        "Soporta escritura rápida y ángulos inclinados sin rascar",
+        "Tinta permanente válida para documentos oficiales"
+      ],
+      "cons": [
+        "Necesita papel de al menos 80–90 g/m² para evitar ramificación (feathering)",
+        "El trazo de 0,8 mm tarda unos segundos más en secar que un fineliner"
+      ],
+      "analysis": "Frente a la rigidez controlada del fineliner, el Vision Elite demuestra por qué el rollerball domina las sesiones largas de escritura manual: la bola reduce la fricción y reparte tinta líquida de forma constante sin exigir precisión postural.",
+      "queryES": "Uniball Vision Elite rollerball",
+      "queryUS": "Uni-ball Vision Elite rollerball pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-punta-fibra-vs-bola",
+      "heading": "Anatomía de la punta: capilaridad de fibra frente a rodadura",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos instrumentos comparten tintas fluidas de base acuosa —mucho más líquidas que la pasta aceitosa de un bolígrafo convencional—, la pieza que toca el papel determina toda la experiencia de escritura. Un fineliner monta una punta cilíndrica o cónica fabricada en fibras sintéticas prensadas o polímero acetal (POM) perforado por microcanales. La tinta desciende desde un depósito de fieltro interno por pura atracción capilar.",
+        "El rollerball, en cambio, encierra una diminuta esfera metálica o cerámica dentro de un casquillo cónico. Al mover el instrumento sobre el papel, la bola gira y arrastra una película continua de tinta líquida hacia la superficie. Esa rotación elimina el rozamiento seco característico de la fibra y permite variar ligeramente el ángulo de ataque sin perder continuidad."
+      ],
+      "callout": {
+        "label": "Dato técnico de taller",
+        "text": "Una punta de fibra de 0,3 mm ofrece exactamente el mismo grosor desde el primer trazo si mantienes la mano ligera, pero en papel verjurado o reciclado pierde su geometría en pocos días por abrasión."
+      }
+    },
+    {
+      "id": "desgaste-presion-y-papel",
+      "heading": "Desgaste, presión de escritura y comportamiento sobre el papel",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil del fineliner es la presión excesiva. Quienes están acostumbrados a apretar un bolígrafo de pasta contra el cuaderno suelen aplastar las fibras del fineliner en cuestión de horas: la punta se achata, el trazo se ensancha de 0,4 mm a 0,7 mm y el flujo se vuelve irregular. Además, escribir con el instrumento muy tumbado desgasta un lateral del cono y genera rasgado.",
+        "El rollerball tolera mucha más carga vertical porque la esfera transmite el esfuerzo al alojamiento metálico. A cambio, deposita un volumen de tinta superior en cada milímetro recorrido. En papeles porosos o de bajo gramaje (70 g/m²), esa abundancia líquida provoca ramificación lateral y traspaso al reverso, fenómenos mucho más contenidos en un fineliner."
+      ],
+      "bullets": [
+        "Si escribes rápido y tomas apuntes extensos durante horas, el rollerball reduce la fatiga en los dedos.",
+        "Si dibujas esquemas, trabajas en cuadrículas pequeñas o anotas márgenes de libros, el fineliner mantiene la línea nítida.",
+        "Si eres zurdo y arrastras la mano sobre lo recién escrito, el fineliner seca antes y minimiza los borrones."
+      ]
+    },
+    {
+      "id": "recambios-y-compatibilidad-premium",
+      "heading": "Recambios en instrumentos premium: ¿son intercambiables?",
+      "level": 2,
+      "paragraphs": [
+        "En la gama desechable cada modelo es un sistema cerrado, pero en bolígrafos y rollerballs metálicos de marcas europeas existe una convergencia muy práctica. Fabricantes como Montblanc, Lamy o Schmidt comercializan recambios de fineliner con exactamente la misma longitud, diámetro y rosca que sus recambios de rollerball.",
+        "Por ejemplo, un Lamy Tipo o un Lamy Swift acepta el recambio M66 (rollerball) y también admite adaptaciones de fibra en formato equivalente; en Montblanc ocurre lo mismo entre el rollerball estándar y su recambio fineliner con punta amortiguada por muelle. No obstante, siempre conviene verificar si el capuchón sella herméticamente: un fineliner sin capuchón estanco se seca mucho antes que un rollerball."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-uno",
+      "heading": "Criterio de elección según uso real",
+      "level": 2,
+      "paragraphs": [
+        "No existe un ganador absoluto porque resuelven necesidades distintas. El fineliner brilla en entornos donde priman la geometría constante, el contraste inmediato y la compatibilidad con reglas o rotuladores: arquitectura, bullet journal, ilustración y corrección de textos.",
+        "El rollerball es la alternativa natural cuando buscas la fluidez de una pluma estilográfica sin preocuparte por plumines, convertidores ni limpieza periódica. Para redactar cartas, firmar contratos o escribir diarios personales en papel de 90 g/m², su deslizamiento resulta insuperable frente a la fibra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un fineliner dura menos que un rollerball?",
+      "answer": "En términos de distancia escrita y resistencia mecánica, sí: la punta de fibra suele deformarse antes de agotar el depósito si se aplica presión, mientras que la bola de carburo de tungsteno de un rollerball soporta toda la vida útil del recambio sin cambiar de grosor."
+    },
+    {
+      "question": "¿Puedo poner un recambio de fineliner en cualquier rollerball?",
+      "answer": "Solo en modelos cuyo estándar coincida en longitud, diámetro del cuello y rosca trasera (como ocurre en formatos Euro/Schmidt 6040 frente a 5888 o en líneas concretas de Montblanc). En rollerballs retráctiles sin capuchón sellado, el fineliner se secará en pocos días."
+    },
+    {
+      "question": "¿Cuál traspasa menos el papel de cuaderno estándar?",
+      "answer": "El fineliner de calibre fino (0,2 a 0,4 mm) traspasa menos porque deposita un caudal menor de tinta y seca casi al instante antes de penetrar en las fibras del reverso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boligrafos-lujo-regalo",
+    "mejores-rollerballs-ejecutivos",
+    "parker-jotter-boligrafo",
+    "cross-classic-century",
+    "mejores-sets-plumas-caligrafia"
+  ]
+}

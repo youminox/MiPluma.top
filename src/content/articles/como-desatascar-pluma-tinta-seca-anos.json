@@ -1,0 +1,193 @@
+{
+  "id": 56,
+  "slug": "como-desatascar-pluma-tinta-seca-anos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estuches-mantenimiento-accesorios",
+  "title": "Cómo Desatascar una Pluma Estilográfica con Tinta Seca de Años sin Romperla",
+  "metaDescription": "Guía práctica sobre como desatascar pluma estilografica tinta seca: explicación directa, tabla técnica, errores habituales y consejos de escritura fina.",
+  "primaryKeyword": "como desatascar pluma estilografica tinta seca",
+  "secondaryKeywords": [
+    "como desatascar pluma",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre como desatascar pluma estilografica tinta seca",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Recuperación de plumas olvidadas",
+    "fillingSystem": "Apto para modernas y clásicas (con cautela en vintage)",
+    "nibOrRefill": "Rehidratación progresiva de alimentador y capuchón",
+    "idealPaper": "No aplicable (fase previa a la escritura)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1175,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desatascar una pluma estilográfica con tinta seca de años sin dañarla, la clave es la paciencia y la rehidratación progresiva: retira el cartucho viejo o comprueba si el émbolo está bloqueado sin forzarlo, sumerge únicamente la sección del plumín y alimentador en agua destilada tibia durante 24 a 48 horas (cambiando el agua cuando se tiña) y utiliza después una pera de goma o limpiador específico hasta que los canales capilares vuelvan a quedar libres.",
+  "comparisonTable": {
+    "caption": "Nivel de atasco y protocolo seguro según los síntomas observados",
+    "headers": [
+      "Síntoma o problema",
+      "Causa probable",
+      "Acción recomendada",
+      "Qué evitar siempre"
+    ],
+    "rows": [
+      [
+        "Capuchón pegado al cuerpo",
+        "Tinta evaporada en la rosca o boquilla",
+        "Envolver con paño húmedo tibio 15–30 min",
+        "Usar alicates o hacer palanca brusca"
+      ],
+      [
+        "Émbolo duro o atascado",
+        "Tinta cristalizada tras el pistón",
+        "Remojar la punta 48 h y dejar entrar agua",
+        "Forzar el culote: parte el vástago interno"
+      ],
+      [
+        "Plumín limpio por fuera pero no escribe",
+        "Costra seca en el canal capilar interno",
+        "Remojo prolongado + pen flush / ultrasonidos",
+        "Rascar el canal con agujas o cúter"
+      ],
+      [
+        "Pluma antigua de ebonita o celuloide",
+        "Tinta seca sobre materiales sensibles",
+        "Remojar solo la punta, nunca sumergir el barril",
+        "Remojos largos en agua caliente o amoníaco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rohrer & Klingner Reiniger Limpiador para Estilográficas",
+      "badge": "Eficaz contra tinta reseca",
+      "bestFor": "Disolver costras de tinta pigmentada, ferrogálica o seca de años",
+      "category": "Solución desincrustante específica",
+      "fillingSystem": "Compatible con alimentadores plásticos y plumines de acero/oro",
+      "nibOrTip": "Solución acuosa tensioactiva de acción rápida",
+      "priceRange": "8–13 €",
+      "keySpecs": [
+        "Frasco de 45 ml con boca ancha para introducir la boquilla",
+        "Diseñado específicamente para tintas resistentes al agua",
+        "Actúa en minutos sobre residuos antiguos cristalizados"
+      ],
+      "pros": [
+        "Deshace tapones que el agua destilada tarda días en ablandar",
+        "Muy útil tras rescatar plumas con tintas documentales o negras densas",
+        "Fácil de aclarar posteriormente con agua limpia"
+      ],
+      "cons": [
+        "No debe dejarse días enteros en contacto con metales antiguos chapados",
+        "Conviene evitarlo en plumas vintage de celuloide o caseína"
+      ],
+      "analysis": "Cuando el agua destilada deja de teñirse pero la pluma sigue sin fluir, queda una película endurecida en el alimentador. El Reiniger de Rohrer & Klingner rompe aglutinantes secos de tintas complejas sin recurrir a disolventes peligrosos.",
+      "queryES": "Rohrer Klingner Reiniger limpiador pluma",
+      "queryUS": "Rohrer Klingner Reiniger pen cleaner"
+    },
+    {
+      "name": "Limpiador Ultrasónico Digital 600 ml",
+      "badge": "Solución profesional en casa",
+      "bestFor": "Desincrustar alimentadores sellados y plumas heredadas muy obstruidas",
+      "category": "Equipo de limpieza por cavitación",
+      "fillingSystem": "Para secciones desmontadas de metal o plástico moderno",
+      "nibOrTip": "Cesta plástica protectora y cubeta de acero inoxidable",
+      "priceRange": "32–48 €",
+      "keySpecs": [
+        "Frecuencia ultrasónica de ~40–42 kHz para microburbujas de cavitación",
+        "Temporizador digital con ciclos cortos de 3 minutos",
+        "Cesta interior que evita el roce directo del plumín con el metal"
+      ],
+      "pros": [
+        "Expulsa partículas de tinta seca desde zonas inaccesibles del alimentador",
+        "Ahorra días de remojo en plumas modernas rescatadas de cajones",
+        "Sirve también para limpiar gafas, relojes y boquillas metálicas"
+      ],
+      "cons": [
+        "Prohibido meter plumas antiguas de ebonita, celuloide o laca urushi",
+        "La vibración puede soltar chapados ya deteriorados o agrietados"
+      ],
+      "analysis": "Un limpiador ultrasónico doméstico usado en ciclos breves de tres minutos con agua destilada logra lo que ningún chorro manual consigue: la cavitación desprende la tinta petrificada en el interior del alimentador sin doblar las aletas ni forzar el plumín.",
+      "queryES": "limpiador ultrasonico digital 600 ml gafas plumas",
+      "queryUS": "ultrasonic cleaner 600ml fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evaluacion-inicial-sin-forzar",
+      "heading": "Paso 1: Inspección inicial y por qué nunca debes forzar piezas",
+      "paragraphs": [
+        "Cuando encuentras una pluma olvidada en un cajón durante cinco o diez años, la tinta ha perdido toda su agua y ha actuado como un pegamento sólido dentro de las roscas, el émbolo y el alimentador. El error que destruye más plumas heredadas es intentar desenroscar el barril o girar el émbolo a la fuerza.",
+        "Si el capuchón o el barril no ceden con los dedos, detente. Envuelve la unión con un paño húmedo tibio durante 20 minutos para ablandar el residuo seco en la rosca. En modelos de émbolo, nunca gires el culote con resistencia: partirás el vástago interno."
+      ],
+      "bullets": [
+        "Retira el cartucho seco si sale sin esfuerzo; si está pegado, remoja primero.",
+        "Identifica si la pluma es moderna (resina, ABS, metal) o antigua (ebonita, celuloide).",
+        "No intentes extraer el plumín y el alimentador en seco: romperás las aletas plásticas."
+      ]
+    },
+    {
+      "id": "remojo-progresivo-agua",
+      "heading": "Paso 2: Rehidratación progresiva en agua destilada",
+      "paragraphs": [
+        "Coloca la sección delantera (boquilla con el plumín y el alimentador) boca abajo dentro de un vaso pequeño con agua destilada tibia, de forma que el líquido cubra todo el plumín y llegue justo hasta el borde de la boquilla sin sumergir mecanismos traseros ni barriles antiguos.",
+        "Verás cómo en pocos minutos empiezan a caer volutas de tinta oscura al fondo del vaso. Cambia el agua cada 6 u 8 horas y mantén el remojo entre 24 y 48 horas si llevaba años seca. En plumas de émbolo atascadas, tras un día de remojo suele entrar algo de agua en la cámara; prueba entonces muy suavemente si el culote empieza a girar sin resistencia."
+      ],
+      "callout": {
+        "label": "Precaución con materiales vintage",
+        "text": "Si rescatas una pluma anterior a 1960 de ebonita negra o celuloide jaspeado, no sumerjas el cuerpo completo: la ebonita se decolora a tono verdoso-marrón con el agua y el celuloide puede deformarse."
+      }
+    },
+    {
+      "id": "lavado-presion-y-ultrasonidos",
+      "heading": "Paso 3: Arrastre del canal capilar y uso de limpiadores",
+      "paragraphs": [
+        "Una vez que el agua del vaso deje de teñirse, acopla una pera de goma en la parte trasera de la boquilla y bombea agua limpia con presión firme pero controlada. Si la boquilla sigue obstruida o el agua apenas gotea por el plumín, recurre a una solución limpiadora comercial (pen flush) o a una mezcla casera muy suave con una gota de jabón neutro.",
+        "En plumas modernas de resina o acero muy rebeldes, un ciclo de 3 minutos en un limpiador ultrasónico con agua destilada suele expulsar los últimos grumos del colector. Apoya siempre la pieza dentro de la cesta plástica del aparato para que el plumín no vibre contra la cubeta metálica."
+      ]
+    },
+    {
+      "id": "galga-y-prueba-escritura",
+      "heading": "Paso 4: Limpieza de la rendija del plumín y prueba final",
+      "paragraphs": [
+        "A veces el alimentador está limpio pero la rendija entre los gavilanes conserva pigmento o fibras secas. Desliza suavemente una galga de latón fina (brass shim de 0,05 mm) desde el respiradero hacia la punta.",
+        "Seca la pluma sobre papel absorbente toda la noche y cárgala con una tinta fluida y segura (como Waterman Serenity Blue) para comprobar el arranque."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una aguja o un alfiler para desatascar la rendija del plumín?",
+      "answer": "No. El acero de una aguja es más duro que el oro y puede rayar o separar de forma irreversible los gavilanes y el canal plástico del alimentador. Usa únicamente láminas finas de latón (brass shims) o película fotográfica fina."
+    },
+    {
+      "question": "¿Sirve el vinagre o el amoníaco para tinta seca de muchos años?",
+      "answer": "El vinagre puede corroer piezas metálicas y chapados. Una solución muy diluida de amoníaco (1 parte por 9 de agua destilada) se usa en ciertos talleres para tintas modernas, pero está prohibida en aluminio (como Lamy AL-Star) y en plumas vintage."
+    },
+    {
+      "question": "¿Qué hago si el cartucho antiguo se ha quedado pegado dentro del barril?",
+      "answer": "No tires con alicates ni pinzas metálicas hasta comprobar que no está soldado por tinta seca. Remoja la zona abierta en agua tibia para ablandar la boca del cartucho y extráelo girando suavemente con unas pinzas de punta protegida."
+    },
+    {
+      "question": "¿Cuánto tiempo puedo dejar una pluma en remojo?",
+      "answer": "En plumas modernas de resina acrílica o ABS con plumín de acero u oro, puedes dejar solo la boquilla en agua destilada entre 24 y 72 horas sin riesgo. En plumas antiguas o con partes de latón visto, limita el remojo a ratos cortos de 15–30 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-estuches-cuero-plumas-estilograficas",
+    "cajas-vitrina-coleccion-plumas",
+    "kits-limpieza-mantenimiento-estilograficas",
+    "como-limpiar-pluma-estilografica-paso-a-paso",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": 263,
+  "slug": "lamy-safari-vs-lamy-al-star",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "estilograficas-iniciacion",
+  "title": "Lamy Safari vs Lamy Al-Star: ¿Vale la Pena Pagar por el Aluminio?",
+  "metaDescription": "Comparativa Lamy Safari vs Lamy Al-Star: plumín, sistema de carga, ergonomía, recambios y precio en Amazon España y USA/Latam con veredicto claro.",
+  "primaryKeyword": "lamy safari vs lamy al star",
+  "secondaryKeywords": [
+    "lamy safari",
+    "lamy al-star",
+    "amazon espana",
+    "comparativa plumas"
+  ],
+  "searchIntentSummary": "Comparativa directa de decisión entre Lamy Safari y Lamy Al-Star",
+  "amazonBrandsModels": [
+    "Lamy Safari",
+    "Lamy Al-Star"
+  ],
+  "penSpecBadge": {
+    "category": "Comparativa de estilográficas de iniciación y uso diario",
+    "fillingSystem": "Cartucho Lamy T10 y convertidor Lamy Z28 en ambas",
+    "nibOrRefill": "Plumín Lamy Z50 de acero inoxidable intercambiable (EF, F, M, B, LH, Stub)",
+    "idealPaper": "80 g/m² para EF/F; 90 g/m² en adelante para M, B o Stub 1.1",
+    "compatibilityAlert": "Aunque comparten plumín y convertidor, las roscas del barril de la Safari y la Al-Star no siempre intercambian bien por el grosor distinto de sus paredes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1466,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Lamy Safari y la Lamy Al-Star escriben exactamente igual porque comparten el mismo plumín Z50, el mismo alimentador y el mismo convertidor Z28. Pagar la diferencia por la Lamy Al-Star solo merece la pena si prefieres el tacto frío y ligeramente más ancho del aluminio anodizado junto a su sección de agarre translúcida; para trote diario, resistencia a arañazos y mejor relación calidad-precio, la Lamy Safari de plástico ABS sigue siendo superior.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Lamy Safari vs Lamy Al-Star",
+    "headers": [
+      "Especificación",
+      "Lamy Safari",
+      "Lamy Al-Star",
+      "Ganador práctico"
+    ],
+    "rows": [
+      [
+        "Material del cuerpo y capuchón",
+        "Plástico ABS (tipo Lego)",
+        "Aluminio anodizado",
+        "Safari en resistencia; Al-Star en estética"
+      ],
+      [
+        "Peso total (con cartucho)",
+        "17 g (10 g sin capuchón)",
+        "22 g (12 g sin capuchón)",
+        "Empate según preferencia"
+      ],
+      [
+        "Sección de agarre",
+        "ABS sólido (mate o brillante)",
+        "Plástico translúcido ahumado",
+        "Safari mate por mejor tracción"
+      ],
+      [
+        "Diámetro del barril",
+        "~12 mm",
+        "~12,7 mm (ligeramente más gruesa)",
+        "Al-Star para manos grandes"
+      ],
+      [
+        "Plumín y alimentador",
+        "Lamy Z50 idéntico",
+        "Lamy Z50 idéntico",
+        "Empate técnico total"
+      ],
+      [
+        "Resistencia a golpes y rayaduras",
+        "Muy alta (disimula arañazos)",
+        "Media (se abolla o raya al metal)",
+        "Lamy Safari"
+      ],
+      [
+        "Precio habitual",
+        "20–26 €",
+        "30–40 €",
+        "Lamy Safari"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lamy Safari (Plástico ABS)",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Uso diario intensivo, mochilas, estudiantes y primera estilográfica fiable",
+      "category": "Estilográfica de iniciación en ABS",
+      "fillingSystem": "Cartucho Lamy T10 (incluido) o convertidor Z28",
+      "nibOrTip": "Acero Lamy Z50 (EF, F, M, B, LH)",
+      "priceRange": "20–26 €",
+      "keySpecs": [
+        "Cuerpo en polímero ABS prácticamente indestructible",
+        "Peso ligero de 17 gramos que no fatiga en sesiones de estudio",
+        "Clip metálico cromado o lacado en negro de gran sujeción",
+        "Disponible en acabados mate de alta adherencia (Charcoal/Umbra)"
+      ],
+      "pros": [
+        "Resiste caídas y roces dentro del estuche sin abolladuras",
+        "Cuesta entre 10 y 15 € menos que la Al-Star escribiendo exactamente igual",
+        "La versión mate no resbala aunque te suden los dedos"
+      ],
+      "cons": [
+        "Tacto plástico menos formal en entornos ejecutivos",
+        "El convertidor Z28 suele comprarse aparte"
+      ],
+      "analysis": "La Lamy Safari lleva décadas siendo el estándar de batalla por un motivo claro: su plástico ABS aguanta golpes que marcarían cualquier cuerpo metálico. En mano es ágil y, especialmente en sus acabados mate, ofrece una sujeción más firme que la sección brillante de la Al-Star.",
+      "queryES": "Lamy Safari pluma estilografica",
+      "queryUS": "Lamy Safari fountain pen"
+    },
+    {
+      "name": "Lamy Al-Star (Aluminio anodizado)",
+      "badge": "Acabado metálico",
+      "bestFor": "Quienes buscan estética metálica profesional y un cuerpo levemente más grueso",
+      "category": "Estilográfica de cuerpo metálico ligero",
+      "fillingSystem": "Cartucho Lamy T10 o convertidor Z28",
+      "nibOrTip": "Acero Lamy Z50 (EF, F, M, B)",
+      "priceRange": "30–40 €",
+      "keySpecs": [
+        "Barril y capuchón de aluminio anodizado en tonos metálicos",
+        "Sección de agarre triangular en plástico ahumado translúcido",
+        "Diámetro ligeramente mayor para acomodar las paredes de aluminio",
+        "Peso contenido de 22 gramos, más ligera que las plumas de latón"
+      ],
+      "pros": [
+        "Aspecto más sobrio y elegante sobre una mesa de oficina",
+        "La boquilla translúcida permite ver el nivel de tinta en el alimentador",
+        "Cuerpo algo más ancho, cómodo si la Safari te resulta delgada"
+      ],
+      "cons": [
+        "El aluminio fino puede abollarse si cae de punta o de canto al suelo",
+        "Los arañazos dejan ver el aluminio plateado bajo el anodizado de color"
+      ],
+      "analysis": "La Lamy Al-Star no es una pluma pesada de latón; su aluminio es fino y apenas añade 5 gramos respecto a la Safari. Su verdadero atractivo está en la sensación fresca del metal al cogerla, sus colores anodizados y ese medio milímetro extra de grosor en el barril que algunos usuarios encuentran más natural.",
+      "queryES": "Lamy Al-Star pluma estilografica",
+      "queryUS": "Lamy Al-Star fountain pen"
+    },
+    {
+      "name": "Convertidor Lamy Z28 (Rojo, para Safari y Al-Star)",
+      "badge": "Accesorio esencial",
+      "bestFor": "Usar tinta de tintero en cualquiera de las dos plumas",
+      "category": "Convertidor de émbolo propietario Lamy",
+      "fillingSystem": "Émbolo roscado de 0,8 ml con tetones de bloqueo",
+      "nibOrTip": "Compatible con Safari, Al-Star, Vista y Lx",
+      "priceRange": "5–8 €",
+      "keySpecs": [
+        "Dos pequeños salientes laterales que encajan en la boquilla de Safari y Al-Star",
+        "Capacidad aproximada de 0,8 ml",
+        "Mecanismo desmontable para limpieza profunda si fuera necesario"
+      ],
+      "pros": [
+        "Elimina la dependencia de los cartuchos propietarios Lamy T10",
+        "Anclaje firme sin riesgo de soltarse por vibraciones",
+        "Compatible con todas las ediciones especiales de Safari y Al-Star"
+      ],
+      "cons": [
+        "Capacidad algo inferior a un cartucho T10 (~1,1 ml)",
+        "No es compatible con la Lamy 2000 (que lleva émbolo integrado)"
+      ],
+      "analysis": "Tanto si eliges la Lamy Safari como la Al-Star, el convertidor Z28 es el complemento que desbloquea el catálogo completo de tintas de tintero del mercado. Sus dos tetones laterales encajan en las muescas internas de la sección de ambas plumas, evitando fugas por movimiento.",
+      "queryES": "Lamy Z28 convertidor pluma",
+      "queryUS": "Lamy Z28 converter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "experiencia-escritura-identica",
+      "heading": "Por qué escriben exactamente igual sobre el papel",
+      "paragraphs": [
+        "Es común pensar que al pagar más por la Lamy Al-Star obtendrás un plumín mejor calibrado o un flujo superior. En realidad, ambas plumas salen de la misma línea de montaje con exactamente el mismo alimentador de plástico ABS y el mismo plumín intercambiable Lamy Z50.",
+        "De hecho, si desenroscas la boquilla de una Safari y una Al-Star verás que el corazón funcional es idéntico. Cualquier diferencia de suavidad o grosor que notes entre dos unidades concretas se debe únicamente a la tolerancia normal de fabricación de los plumines Z50 o al punto elegido (EF, F, M, B o Stub), nunca al material del cuerpo."
+      ],
+      "bullets": [
+        "Intercambio total: cualquier plumín Z50 (plateado o negro) sirve en ambas plumas.",
+        "Mismo sistema de alimentación: el arranque tras varios días tapadas es idéntico.",
+        "Mismos recambios: ambas usan cartuchos Lamy T10 o el convertidor Z28."
+      ]
+    },
+    {
+      "id": "abs-vs-aluminio-desgaste-real",
+      "heading": "Plástico ABS frente a aluminio anodizado: desgaste tras meses de uso",
+      "paragraphs": [
+        "El plástico ABS de la Lamy Safari está teñido en masa. Si se cae al suelo o roza contra unas llaves dentro de la mochila, puede marcarse levemente pero conservará su color original y difícilmente perderá su forma.",
+        "La Lamy Al-Star, en cambio, está hecha de un tubo de aluminio relativamente delgado con un baño anodizado superficial. Eso le da un aspecto más elegante recién sacada de la caja, pero también la hace vulnerable a pequeñas abolladuras si cae sobre suelo duro y a arañazos que dejan al descubierto líneas plateadas bajo la pintura."
+      ],
+      "callout": {
+        "label": "Dato de durabilidad",
+        "text": "Si sueles llevar la pluma suelta en el bolso o en un estuche compartido con bolígrafos metálicos, la Safari envejece mucho mejor que la Al-Star."
+      }
+    },
+    {
+      "id": "peso-equilibrio-y-agarre-translucido",
+      "heading": "Diferencias sutiles en mano: peso, diámetro y tacto del agarre",
+      "paragraphs": [
+        "Sobre la báscula, la Al-Star pesa apenas 5 gramos más que la Safari (unos 22 gramos frente a 17 gramos con el capuchón puesto). Sin capuchón, la diferencia es de solo 2 gramos, por lo que no esperes el aplomo contundente de una pluma de latón como la Pilot Metropolitan.",
+        "Donde sí hay una diferencia práctica es en la sección de agarre triangular: la Safari mate ofrece una textura ligeramente granulada que frena el sudor, mientras que todas las Lamy Al-Star montan la misma boquilla de plástico ahumado translúcido y liso. Además, el barril de la Al-Star es alrededor de 0,7 mm más ancho, algo agradable si tienes manos grandes."
+      ]
+    },
+    {
+      "id": "cuidado-con-roscas-e-hibridos",
+      "heading": "Compatibilidad de piezas y el famoso anillo de cartón",
+      "paragraphs": [
+        "Un detalle importante al estrenar cualquiera de los dos modelos es retirar el anillo de cartón protector que viene encajado entre la sección y el barril. Si lo dejas puesto pensando que es una junta, el cartucho azul incluido no llegará a perforarse al enroscar el cuerpo.",
+        "Por otro lado, aunque visualmente parecen gemelas, no conviene intercambiar el barril de una Safari con la sección de una Al-Star: las paredes metálicas de la Al-Star tienen un paso ligeramente distinto y pueden forzar la rosca plástica o dejar un escalón incómodo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuándo elegir Safari y cuándo Al-Star",
+    "paragraphs": [
+      "Elige la Lamy Safari si buscas la mejor compra racional, quieres gastar menos dinero o necesitas una pluma todoterreno para estudiar, viajar o trabajar sin preocuparte por rayarla. Con lo que ahorras respecto a la Al-Star puedes comprar un convertidor Z28 y un segundo plumín Z50 de otro grosor.",
+      "Elige la Lamy Al-Star si valoras por encima de todo el tacto frío y la presencia metálica sobre el escritorio, te gusta ver la tinta asomar por su boquilla translúcida o encuentras el barril de la Safari un punto estrecho. Si además buscas un acabado metálico con clip cromado y plumín negro PVD, merece la pena echar un vistazo también a la Lamy Lx, aunque su salto de precio ya se acerca a plumas de gama media."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Lamy Al-Star es mucho más pesada que la Lamy Safari?",
+      "answer": "No. Solo pesa unos 5 gramos más en total (22 g frente a 17 g) y apenas 2 gramos más sin el capuchón puesto. Se siente ligeramente más fresca al tacto por el aluminio, pero sigue siendo una pluma muy ligera."
+    },
+    {
+      "question": "¿Puedo poner un plumín de Lamy Safari en una Lamy Al-Star?",
+      "answer": "Sí, al 100 %. Ambas utilizan exactamente el mismo plumín Lamy Z50 y el mismo alimentador, por lo que puedes intercambiar plumines entre ellas en cuestión de segundos."
+    },
+    {
+      "question": "¿La Lamy Al-Star se raya con facilidad?",
+      "answer": "Más que la Safari. El anodizado del aluminio es resistente al roce normal con papel y dedos, pero si roza contra llaves, cremalleras o el clip de otras plumas en un estuche, pueden aparecer marcas plateadas."
+    },
+    {
+      "question": "¿Qué grosor de plumín conviene pedir en la primera compra?",
+      "answer": "Para papel normal de oficina o cuadernos escolares de 80 g/m², el punto F (Fino) o EF (Extrafino) es el más equilibrado, ya que Lamy talla algo más ancho que las marcas japonesas. El punto M es ideal si usas papel satinado de 90 g/m² y quieres ver sombreado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-estilograficas-calidad-precio",
+    "mejores-plumas-estilograficas-principiantes",
+    "lamy-safari",
+    "kaweco-classic-sport",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

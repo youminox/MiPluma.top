@@ -1,0 +1,203 @@
+{
+  "id": 132,
+  "slug": "se-pueden-mezclar-tintas-pluma-estilografica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-estilograficas",
+  "title": "¿Se Pueden Mezclar Dos Tintas de Estilográfica? Riesgos de Precipitación Química",
+  "metaDescription": "Descubre si se pueden mezclar tintas de pluma estilográfica de forma segura: riesgos de precipitación por pH, incompatibilidades químicas y protocolo de prueba en vial.",
+  "primaryKeyword": "se pueden mezclar tintas de pluma estilografica",
+  "secondaryKeywords": [
+    "se pueden mezclar",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre se pueden mezclar tintas de pluma estilografica",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Química y mezcla de tintas estilográficas",
+    "fillingSystem": "Pruebas externas en vial antes de cargar cualquier convertidor o émbolo",
+    "nibOrRefill": "Válido para todo tipo de plumines (mayor precaución en alimentadores de ebonita o vintage)",
+    "idealPaper": "Papel de prueba de 80–100 g/m² para evaluar color y sedimentos",
+    "compatibilityAlert": "Nunca mezcles tintas de distintas marcas directamente dentro del depósito de la pluma; las diferencias de pH pueden formar coágulos sólidos irreversibles."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1198,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí se pueden mezclar tintas de pluma estilográfica de colorante dentro de la misma marca y gama, pero mezclar tintas de fabricantes distintos o familias químicas diferentes conlleva riesgo de precipitación, coagulación y obstrucción del alimentador por choques de pH. La regla de oro es realizar siempre una prueba previa en un vial de vidrio o plástico durante 24 a 48 horas antes de entintar la pluma.",
+  "comparisonTable": {
+    "caption": "Matriz de riesgo químico al mezclar tintas de estilográfica",
+    "headers": [
+      "Combinación",
+      "Nivel de riesgo",
+      "Motivo químico",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Línea específica Mixable (ej. Platinum Mix-Free)",
+        "Nulo / Seguro",
+        "Misma base de pH y surfactantes calibrados",
+        "Mezcla directa en proporciones libres"
+      ],
+      [
+        "Misma marca y gama estándar de colorante",
+        "Bajo",
+        "Formulación compartida en disolvente y biocida",
+        "Prueba rápida de 24 h en vial por precaución"
+      ],
+      [
+        "Marcas distintas (ej. japonesa alcalina + europea ácida)",
+        "Medio / Alto",
+        "Choque de pH (8–9 frente a 3–5) que precipita colorantes",
+        "Prueba obligatoria de 48 h en vial antes de usar"
+      ],
+      [
+        "Tinta colorante + tinta ferro-gálica",
+        "Muy alto",
+        "Reacción ácido-base que altera sales de hierro y crea lodos",
+        "No mezclar nunca"
+      ],
+      [
+        "Tinta colorante + tinta pigmentada o shimmer",
+        "Alto",
+        "Desestabilización de la suspensión de micropartículas",
+        "Evitar salvo indicación expresa del fabricante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Platinum Mixable Ink (Mix-Free)",
+      "badge": "Seguridad garantizada",
+      "bestFor": "Crear colores propios con total tranquilidad química en cualquier estilográfica",
+      "category": "Tintas formuladas específicamente para mezclar",
+      "fillingSystem": "Tintero de 60 ml compatible con convertidores, émbolos y cargas por vacío",
+      "nibOrTip": "Apta para plumines EF, F, M, B y caligráficos",
+      "priceRange": "18–24 € por tintero",
+      "keySpecs": [
+        "Paleta de 9 colores base con idéntico perfil químico",
+        "Combinables en cualquier proporción sin precipitación",
+        "Incluye diluyente específico para aclarar tonos"
+      ],
+      "pros": [
+        "Cero riesgo de obstrucción entre botes de la serie",
+        "Recetas reproducibles con cuentagotas o jeringa",
+        "Buena fluidez en plumines finos"
+      ],
+      "cons": [
+        "Más cara por mililitro que Diamine o Pelikan",
+        "Sin resistencia permanente al agua"
+      ],
+      "analysis": "La serie Mixable Ink de Platinum elimina la incertidumbre al mezclar colores. Todos los botes comparten pH, biocida y agentes humectantes, permitiendo crear tonos personalizados sin arriesgar el alimentador de una estilográfica.",
+      "queryES": "Platinum Mixable Ink tinta estilografica",
+      "queryUS": "Platinum Mixable fountain pen ink"
+    },
+    {
+      "name": "Kit de Jeringas Roma y Viales de Muestra 5 ml",
+      "badge": "Imprescindible para pruebas",
+      "bestFor": "Medir proporciones exactas y observar posibles precipitados antes de cargar la pluma",
+      "category": "Accesorios de dosificación y laboratorio para tintas",
+      "fillingSystem": "Compatible con todos los tinteros, cartuchos y convertidores",
+      "nibOrTip": "Aguja roma sin filo (segura para uso doméstico)",
+      "priceRange": "8–14 €",
+      "keySpecs": [
+        "Viales graduados con tapón hermético",
+        "Jeringas de 2 ml a 5 ml con escala milimetrada",
+        "Agujas romas sin filo"
+      ],
+      "pros": [
+        "Prepara pruebas de 2 ml sin contaminar el tintero",
+        "Permite detectar coágulos antes de cargar la pluma",
+        "Útil para rellenar cartuchos y limpiar convertidores"
+      ],
+      "cons": [
+        "Exige etiquetar bien cada vial"
+      ],
+      "analysis": "Contar con viales transparentes de 5 ml y jeringas graduadas de punta roma te permite preparar una muestra pequeña, anotar la proporción exacta y observarla al trasluz durante 48 horas antes de acercar la mezcla a tu estilográfica.",
+      "queryES": "viales muestra 5 ml jeringas punta roma tinta",
+      "queryUS": "5ml sample vials blunt syringe fountain pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-precipitan-tintas-ph",
+      "heading": "Por qué precipitan dos tintas: choques de pH y aditivos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a simple vista todas las tintas de estilográfica parezcan agua coloreada, cada fabricante utiliza una receta química distinta para mantener los colorantes disueltos, regular la tensión superficial y evitar el crecimiento de hongos. Uno de los factores más críticos es el pH.",
+        "Por norma general, muchas tintas japonesas (como Pilot Iroshizuku o Sailor) son ligeramente alcalinas, con un pH entre 8 y 9,5, mientras que numerosas tintas europeas clásicas (como Pelikan 4001, Waterman o tintas ferro-gálicas) tienen un pH ácido situado entre 3 y 5,5. Al juntar una tinta alcalina con otra ácida, el cambio brusco de pH puede volver insolubles los colorantes, generando microcristales, geles o lodos sólidos que quedan atrapados en los canales del alimentador."
+      ]
+    },
+    {
+      "id": "familias-que-no-conviene-mezclar",
+      "heading": "Familias de tinta que nunca debes mezclar entre sí",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando dos tintas pertenecen a la misma marca, existen familias químicas que no toleran la mezcla. Las tintas ferro-gálicas (como R&K Salix o Platinum Classic) contienen sales de hierro que reaccionan con el aire y mantienen una acidez muy alta para seguir estables en el bote; si las diluyes con una tinta alcalina, el hierro puede precipitar dentro de la pluma.",
+        "Tampoco conviene combinar tintas pigmentadas (con partículas sólidas en suspensión, como Platinum Carbon Black o Sailor Kiwaguro) con tintas de colorante convencionales. Al alterar los dispersantes de la fórmula, las micropartículas de pigmento pueden aglomerarse formando grumos difíciles de disolver incluso con limpiadores específicos."
+      ],
+      "bullets": [
+        "Evita mezclar tintas shimmer con otras marcas: los copos de mica se depositan más rápido si baja la viscosidad.",
+        "Cuidado con los biocidas: cambiar de tinta sin lavar la pluma también provoca pequeñas mezclas residuales en el alimentador.",
+        "No añadas agua del grifo para aclarar un color: sus minerales y cloro alteran el pH y favorecen la aparición de moho; usa agua destilada en pequeñas dosis."
+      ]
+    },
+    {
+      "id": "protocolo-seguro-prueba-vial",
+      "heading": "Protocolo seguro de prueba en vial de 24 a 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres experimentar mezclando dos tintas estándar de colorante (por ejemplo, añadir una gota de negro a un azul brillante para oscurecerlo), sigue siempre un método controlado fuera de la pluma. Prepara una muestra de apenas 1 o 2 mililitros en un vial transparente limpio usando jeringas distintas para no contaminar los tinteros originales.",
+        "Agita suavemente la mezcla y déjala reposar entre 24 y 48 horas en un lugar sin sol directo. Pasado ese tiempo, inspecciona el vial a contraluz y pásalo lentamente por una servilleta o prueba la mezcla mojando un palillo o un plumín de palillero (dip pen) antes de cargarla en una pluma."
+      ],
+      "callout": {
+        "label": "Señales de alarma en el vial",
+        "text": "Descarta la mezcla inmediatamente si observas posos en el fondo, partículas flotando en suspensión, aspecto gelatinoso, cambio de olor o un anillo espeso pegado a las paredes del vial."
+      }
+    },
+    {
+      "id": "que-hacer-si-mezclaste-por-error",
+      "heading": "Qué hacer si ya has mezclado dos tintas incompatibles en la pluma",
+      "level": 2,
+      "paragraphs": [
+        "A menudo la mezcla accidental ocurre simplemente al recargar una pluma con un color nuevo sin haber enjuagado bien los restos de la tinta anterior. Si notas que el flujo cae de golpe o ves pequeños grumos oscuros en el alimentador, vacía de inmediato el convertidor o cartucho.",
+        "Lava el conjunto de plumín y alimentador con abundante agua destilada tibia usando una pera de goma. Si el sedimento persiste porque se ha formado un precipitado ácido-base, deja la sección en remojo durante unas horas con una solución limpiadora suave (pen flush comercial o agua destilada con unas gotas de amoníaco al 10 %, evitando el amoníaco en piezas de latón o aluminio)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar dos tintas Diamine o dos Pilot Iroshizuku entre sí?",
+      "answer": "En la gran mayoría de los casos sí, porque comparten fabricante, gama de colorantes y perfil de pH (salvo si una de ellas es shimmer o pigmentada). Aun así, se recomienda hacer una prueba previa de 24 horas en un vial antes de llenar la pluma."
+    },
+    {
+      "question": "¿Qué pasa si recargo un cartucho o convertidor sin limpiar restos de otra marca?",
+      "answer": "Si las dos marcas tienen pH opuestos, esos restos residuales en el alimentador pueden reaccionar al instante y crear un tapón parcial. Para evitarlo, enjuaga siempre con agua y una pera de goma al cambiar de marca o de color."
+    },
+    {
+      "question": "¿Se puede añadir agua a una tinta para hacerla más clara?",
+      "answer": "Sí, pero usando exclusivamente agua destilada y en un vial aparte, no dentro del tintero. Ten en cuenta que diluir con agua reduce la lubricación del trazo y hace que la tinta se sienta más seca al escribir."
+    },
+    {
+      "question": "¿Las tintas mezcladas pierden garantía o dañan plumines de oro?",
+      "answer": "Un precipitado químico no corroe el oro de un plumín, pero sí puede obstruir de forma severa los microcanales de plástico o ebonita del alimentador y teñir de forma permanente las ventanas transparentes de tinta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-pluma-estilografica",
+    "pilot-iroshizuku-kon-peki",
+    "diamine-oxblood",
+    "diferencia-tinta-estilografica-y-tinta-china",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

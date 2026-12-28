@@ -1,0 +1,193 @@
+{
+  "id": 246,
+  "slug": "cartuchos-chinos-2-6mm-vs-3-4mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Estándar Chino 2.6 mm vs 3.4 mm (Jinhao, Hongdian, Majohn): Cómo Medirlo",
+  "metaDescription": "Guía práctica sobre diferencia cartuchos 2.6 mm y 3.4 mm plumas chinas: explicación directa, tabla técnica, errores habituales y consejos de escritura.",
+  "primaryKeyword": "diferencia cartuchos 2.6 mm y 3.4 mm plumas chinas",
+  "secondaryKeywords": [
+    "diferencia cartuchos 2.6",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre diferencia cartuchos 2.6 mm y 3.4 mm plumas chinas",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Cartuchos y convertidores de marcas chinas",
+    "fillingSystem": "Boca estrecha de 2,6 mm vs boca ancha de 3,4 mm (no intercambiables)",
+    "nibOrRefill": "Espigón de perforación interno de distinto grosor según fabricante",
+    "idealPaper": "Papel de 80 g/m² en adelante para comprobar el flujo tras el cambio",
+    "compatibilityAlert": "Un cartucho europeo (2,4 mm) suele entrar en una boquilla de 2,6 mm, pero en una pluma de 3,4 mm fuga al instante; un cartucho de 3,4 mm no encaja en 2,6 mm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 921,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre los cartuchos chinos de 2,6 mm y 3,4 mm está en el diámetro interior de la boca que encaja sobre el espigón del alimentador. El formato de 2,6 mm (habitual en Jinhao clásicas y Baoer) se acerca al estándar europeo de 2,4 mm, mientras que el de 3,4 mm (empleado por Hongdian, Hero y muchos modelos Majohn o Wing Sung) tiene una boca más ancha y rígida. No son compatibles entre sí: mide siempre el diámetro antes de comprar.",
+  "comparisonTable": {
+    "caption": "Diferencias entre estándar internacional, chino 2,6 mm y chino 3,4 mm",
+    "headers": [
+      "Formato",
+      "Diámetro interior",
+      "Marcas habituales",
+      "Compatibilidad"
+    ],
+    "rows": [
+      [
+        "Europeo estándar",
+        "~2,4 mm",
+        "Pelikan, Kaweco, Schmidt",
+        "Encaja en muchas de 2,6 mm"
+      ],
+      [
+        "Chino estrecho",
+        "~2,6 mm",
+        "Jinhao (X450, X750, 82), Baoer",
+        "Admite europeos con cautela"
+      ],
+      [
+        "Chino ancho",
+        "~3,4 mm",
+        "Hongdian (M2, Black Forest), Hero",
+        "Exclusivo (no admite 2,4/2,6 mm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Convertidores y cartuchos chinos 3,4 mm (Hongdian / Majohn)",
+      "badge": "Referencia 3,4 mm",
+      "bestFor": "Reponer plumas Hongdian, Hero o Majohn sin holguras ni derrames",
+      "category": "Recambios de boca ancha",
+      "fillingSystem": "Cartucho o convertidor de 3,4 mm",
+      "nibOrTip": "Boca ancha de 3,4 mm",
+      "priceRange": "8–14 €",
+      "keySpecs": [
+        "Diámetro interior calibrado a 3,4 mm",
+        "Bola agitadora interna anti-tensión superficial",
+        "Longitud de ~51 mm apta para cuerpos compactos"
+      ],
+      "pros": [
+        "Ajuste hermético sin forzar la sección",
+        "Buen caudal aire-tinta en plumines húmedos",
+        "Packs económicos"
+      ],
+      "cons": [
+        "Inservible en Jinhao de 2,6 mm o plumas europeas",
+        "Poca variedad de colores en cartucho"
+      ],
+      "analysis": "Contar con recambios verificados de 3,4 mm evita el fallo clásico al estrenar una Hongdian Black Forest o M2: comprobar que un cartucho europeo queda completamente suelto dentro del barril.",
+      "queryES": "cartuchos tinta pluma 3.4 mm hongdian",
+      "queryUS": "3.4mm fountain pen ink cartridges hongdian"
+    },
+    {
+      "name": "Convertidores y cartuchos 2,6 mm (compatibles Jinhao)",
+      "badge": "Referencia 2,6 mm",
+      "bestFor": "Modelos Jinhao X450, X750, 82, 992 y plumas chinas de boca estrecha",
+      "category": "Recambios de boca estrecha",
+      "fillingSystem": "Cartucho o convertidor de 2,6 mm",
+      "nibOrTip": "Boca estrecha de 2,6 mm",
+      "priceRange": "7–12 €",
+      "keySpecs": [
+        "Diámetro interior de 2,6 mm para alimentadores estrechos",
+        "Permite usar tintero mediante convertidor",
+        "Longitud aproximada de 52 mm"
+      ],
+      "pros": [
+        "Ajuste exacto sin ensanchar el cuello del cartucho",
+        "Muy bajo coste por unidad",
+        "Reutilizable con jeringa de punta roma"
+      ],
+      "cons": [
+        "Verificar longitud en cuerpos cortos como Jinhao 82",
+        "Plástico más fino que en convertidores Schmidt"
+      ],
+      "analysis": "Aunque muchas plumas de 2,6 mm aceptan cartuchos de 2,4 mm en una emergencia, el recambio específico de 2,6 mm evita microfisuras en la boca y fugas por golpes.",
+      "queryES": "convertidor pluma estilografica jinhao 2.6 mm",
+      "queryUS": "2.6mm fountain pen converter jinhao"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-dos-medidas",
+      "heading": "Por qué existen dos estándares distintos en las plumas chinas",
+      "level": 2,
+      "paragraphs": [
+        "La industria china desarrolló dos familias de moldes paralelas. Fabricantes orientados a exportación como Jinhao y Baoer adoptaron el espigón de 2,6 mm para acercarse al formato internacional europeo (2,4 mm) y facilitar la compra de recambios en papelerías.",
+        "Marcas con fuerte herencia técnica local —como Hero, Hongdian, Wing Sung y buena parte de Majohn— apostaron por la boquilla de 3,4 mm. Este diámetro mayor permite paredes más gruesas y un conducto de aire más ancho hacia el alimentador."
+      ],
+      "bullets": [
+        "2,6 mm: Jinhao (X450, X750, 159, 82, 992) y Baoer.",
+        "3,4 mm: Hongdian (Black Forest, M2), Hero modernas y muchos Wing Sung.",
+        "Excepción: modelos grandes recientes como Jinhao 9019 usan convertidores roscados propietarios."
+      ]
+    },
+    {
+      "id": "como-medir-tu-pluma-en-casa",
+      "heading": "Cómo medir qué cartucho usa tu pluma en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de 0,8 milímetros basta para arruinar una boquilla si fuerzas un recambio incorrecto. Desenrosca el barril, retira el convertidor de serie y observa el espigón central dentro de la sección.",
+        "Usa un pie de rey para medir el diámetro interior de la boca del convertidor incluido o el exterior del tubito perforador. Sin calibre, basta una regla milimetrada o la prueba con un cartucho europeo."
+      ],
+      "callout": {
+        "label": "Prueba rápida sin calibre",
+        "text": "Introduce suavemente un cartucho europeo estándar (2,4 mm) sin forzar: si queda firme, tu pluma es de 2,6 mm; si baila y cae por su peso, necesitas 3,4 mm."
+      }
+    },
+    {
+      "id": "riesgos-compatibilidad-cruzada",
+      "heading": "Qué pasa si fuerzas un cartucho europeo o de medida incorrecta",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual consiste en colocar un cartucho europeo de 2,4 mm en una boquilla de 2,6 mm pensando que son idénticos. Suele funcionar porque el plástico cede 0,2 mm, pero si el cuello es rígido puede agrietarse con los días y manchar el interior del barril.",
+        "Cruzar 2,6 mm con 3,4 mm tiene consecuencias peores: un cartucho de 3,4 mm no sujeta sobre un espigón de 2,6 mm y vacía la tinta al instante; por el contrario, forzar un cartucho de 2,6 mm en una pluma de 3,4 mm puede doblar o partir el espigón del alimentador."
+      ],
+      "bullets": [
+        "Nunca uses cartuchos Lamy (T10), Pilot, Platinum ni Parker en plumas chinas: sus geometrías son propietarias.",
+        "Si un cartucho europeo de 2,4 mm queda flojo en una Jinhao, cámbialo por un convertidor original de 2,6 mm.",
+        "Conserva siempre el convertidor incluido de fábrica para no perder la medida exacta."
+      ]
+    },
+    {
+      "id": "alternativa-rellenado-jeringa",
+      "heading": "Solución práctica: rellenar cartuchos con jeringa de punta roma",
+      "level": 2,
+      "paragraphs": [
+        "Como la oferta de colores en cartuchos de 3,4 mm se limita casi siempre a negro, azul y azul-negro, muchos usuarios conservan el cartucho original vacío y lo rellenan con una jeringa de aguja roma de 1 ml o 2 ml desde tinteros de Diamine, Waterman o Pilot Iroshizuku.",
+        "Así mantienes el sellado exacto de fábrica con cientos de tintas disponibles sin depender de cartuchos genéricos. Enjuaga el cartucho con agua destilada cada tres cargas y deséchalo cuando notes que la boca pierde firmeza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven los cartuchos Pelikan o Kaweco en una Jinhao?",
+      "answer": "En la mayoría de Jinhao de 2,6 mm (X450, X750, 82) suelen encajar porque solo hay 0,2 mm de diferencia respecto al estándar de 2,4 mm, aunque conviene vigilar que no queden flojos."
+    },
+    {
+      "question": "¿Qué medida usan las plumas Hongdian Black Forest o M2?",
+      "answer": "Utilizan el estándar chino ancho de 3,4 mm. No admiten cartuchos europeos ni convertidores Jinhao de 2,6 mm."
+    },
+    {
+      "question": "¿Sirve un convertidor Lamy Z28 en una pluma china de 3,4 mm?",
+      "answer": "No. Aunque el diámetro se parece, el escalón interno y las pestañas laterales del Z28 son propietarios de Lamy."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

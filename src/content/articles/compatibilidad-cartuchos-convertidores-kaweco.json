@@ -1,0 +1,206 @@
+{
+  "id": 102,
+  "slug": "compatibilidad-cartuchos-convertidores-kaweco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cartuchos-convertidores-recambios",
+  "title": "Guía de Compatibilidad Kaweco: Por Qué la Sport y Liliput No Admiten K5",
+  "metaDescription": "Guía exacta de compatibilidad de cartuchos y convertidores Kaweco: por qué la Sport y Liliput no admiten el convertidor K5 y qué alternativas reales existen.",
+  "primaryKeyword": "compatibilidad cartuchos convertidores kaweco sport",
+  "secondaryKeywords": [
+    "compatibilidad cartuchos convertidores",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre compatibilidad cartuchos convertidores kaweco sport",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Sistema de carga estándar internacional y modelos compactos",
+    "fillingSystem": "Cartucho estándar internacional corto; convertidores específicos según longitud del barril",
+    "nibOrRefill": "Boquilla estándar internacional de 2,4 mm de diámetro interior",
+    "idealPaper": "No aplica (compatibilidad mecánica de depósitos de tinta)",
+    "compatibilityAlert": "El convertidor estándar Kaweco K5 (75 mm) choca con el fondo del barril en las Kaweco Sport y Liliput: fuerza la rosca o impide cerrar la pluma."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Kaweco Sport y Kaweco Liliput utilizan boquilla estándar internacional, pero sus barriles cortos y estrechos impiden montar el convertidor estándar Kaweco K5 (que mide unos 75 mm de largo) o cartuchos internacionales largos. Para usar tinta de tintero en una Kaweco Sport necesitas el convertidor Kaweco Mini de émbolo (o rellenar un cartucho corto con jeringuilla), mientras que en la Liliput —demasiado estrecha y corta incluso para el Mini de émbolo— la solución más práctica es rellenar cartuchos cortos vacíos o usar el mini convertidor plegable (squeeze).",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad de cartuchos y convertidores por modelo Kaweco",
+    "headers": [
+      "Modelo Kaweco",
+      "Cartucho compatible",
+      "Convertidor estándar K5",
+      "Alternativa de tintero recomendada"
+    ],
+    "rows": [
+      [
+        "Sport (Classic, AL, Brass, Steel)",
+        "Estándar corto (38 mm)",
+        "No cabe (choca)",
+        "Kaweco Mini Convertidor o cartucho rellenado"
+      ],
+      [
+        "Liliput (todas las versiones)",
+        "Estándar corto (38 mm)",
+        "No cabe",
+        "Cartucho corto rellenado con jeringuilla / Squeeze Mini"
+      ],
+      [
+        "Supra (modo corto / largo)",
+        "Corto (sin extensor) / Largo (con extensor)",
+        "Solo con el cuerpo extensor montado",
+        "K5 en modo largo; Mini o cartucho corto en modo bolsillo"
+      ],
+      [
+        "Student / Dia2 / Original",
+        "Estándar corto o largo",
+        "Sí (encaja perfecto)",
+        "Convertidor Kaweco K5 estándar"
+      ],
+      [
+        "Perkeo",
+        "Estándar corto o largo",
+        "Sí (encaja perfecto)",
+        "Convertidor Kaweco K5 estándar"
+      ],
+      [
+        "Special",
+        "Estándar corto o largo",
+        "Sí (encaja perfecto)",
+        "Convertidor Kaweco K5 estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Convertidor Kaweco Mini para Serie Sport",
+      "badge": "Oficial para Sport",
+      "bestFor": "Cargar tinta de tintero en cualquier Kaweco Sport sin recurrir a jeringuillas",
+      "category": "Mini convertidor de émbolo retráctil",
+      "fillingSystem": "Émbolo deslizante en barra corta",
+      "nibOrTip": "Boquilla estándar internacional de 2,4 mm",
+      "priceRange": "5–8 €",
+      "keySpecs": [
+        "Longitud total compacta de aprox. 35 mm recogido (50 mm extendido)",
+        "Capacidad útil cercana a 0,45 ml de tinta",
+        "Compatible con Classic Sport, Skyline, Ice, AL Sport y Brass Sport"
+      ],
+      "pros": [
+        "Encaja dentro del barril corto de la Sport sin rozar el fondo",
+        "Mecanismo de émbolo limpio y transparente para ver el nivel de tinta",
+        "Reutilizable durante años con un mantenimiento básico"
+      ],
+      "cons": [
+        "Capacidad algo reducida frente a un cartucho estándar corto (0,7–0,8 ml)",
+        "No cabe en el estrecho diámetro interior de la Kaweco Liliput"
+      ],
+      "analysis": "El Kaweco Mini Convertidor es la pieza diseñada específicamente para resolver la limitación geométrica de la familia Sport. Aunque su émbolo no gira sino que se desliza tirando del vástago, cumple su cometido con limpieza. El truco para exprimir su capacidad consiste en llenar el convertidor acoplado a la sección, expulsar la burbuja de aire hacia arriba y volver a aspirar tinta.",
+      "queryES": "convertidor kaweco mini sport",
+      "queryUS": "Kaweco mini converter Sport"
+    },
+    {
+      "name": "Convertidor Kaweco Estándar K5",
+      "badge": "Para cuerpos largos",
+      "bestFor": "Kaweco Perkeo, Student, Dia2, Special y Supra con extensor",
+      "category": "Convertidor de émbolo giratorio estándar internacional",
+      "fillingSystem": "Émbolo roscado de capacidad completa",
+      "nibOrTip": "Boquilla estándar internacional",
+      "priceRange": "6–9 €",
+      "keySpecs": [
+        "Longitud aproximada de 75 mm",
+        "Capacidad de unos 0,75–0,80 ml",
+        "Rosca suave de émbolo con detalle dorado o cromado"
+      ],
+      "pros": [
+        "Carga cómoda y precisa mediante giro del pistón",
+        "Muy buena capacidad de tinta para sesiones largas",
+        "Compatible con muchas otras marcas que usan estándar internacional largo"
+      ],
+      "cons": [
+        "Incompatible con Sport y Liliput por longitud",
+        "Puede quedar algo holgado en boquillas no Kaweco con tolerancias amplias"
+      ],
+      "analysis": "El K5 es un convertidor de pistón excelente por suavidad y volumen, pero genera confusión cuando se compra junto a una Sport por error de catálogo. Si tienes una Perkeo, una Student o una Special, este es el modelo correcto que aprovecha todo el espacio interior del cuerpo.",
+      "queryES": "convertidor kaweco estandar k5",
+      "queryUS": "Kaweco standard converter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-geometrico-k5-sport-liliput",
+      "heading": "Por qué la Kaweco Sport y la Liliput no admiten el convertidor K5",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar tu primera Kaweco de bolsillo es añadir al carrito el convertidor estándar de la marca (conocido como K5) pensando que, al compartir boquilla estándar internacional, servirá para toda la gama. En la práctica, la boquilla encaja, pero el cuerpo de la pluma no puede cerrarse.",
+        "La razón es puramente física: una Kaweco Sport cerrada mide unos 105 mm y su cavidad interior útil apenas supera los 52 mm desde el asiento del cartucho hasta el fondo del barril. El convertidor K5 mide alrededor de 75 mm. En la Kaweco Liliput el límite es doble: su cavidad es igual de corta y además el diámetro interior del tubo metálico es tan estrecho (apenas unos 8 mm útiles) que ni siquiera entra el aro plástico del Mini Convertidor de émbolo."
+      ],
+      "callout": {
+        "label": "Advertencia de montaje",
+        "text": "Si notas resistencia al enroscar el barril de tu Sport o Liliput tras poner un convertidor o un cartucho largo, detente de inmediato: forzar la rosca puede agrietar la sección de resina o soltar el convertidor dentro del cuerpo."
+      }
+    },
+    {
+      "id": "soluciones-para-kaweco-sport",
+      "heading": "Qué opciones funcionan realmente en la Kaweco Sport",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la Kaweco Sport está pensada de origen para cartuchos cortos internacionales (tipo Pelikan 4001 corto, Diamine, Herbin o los propios Kaweco), tienes tres vías fiables para usar tinta de tintero sin problemas:",
+        "Cada alternativa prioriza la comodidad de carga o la autonomía máxima según cómo uses la pluma:"
+      ],
+      "bullets": [
+        "Kaweco Mini Convertidor de émbolo: es la opción oficial más limpia. Se desliza hacia dentro y encaja sin rozar el fondo, con una capacidad aproximada de 0,45 ml.",
+        "Cartucho corto rellenado con jeringuilla roma: ofrece casi el doble de capacidad (~0,75 ml) que el Mini Convertidor, aprovecha al máximo el espacio interior y se lava fácilmente.",
+        "Conversión a cuentagotas (eyedropper): válida únicamente en las Sport de plástico (Classic, Skyline, Ice) aplicando grasa de silicona pura en la rosca de la sección. Nunca lo hagas en modelos metálicos (AL, Brass, Steel) porque la tinta corroe el aluminio o el latón."
+      ]
+    },
+    {
+      "id": "caso-especial-kaweco-liliput-y-supra",
+      "heading": "El caso de la Kaweco Liliput y la ventaja modular de la Supra",
+      "level": 2,
+      "paragraphs": [
+        "La Kaweco Liliput es una de las estilográficas metálicas más compactas del mercado y esa es su mayor virtud, pero exige aceptar su sistema de carga. Al no admitir ni el K5 ni el Mini Convertidor rígido, las únicas opciones limpias son los cartuchos estándar cortos (comprados o rellenados con aguja roma desde tintero) o el antiguo convertidor plegable tipo saco (squeeze converter) de Kaweco, cuya capacidad de tinta es bastante limitada.",
+        "Por el contrario, la Kaweco Supra soluciona este dilema mediante un módulo extensor roscado en el centro del barril. Sin el extensor funciona como una pluma de bolsillo de cartucho corto; al enroscar la pieza intermedia, gana la longitud necesaria para aceptar cartuchos internacionales largos (1,4 ml) o el convertidor estándar K5."
+      ]
+    },
+    {
+      "id": "cartuchos-compatibles-y-muelle-en-al-sport",
+      "heading": "Cartuchos compatibles de otras marcas y el truco del muelle",
+      "level": 2,
+      "paragraphs": [
+        "Todas las Kaweco actuales emplean el estándar internacional europeo (diámetro de boca de ~2,4 mm). Esto significa que no estás atado a los cartuchos de la marca: puedes usar cartuchos cortos de Jacques Herbin, Diamine, Graf von Faber-Castell, Pelikan 4001 o Schneider.",
+        "Eso sí, evita los cartuchos propietarios de Lamy, Pilot, Platinum, Sailor, Parker o Cross, porque tienen bocas más anchas o geometrías incompatibles que dañarán el tetón perforador de tu Kaweco. Si usas una AL Sport o Brass Sport y notas que el cartucho se suelta con los golpes en el bolsillo, puedes colocar en el fondo del barril el pequeño muelle de un bolígrafo viejo: mantendrá el cartucho firmemente presionado contra la boquilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo guardar un cartucho corto de repuesto dentro del barril de la Kaweco Sport?",
+      "answer": "No. A diferencia de plumas largas como la Lamy Safari o la Kaweco Student, el barril de la Sport es demasiado corto para alojar un segundo cartucho invertido detrás del primero."
+    },
+    {
+      "question": "¿Cuántas veces puedo reutilizar un cartucho corto Kaweco rellenándolo con jeringuilla?",
+      "answer": "Un cartucho estándar de buena calidad soporta entre 10 y 20 recargas sin problemas. Conviene jubilarlo cuando notes que la boca plástica ha perdido tensión y entra demasiado floja en el tetón perforador."
+    },
+    {
+      "question": "¿El convertidor Kaweco Mini sirve también para otras plumas de bolsillo?",
+      "answer": "Sí, encaja en la mayoría de plumas compactas con boquilla estándar internacional de 2,4 mm, aunque en marcas con tolerancias ligeramente distintas conviene comprobar que sella bien antes de llevarla en el bolsillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cartuchos-convertidores-pluma-estilografica",
+    "mejores-recambios-boligrafos-premium",
+    "convertidor-lamy-z28",
+    "sistemas-de-carga-plumas-estilograficas",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}

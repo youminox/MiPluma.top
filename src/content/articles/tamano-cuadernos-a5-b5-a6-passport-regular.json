@@ -1,0 +1,212 @@
+{
+  "id": 154,
+  "slug": "tamano-cuadernos-a5-b5-a6-passport-regular",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuadernos-papel-estilografica",
+  "title": "Guía de Tamaños de Cuadernos (A4, B5, A5, A6 y Traveler's): Cuál Conviene",
+  "metaDescription": "Guía práctica sobre tamanos cuadernos a5 b5 a6 traveler: explicación directa, tabla técnica, errores habituales y consejos de escritura fina en.",
+  "primaryKeyword": "tamanos cuadernos a5 b5 a6 traveler",
+  "secondaryKeywords": [
+    "tamanos cuadernos a5",
+    "guia pluma estilografica",
+    "consejos escritura",
+    "compatibilidad plumas"
+  ],
+  "searchIntentSummary": "Guía educativa y solución práctica sobre tamanos cuadernos a5 b5 a6 traveler",
+  "amazonBrandsModels": [],
+  "penSpecBadge": {
+    "category": "Formatos y dimensiones de cuadernos para estilográfica",
+    "fillingSystem": "Compatible con papel apto para pluma estilográfica (80–120 g/m² encolado)",
+    "nibOrRefill": "Pauta recomendada: puntos de 5 mm, rayado 7 mm o liso según formato",
+    "idealPaper": "Midori MD, Rhodia, Clairefontaine o Tomoe River según el formato elegido",
+    "compatibilityAlert": "Atención al B5 japonés (JIS B5, 182 × 257 mm) frente al B5 europeo (ISO B5, 176 × 250 mm): si compras una funda a medida, verifica siempre el estándar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1136,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño de cuaderno más equilibrado para escritura diaria con estilográfica es el A5 (148 × 210 mm), suficientemente amplio para escribir cómodo pero fácil de llevar en mochila. Si tomas apuntes extensos o esquemas en escritorio, el B5 (176 × 250 mm ISO o 182 × 257 mm JIS) ofrece un punto medio ideal frente al voluminoso A4. Para bolsillo real convienen el A6 (105 × 148 mm) o el Traveler's Passport (89 × 124 mm), mientras que el Traveler's Regular (110 × 210 mm) destaca en bitácoras de viaje.",
+  "comparisonTable": {
+    "caption": "Medidas exactas y usos recomendados de los principales tamaños de cuaderno",
+    "headers": [
+      "Formato",
+      "Dimensiones (mm)",
+      "Equivalencia rápida",
+      "Portabilidad",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "A4",
+        "210 × 297 mm",
+        "Folio estándar",
+        "Solo mochila o escritorio",
+        "Estudio, actas, dibujo y documentos técnicos"
+      ],
+      [
+        "B5 (ISO / JIS)",
+        "176 × 250 / 182 × 257 mm",
+        "Entre A5 y A4",
+        "Mochila / bolso mediano",
+        "Apuntes universitarios, reuniones y diario amplio"
+      ],
+      [
+        "A5",
+        "148 × 210 mm",
+        "Medio A4",
+        "Muy versátil (bolso/mochila)",
+        "Bullet Journal, diario personal y trabajo diario"
+      ],
+      [
+        "Traveler's Regular",
+        "110 × 210 mm",
+        "Alto de A5, más estrecho",
+        "Bolso o bolsillo de abrigo",
+        "Diarios de viaje, listas largas y fundas modulares"
+      ],
+      [
+        "A6",
+        "105 × 148 mm",
+        "Cuarto de A4",
+        "Bolsillo amplio",
+        "Notas rápidas, bocetos y libreta de campo"
+      ],
+      [
+        "Traveler's Passport",
+        "89 × 124 mm",
+        "Tamaño pasaporte",
+        "Bolsillo de pantalón (EDC)",
+        "Listas de recados, ideas al vuelo y cartera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Midori MD Notebook A5",
+      "badge": "Referencia en A5",
+      "bestFor": "Disfrutar de tintas de estilográfica en el formato más polivalente",
+      "category": "Cuaderno japonés de papel MD Cream",
+      "fillingSystem": "Encuadernación cosida con apertura plana 180°",
+      "nibOrTip": "Papel MD de ~80 g/m² con excelente encolado superficial",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Tamaño A5 exacto (148 × 210 mm) con 176 páginas",
+        "Apertura plana total gracias al lomo cosido visto",
+        "Disponible en liso, rayado, cuadrícula o puntos"
+      ],
+      "pros": [
+        "Muestra el sombreado y el brillo de las tintas sin traspasar",
+        "Ligero y fácil de combinar con fundas de piel o plástico",
+        "No molesta el lomo al escribir cerca del margen interior"
+      ],
+      "cons": [
+        "Las tapas de cartulina sin funda se manchan si lo llevas suelto",
+        "El tono crema altera ligeramente el matiz de tintas pastel"
+      ],
+      "analysis": "El Midori MD en formato A5 ejemplifica por qué este tamaño domina entre los aficionados a la estilográfica. Ocupa poco espacio junto al teclado del portátil, permite párrafos completos sin saltar de línea cada cuatro palabras y, al abrirse por completo a 180 grados, aprovecha cada milímetro de los 296 mm de anchura conjunta a doble página.",
+      "queryES": "midori md notebook a5",
+      "queryUS": "midori md notebook a5"
+    },
+    {
+      "name": "Traveler's Notebook Regular",
+      "badge": "Formato panorámico de viaje",
+      "bestFor": "Organizar varios recambios finos (agenda, diario, bocetos) en una funda de cuero",
+      "category": "Sistema modular en tamaño Regular (110 × 210 mm)",
+      "fillingSystem": "Cubierta de cuero con gomas elásticas intercambiables",
+      "nibOrTip": "Recambios de papel MD japonés compatibles con estilográfica",
+      "priceRange": "48–65 € (kit inicial)",
+      "keySpecs": [
+        "Formato estrecho de 110 × 210 mm fácil de sujetar con una mano",
+        "Permite llevar de 2 a 4 cuadernillos distintos dentro",
+        "Cuero curtido que desarrolla pátina con el uso"
+      ],
+      "pros": [
+        "Excelente equilibrio entre altura de página y estrechez para viajar",
+        "Modularidad total: cuando terminas un recambio lo archivas aparte",
+        "Papel japonés de gran calidad para cualquier punto de plumín"
+      ],
+      "cons": [
+        "La anchura de 110 mm resulta algo estrecha para tablas o apuntes largos",
+        "Las gomas y el nudo trasero requieren acostumbrarse al escribir en el primer cuadernillo"
+      ],
+      "analysis": "El Traveler's Regular (conocido originalmente como Midori Traveler's Notebook) popularizó un formato distinto a la serie ISO: conserva los 210 mm de alto de un A5 pero recorta el ancho a 110 mm. Esa proporción alargada resulta comodísima para sujetar la libreta en el aire mientras esperas en un aeropuerto o haces listas, aunque no sustituye a un B5 para estudiar.",
+      "queryES": "travelers notebook regular cuaderno",
+      "queryUS": "travelers company notebook regular"
+    }
+  ],
+  "sections": [
+    {
+      "id": "logica-serie-iso-a4-a5-a6",
+      "heading": "La lógica de la serie ISO: A4, A5 y A6 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El estándar ISO 216 divide cada formato por la mitad manteniendo la proporción 1:√2: doblar un A4 (210 × 297 mm) produce un A5 (148 × 210 mm), y dividir un A5 da un A6 (105 × 148 mm).",
+        "El A4 exige apoyo completo de escritorio; el A5 es el rey para diarios y Bullet Journal; el A6 cabe en un bolsillo amplio para notas rápidas."
+      ]
+    },
+    {
+      "id": "b5-iso-vs-jis-punto-dulce-apuntes",
+      "heading": "El formato B5 (y la trampa entre B5 ISO y B5 japonés JIS)",
+      "level": 2,
+      "paragraphs": [
+        "Quienes ven el A5 justo pero detestan el volumen del A4 encuentran en el B5 su punto dulce: 176 × 250 mm en norma europea ISO (Leuchtturm1917) o 182 × 257 mm en norma japonesa JIS (Kokuyo, Maruman), con un 40 % más de área que el A5.",
+        "Si vas a comprar una funda rígida a medida, comprueba si tu cuaderno es ISO B5 o JIS B5, ya que esos 7 mm de diferencia impiden que encajen entre sí."
+      ],
+      "callout": {
+        "label": "Regla para estudiantes y opositores",
+        "text": "Si escribes con estilográficas de punto M o B (que consumen más espacio por palabra), un B5 te evita tener que partir esquemas en dos páginas, manteniendo un peso muy inferior al de un bloc A4 tradicional."
+      }
+    },
+    {
+      "id": "formatos-travelers-regular-vs-passport",
+      "heading": "Traveler's Regular frente a Traveler's Passport: proporciones fuera de norma",
+      "level": 2,
+      "paragraphs": [
+        "Los formatos Traveler's nacieron pensados para el movimiento, no para seguir la serie A. El Traveler's Regular (110 × 210 mm) equivale prácticamente a un tercio de una hoja A4 doblada en vertical. Esa silueta estilizada permite meter billetes de avión o folletos doblados sin que sobresalgan y facilita sostener el cuaderno abierto con una mano.",
+        "Por su parte, el Traveler's Passport (89 × 124 mm) reproduce las dimensiones aproximadas de un pasaporte real (cercano al B7). Es un formato puramente de bolsillo EDC: perfecto para llevar junto al teléfono y anotar tareas, pero limitado si pretendes redactar páginas enteras de diario con letra grande."
+      ]
+    },
+    {
+      "id": "como-elegir-tamano-segun-pluma-y-uso",
+      "heading": "Cómo elegir tu tamaño según tu punto de plumín y rutina",
+      "level": 2,
+      "paragraphs": [
+        "No existe un único tamaño perfecto; la elección depende de dónde apoyas el cuaderno y de cuánto espacio consume tu escritura habitual."
+      ],
+      "bullets": [
+        "Si escribes siempre en escritorio con plumines M, B o Stub 1.1 mm: elige B5 o A4 para que la letra respire y no te quedes sin margen.",
+        "Si buscas un único cuaderno todoterreno para oficina, casa y mochila: el A5 sigue siendo la apuesta más segura y con mayor oferta de papel compatible.",
+        "Si quieres llevar libreta y bolígrafo o pluma de bolsillo a todas partes: alterna entre A6 (más cómodo para redactar párrafos breves) y Traveler's Passport (más discreto en el pantalón)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia exacta entre un cuaderno A5 y un B5?",
+      "answer": "Un A5 mide 148 × 210 mm, mientras que un B5 mide 176 × 250 mm (norma ISO) o 182 × 257 mm (norma japonesa JIS). El B5 es aproximadamente un 40 % más grande en superficie de escritura que el A5."
+    },
+    {
+      "question": "¿Los recambios de Traveler's Regular caben en un cuaderno A5?",
+      "answer": "Sí caben por altura (ambos miden 210 mm), pero un recambio Traveler's Regular es 38 mm más estrecho que un A5 (110 mm frente a 148 mm), por lo que bailaría dentro de una funda A5 estándar."
+    },
+    {
+      "question": "¿Qué tamaño es mejor para empezar con pluma estilográfica?",
+      "answer": "El formato A5 es el más recomendable para empezar porque combina comodidad de apoyo para la muñeca, portabilidad en cualquier mochila y la mayor disponibilidad de papeles específicos como Rhodia, Midori MD, Clairefontaine o Tomoe River."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuadernos-papel-pluma-estilografica",
+    "rhodia-webnotebook-a5",
+    "midori-md-notebook-a5",
+    "encolado-papel-sizing-vs-gramaje",
+    "mejores-boligrafos-lujo-regalo"
+  ]
+}
